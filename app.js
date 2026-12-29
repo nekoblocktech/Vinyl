@@ -65,6 +65,7 @@ function schedule(items, n) {
 
 /* ---------- audio: preview links are fetched fresh because they expire ---------- */
 const audio = new Audio();
+const PREVIEWS = {};   // only tracks from the backup source carry their own link
 let nowPlaying = null, jsonp = 0, wanted = 0;
 function preview(id) {
   return new Promise((ok, no) => {
@@ -82,7 +83,7 @@ async function play(id) {
   if (nowPlaying === id) return stop();
   stop(); const mine = wanted;
   try {
-    const url = await preview(id);
+    const url = PREVIEWS[id] || await preview(id);
     if (mine !== wanted) return;
     audio.src = url; await audio.play(); nowPlaying = id; paintPlayer();
   } catch (e) { if (mine === wanted) alert('No clip available for this track right now.'); }
@@ -400,6 +401,6 @@ function route() {
   const data = await load('data/library.json') || await load('data/catalog.json');
   if (!data) { app.innerHTML = '<p class="lead">Could not load the music data.</p>'; return; }
   BANDS = data.bands;
-  BANDS.forEach(b => b.albums.forEach(a => { a.band = b; a.id = slug(b.name + ' ' + a.title); a.tracks = a.tracks || []; ALBUMS.push(a); }));
+  BANDS.forEach(b => b.albums.forEach(a => { a.band = b; a.id = slug(b.name + ' ' + a.title); a.tracks = a.tracks || []; a.tracks.forEach(t => t.preview && (PREVIEWS[t.id] = t.preview)); ALBUMS.push(a); }));
   addEventListener('hashchange', route); route();
 })();

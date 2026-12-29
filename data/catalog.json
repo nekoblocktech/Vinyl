@@ -1416,17 +1416,20 @@
     {
      "title": "The Best Damn Thing",
      "year": 2007,
-     "heard": true
+     "heard": true,
+     "standard": 12
     },
     {
      "title": "Goodbye Lullaby",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Avril Lavigne",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Head Above Water",
@@ -1784,17 +1787,20 @@
     {
      "title": "As the Palaces Burn",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Ashes of the Wake",
      "year": 2004,
-     "heard": true
+     "heard": true,
+     "standard": 11
     },
     {
      "title": "Sacrament",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Wrath",
@@ -1809,12 +1815,14 @@
     {
      "title": "VII: Sturm und Drang",
      "year": 2015,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Lamb of God",
      "year": 2020,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Omens",
@@ -1896,7 +1904,8 @@
     {
      "title": "Outcast",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Endorama",
@@ -2057,7 +2066,8 @@
     {
      "title": "Redeemer of Souls",
      "year": 2014,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Firepower",
@@ -2067,7 +2077,8 @@
     {
      "title": "Invincible Shield",
      "year": 2024,
-     "heard": false
+     "heard": false,
+     "standard": 11
     }
    ]
   },
@@ -2553,7 +2564,8 @@
     {
      "title": "People's Instinctive Travels and the Paths of Rhythm",
      "year": 1990,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "The Low End Theory",
@@ -2903,12 +2915,14 @@
     {
      "title": "Diary",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "standard": 11
     },
     {
      "title": "LP2",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "standard": 9
     },
     {
      "title": "How It Feels to Be Something On",
@@ -3094,7 +3108,8 @@
     {
      "title": "Kiss Me, Kiss Me, Kiss Me",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "standard": 18
     },
     {
      "title": "Disintegration",
@@ -3189,7 +3204,8 @@
     {
      "title": "Neighborhoods",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "California",
@@ -3401,7 +3417,8 @@
     {
      "title": "Core",
      "year": 1992,
-     "heard": true
+     "heard": true,
+     "standard": 12
     },
     {
      "title": "Purple",
@@ -3531,7 +3548,8 @@
     {
      "title": "Confusion Is Sex",
      "year": 1983,
-     "heard": false
+     "heard": false,
+     "standard": 9
     },
     {
      "title": "Bad Moon Rising",
@@ -3551,7 +3569,8 @@
     {
      "title": "Daydream Nation",
      "year": 1988,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Goo",
@@ -3561,7 +3580,8 @@
     {
      "title": "Dirty",
      "year": 1992,
-     "heard": false
+     "heard": false,
+     "standard": 15
     },
     {
      "title": "Experimental Jet Set, Trash and No Star",
@@ -3643,7 +3663,8 @@
     {
      "title": "Peace Sells... but Who's Buying?",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "standard": 8
     },
     {
      "title": "So Far, So Good... So What!",
@@ -3668,12 +3689,14 @@
     {
      "title": "Cryptic Writings",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Risk",
      "year": 1999,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "The World Needs a Hero",
@@ -4775,7 +4798,8 @@
     {
      "title": "13",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "standard": 8
     }
    ]
   },
@@ -5160,7 +5184,8 @@
     {
      "title": "Wonder What's Next",
      "year": 2002,
-     "heard": true
+     "heard": true,
+     "standard": 11
     },
     {
      "title": "This Type of Thinking (Could Do Us In)",
@@ -5269,7 +5294,8 @@
     {
      "title": "Simulation Theory",
      "year": 2018,
-     "heard": true
+     "heard": true,
+     "standard": 11
     },
     {
      "title": "Will of the People",
@@ -5347,7 +5373,8 @@
     {
      "title": "Revolver",
      "year": 1966,
-     "heard": true
+     "heard": true,
+     "standard": 14
     },
     {
      "title": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -5356,7 +5383,8 @@
      "alt": [
       "Sgt Pepper",
       "Sergeant Pepper"
-     ]
+     ],
+     "standard": 13
     },
     {
      "title": "Magical Mystery Tour",
@@ -5602,7 +5630,8 @@
     {
      "title": "We Care a Lot",
      "year": 1985,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Introduce Yourself",
@@ -5734,7 +5763,8 @@
     {
      "title": "My Everything",
      "year": 2014,
-     "heard": true
+     "heard": true,
+     "standard": 12
     },
     {
      "title": "Dangerous Woman",

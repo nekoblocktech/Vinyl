@@ -58,15 +58,36 @@ def original_cover(artist, title):
     """Front cover of the original release, for albums Deezer only has as a special edition."""
     query = urllib.parse.quote(f'releasegroup:"{title}" AND artist:"{artist}"')
     req = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "record-shop/1.0 (github.com/nekoblocktech/Vinyl)"}), timeout=30)
+    for attempt in range(5):
+        try:
+            time.sleep(1.5 + 4 * attempt)     # MusicBrainz answers 503 when busy
+            with req(f"https://musicbrainz.org/ws/2/release-group?fmt=json&limit=5&query={query}") as r:
+                groups = json.load(r)["release-groups"]
+            gid = next(g["id"] for g in groups if norm(g["title"]) == norm(title))
+            url = f"https://coverartarchive.org/release-group/{gid}/front-500"
+            with req(url): return url
+        except Exception as e:
+            print("  no original cover for", title, e)
+
+def itunes(path):
+    """Apple's catalogue, the backup for albums Deezer lacks. It allows about 20 calls a minute."""
+    time.sleep(3.2)
     try:
-        time.sleep(1.1)
-        with req(f"https://musicbrainz.org/ws/2/release-group?fmt=json&limit=5&query={query}") as r:
-            groups = json.load(r)["release-groups"]
-        gid = next(g["id"] for g in groups if norm(g["title"]) == norm(title))
-        url = f"https://coverartarchive.org/release-group/{gid}/front-500"
-        with req(url): return url
+        with urllib.request.urlopen("https://itunes.apple.com/" + path, timeout=30) as r:
+            return json.load(r).get("results", [])
     except Exception as e:
-        print("  no original cover for", title, e)
+        print("  itunes", e); return []
+
+def from_itunes(names, title):
+    term = urllib.parse.quote(f"{names[0]} {title}")
+    res = [{**r, "title": r["collectionName"]} for r in itunes(f"search?entity=album&limit=25&term={term}")
+           if norm(r["artistName"]) in {norm(n) for n in names} and r.get("trackCount", 0) >= 4]
+    hit = pick(res, title)
+    if not hit: return None, []
+    tracks = [{"id": t["trackId"], "title": t["trackName"], "rank": 0, "preview": t.get("previewUrl")}
+              for t in itunes(f"lookup?entity=song&limit=200&id={hit['collectionId']}") if t.get("wrapperType") == "track"]
+    hit["cover_big"] = hit["artworkUrl100"].replace("100x100bb", "600x600bb")
+    return hit, tracks
 
 def main():
     lib = json.loads((ROOT / "data/catalog.json").read_text())
@@ -78,13 +99,13 @@ def main():
         name = band["name"]; print(name, flush=True)
         prev = oldb.get(name, {})
         prevalbums = {a["title"]: a for a in prev.get("albums", [])}
-        done = lambda t: prevalbums.get(t, {}).get("cover") and prevalbums.get(t, {}).get("tracks")
+        done = lambda t: prevalbums.get(t, {}).get("cover") and len(prevalbums.get(t, {}).get("tracks", [])) >= 4   # fewer means a single
         artist, releases = None, []
         if not prev.get("photo") or not all(done(a["title"]) for a in band["albums"]):
             artist, releases = find_artist(band)
         band["photo"] = prev.get("photo") or (artist or {}).get("picture_xl")
         for al in band["albums"]:
-            p = prevalbums.get(al["title"], {})
+            p = prevalbums.get(al["title"], {}) if done(al["title"]) else {}
             hit, tracks = None, []
             if not done(al["title"]):
                 hit = pick([r for r in releases if r.get("record_type") == "album"], al["title"]) or pick(releases, al["title"])
@@ -96,6 +117,8 @@ def main():
                 if hit:
                     tracks = [{"id": t["id"], "title": t["title"], "rank": t.get("rank", 0)}
                               for t in get(f"/album/{hit['id']}/tracks?limit=100").get("data", [])]
+                if len(tracks) < 4:
+                    hit, tracks = from_itunes([al.get("artist", name), name, *band.get("aliases", [])], al["title"])
             al["source"] = (hit or {}).get("title") or p.get("source")
             al["cover"] = (hit or {}).get("cover_big") or p.get("cover")
             al["tracks"] = (tracks or p.get("tracks", []))[:al.get("standard")]   # drop bonus tracks
