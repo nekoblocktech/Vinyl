@@ -109,6 +109,8 @@ def main():
             hit, tracks = None, []
             if not done(al["title"]):
                 hit = pick([r for r in releases if r.get("record_type") == "album"], al["title"]) or pick(releases, al["title"])
+                if not hit and al.get("search"):
+                    hit = pick(releases, al["search"])
                 if not hit:
                     who = al.get("artist", name)
                     res = get("/search/album?q=" + urllib.parse.quote(f'{who} {al["title"]}')).get("data", [])

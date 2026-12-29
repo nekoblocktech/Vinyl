@@ -1106,7 +1106,9 @@
     {
      "title": "The Idler Wheel...",
      "year": 2012,
-     "heard": false
+     "heard": false,
+     "search": "The Idler Wheel Is Wiser Than the Driver of the Screw and Whipping Cords Will Serve You More Than Ropes Will Ever Do",
+     "standard": 10
     },
     {
      "title": "Fetch the Bolt Cutters",
@@ -1473,7 +1475,9 @@
     {
      "title": "39/Smooth",
      "year": 1990,
-     "heard": false
+     "heard": false,
+     "search": "1,039/Smoothed Out Slappy Hours",
+     "standard": 10
     },
     {
      "title": "Kerplunk",
@@ -2031,7 +2035,9 @@
     {
      "title": "Turbo",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "search": "Turbo 30",
+     "standard": 9
     },
     {
      "title": "Ram It Down",
@@ -3015,7 +3021,9 @@
     {
      "title": "Repeater",
      "year": 1990,
-     "heard": false
+     "heard": false,
+     "search": "Repeater + 3 Songs",
+     "standard": 11
     },
     {
      "title": "Steady Diet of Nothing",
@@ -3721,7 +3729,9 @@
     {
      "title": "Thirteen",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "search": "TH1RT3EN",
+     "standard": 13
     },
     {
      "title": "Super Collider",
