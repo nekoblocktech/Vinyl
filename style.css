@@ -1,0 +1,66 @@
+:root{--wood:#2b1b12;--wood2:#3b2618;--paper:#f1e4c6;--ink:#241a12;--mustard:#d69a2d;--rust:#b4462b;--teal:#2f6b63;--dim:#bba98a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Libre Franklin',sans-serif;color:var(--paper);min-height:100vh;
+ background:repeating-linear-gradient(90deg,rgba(0,0,0,.16) 0 2px,transparent 2px 130px),repeating-linear-gradient(178deg,rgba(255,200,140,.035) 0 3px,transparent 3px 11px),var(--wood)}
+a{color:inherit;text-decoration:none}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:6px double var(--mustard);background:#1d120b}
+.sign{font:32px 'Abril Fatface',serif;color:var(--mustard);text-shadow:3px 3px 0 var(--rust)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{font:700 14px 'Courier Prime',monospace;padding:8px 12px;border:1px solid transparent;border-radius:3px}
+nav a:hover,nav a.on{background:var(--paper);color:var(--ink)}
+main{max-width:1120px;margin:0 auto;padding:28px 20px 80px}
+h1{font:40px 'Abril Fatface',serif;margin-bottom:8px}
+h2{font:26px 'Abril Fatface',serif;margin:34px 0 14px}
+.lead{font:15px 'Courier Prime',monospace;color:var(--dim);margin-bottom:22px}
+button,.btn{font:700 14px 'Courier Prime',monospace;background:var(--mustard);color:var(--ink);border:0;border-radius:3px;padding:10px 16px;cursor:pointer;box-shadow:0 3px 0 #7a5314;display:inline-block}
+button.ghost,.btn.ghost{background:transparent;color:var(--paper);border:1px solid var(--dim);box-shadow:none}
+button:disabled{opacity:.5}
+input,textarea,select{font:16px 'Courier Prime',monospace;background:var(--paper);color:var(--ink);border:2px solid #8b6f47;border-radius:3px;padding:10px 12px;width:100%}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.row input[type=search]{max-width:300px}.row select{width:auto}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.crate{border-bottom:10px solid var(--wood2);box-shadow:0 10px 0 -6px #000;padding-bottom:20px}
+.sleeve{position:relative;aspect-ratio:1;overflow:hidden;background:var(--wood2);border-radius:2px;box-shadow:4px 6px 14px rgba(0,0,0,.55);cursor:pointer}
+.sleeve>img,.art{width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s}
+.blank{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font:20px 'Abril Fatface',serif;background:var(--teal);width:100%;height:100%}
+.sleeve.unheard .art{filter:grayscale(1) brightness(.5)}
+.info{position:absolute;inset:0;background:rgba(29,18,11,.9);opacity:0;transition:opacity .2s;display:flex;flex-direction:column;justify-content:center;padding:14px;gap:4px;font:13px 'Courier Prime',monospace}
+.info b{font:19px/1.15 'Abril Fatface',serif;color:var(--mustard)}
+.sleeve:hover .info,.sleeve:focus-within .info,.sleeve.show .info{opacity:1}
+.tick{position:absolute;right:8px;bottom:8px;width:30px;height:30px;padding:0;border-radius:50%;background:rgba(0,0,0,.65);color:var(--paper);box-shadow:none;border:1px solid var(--dim);z-index:2}
+.tick.done{background:var(--teal);border-color:var(--paper)}
+.tag{position:absolute;left:0;top:10px;background:var(--rust);font:700 11px 'Courier Prime',monospace;padding:3px 8px;z-index:1}
+.sleeve.wall>.art{transform:scale(1.12)}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.mode{background:var(--paper);color:var(--ink);padding:18px;border-radius:3px;cursor:pointer;text-align:left;box-shadow:4px 5px 0 #000a;font-family:'Libre Franklin',sans-serif}
+.mode b{display:block;font:22px 'Abril Fatface',serif;margin-bottom:6px;color:var(--rust)}
+.mode span{font-weight:400;font-size:14px}
+.card{max-width:540px;margin:0 auto;background:#1d120b;border:1px solid #6b4a2c;border-radius:6px;padding:22px}
+.card>*+*{margin-top:14px}
+.frame{position:relative;width:100%;max-width:380px;aspect-ratio:1;margin-inline:auto;overflow:hidden;background:#000}
+.frame img{width:100%;height:100%;object-fit:cover}
+.verdict{font:20px 'Abril Fatface',serif}.good{color:#8fd1a0}.bad{color:#ff9a7a}.close{color:var(--mustard)}
+.tracks{list-style:none;font:15px 'Courier Prime',monospace}
+.tracks li{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px dashed #6b4a2c}
+.tracks li span{flex:1}.tracks .n{flex:0 0 26px;color:var(--dim)}
+.tracks button{padding:4px 10px;box-shadow:none}
+.paper{background:var(--paper);color:var(--ink);padding:16px 20px;border-radius:3px}
+.paper .tracks li{border-color:#c4ad82}.paper .n{color:#7b6a4d}
+.album{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:760px){.album{grid-template-columns:minmax(0,1fr)}}
+.deck{position:relative;width:74%;aspect-ratio:1;margin-bottom:20px}
+.deck .cover{position:absolute;inset:0;z-index:2;box-shadow:6px 8px 20px #000a;background:var(--wood2)}
+.disc{position:absolute;inset:3%;border-radius:50%;transition:transform .7s cubic-bezier(.3,.8,.3,1)}
+.disc i{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,var(--rust) 0 17%,transparent 17.5%),conic-gradient(from 20deg,transparent,#fff2 30deg,transparent 70deg,transparent 180deg,#fff2 210deg,transparent 250deg),repeating-radial-gradient(circle,#0c0c0c 0 2px,#1c1c1c 3px 4px)}
+.disc i::after{content:"";position:absolute;left:48.5%;top:48.5%;width:3%;height:3%;border-radius:50%;background:var(--paper)}
+.disc i::before{content:"";position:absolute;left:50%;top:37%;width:2px;height:9%;background:var(--paper)}
+.deck.playing .disc{transform:translateX(36%)}
+.deck.playing .disc i{animation:spin 1.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.solo{width:220px;height:220px;position:relative;margin-inline:auto}.solo .disc{inset:0}.solo.playing .disc{transform:none}
+.photo{aspect-ratio:1;width:100%;object-fit:cover;display:block}
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.time .sleeve b{position:absolute;left:6px;top:6px;background:var(--mustard);color:var(--ink);border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;z-index:2}
+.bar{height:10px;background:#0006;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--mustard)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

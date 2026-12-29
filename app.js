@@ -1,0 +1,390 @@
+'use strict';
+const $ = (s, el = document) => el.querySelector(s);
+const app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const slug = s => s.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const DAY = 864e5;
+
+/* ---------- saved state (stays in this browser) ---------- */
+const KEY = 'recordshop.v1';
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {} };
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let BANDS = [], ALBUMS = [];
+const heard = a => S.heard[a.id] ?? a.heard;
+const genreOf = a => S.genres[a.id] || a.band.genre;
+const myAlbums = () => ALBUMS.filter(heard);
+const myBands = () => BANDS.filter(b => b.albums.some(heard));
+const boxOf = (id, skill) => S.srs[id + ':' + skill]?.box || 0;
+const mastery = a => (Math.min(boxOf(a.id, 'band'), 3) + Math.min(boxOf(a.id, 'title'), 3)) / 6;
+
+/* ---------- answer checking ---------- */
+const norm = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+  .replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '').replace(/ /g, '');
+const plain = t => t.replace(/\s*[\(\[].*?[\)\]]/g, '').replace(/\s+-\s+.*(remaster|version|mix|edit).*$/i, '') || t;
+function dist(a, b) {
+  let row = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) {
+    let prev = row[0]; row[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const t = row[j]; row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t;
+    }
+  }
+  return row[b.length];
+}
+function matches(input, answers) {
+  const x = norm(input);
+  return !!x && answers.some(ans => { const y = norm(ans); return x === y || (y.length > 3 && !/^\d+$/.test(y) && dist(x, y) <= (y.length > 9 ? 2 : 1)); });
+}
+const titleAnswers = a => {
+  const t = a.title, short = t.split(':')[0];
+  return [t, short, plain(t)].concat(t === 'Hardwired... to Self-Destruct' ? ['Hardwired'] : [], t.startsWith('I Brought') ? ['Bullets'] : []);
+};
+const bandAnswers = b => [b.name, ...b.aliases];
+
+/* ---------- spaced repetition ---------- */
+const GAPS = [0, 1, 3, 7, 16, 35];
+function grade(key, result) {           // 'good' | 'close' | 'bad'
+  const c = S.srs[key] || { box: 0, seen: 0, right: 0 };
+  c.seen++;
+  if (result === 'good') { c.box = Math.min(c.box + 1, 5); c.right++; }
+  else if (result === 'bad') c.box = 0;
+  c.due = Date.now() + (result === 'good' ? GAPS[c.box] * DAY - DAY / 4 : 0);
+  S.srs[key] = c; save();
+}
+function schedule(items, n) {
+  const now = Date.now();
+  const score = q => { const c = S.srs[q.key]; return !c ? 1 : c.due <= now ? 0 : 2; };
+  return shuffle(items).sort((a, b) => score(a) - score(b)).slice(0, n);
+}
+
+/* ---------- audio: preview links are fetched fresh because they expire ---------- */
+const audio = new Audio();
+let nowPlaying = null, jsonp = 0, wanted = 0;
+function preview(id) {
+  return new Promise((ok, no) => {
+    const cb = 'dz' + (++jsonp), s = document.createElement('script');
+    const done = () => { delete window[cb]; s.remove(); clearTimeout(t); };
+    const t = setTimeout(() => { done(); no(); }, 8000);
+    window[cb] = d => { done(); d.preview ? ok(d.preview) : no(); };
+    s.onerror = () => { done(); no(); };
+    s.src = `https://api.deezer.com/track/${id}?output=jsonp&callback=${cb}`;
+    document.body.append(s);
+  });
+}
+function stop() { wanted++; audio.pause(); nowPlaying = null; paintPlayer(); }
+async function play(id) {
+  if (nowPlaying === id) return stop();
+  stop(); const mine = wanted;
+  try {
+    const url = await preview(id);
+    if (mine !== wanted) return;
+    audio.src = url; await audio.play(); nowPlaying = id; paintPlayer();
+  } catch (e) { if (mine === wanted) alert('No clip available for this track right now.'); }
+}
+function paintPlayer() {
+  document.querySelectorAll('[data-deck]').forEach(d => d.classList.toggle('playing', !!nowPlaying));
+  document.querySelectorAll('[data-play]').forEach(b => b.textContent = +b.dataset.play === nowPlaying ? (b.dataset.on || '■') : (b.dataset.off || '▶'));
+}
+audio.onended = () => { nowPlaying = null; paintPlayer(); };
+
+/* ---------- shared pieces ---------- */
+const art = a => a.cover ? `<img class="art" src="${esc(a.cover)}" alt="" loading="lazy">` : `<div class="art blank">${esc(a.title)}</div>`;
+function favourites(a) {
+  const picked = a.tracks.filter(t => S.stars[t.id]);
+  return picked.length ? picked : [...a.tracks].sort((x, y) => y.rank - x.rank).slice(0, 2);
+}
+
+/* ---------- views ---------- */
+function wall() {
+  const list = myAlbums();
+  const known = list.filter(a => mastery(a) === 1).length;
+  app.innerHTML = `<h1>The Wall</h1><p class="lead">${known} of ${list.length} sleeves uncovered. A sleeve clears as you learn its band and title. Click one to guess it.</p>
+  <div class="bar"><i style="width:${list.length ? 100 * list.reduce((s, a) => s + mastery(a), 0) / list.length : 0}%"></i></div><br>
+  <div class="row"><button id="go">Start today's session</button></div><br>
+  <div class="grid">${list.map(a => `<div class="sleeve wall" tabindex="0" data-id="${a.id}">${a.cover
+      ? `<img class="art" src="${esc(a.cover)}" alt="Mystery sleeve" style="filter:blur(${(1 - mastery(a)) * 16}px) saturate(${.5 + mastery(a) / 2})">`
+      : '<div class="art blank">?</div>'}</div>`).join('')}</div>`;
+  $('#go').onclick = () => { location.hash = 'practice'; setTimeout(() => startQuiz('daily')); };
+  app.querySelectorAll('.wall').forEach(el => el.onclick = () => {
+    const a = ALBUMS.find(x => x.id === el.dataset.id);
+    if (mastery(a) === 1) location.hash = 'album-' + a.id;
+    else run([Q.band(a), Q.title(a)], 'wall');
+  });
+}
+
+const filters = { q: '', genre: '', only: 'all' };
+function library() {
+  const genres = [...new Set(ALBUMS.map(genreOf))];
+  app.innerHTML = `<h1>Library</h1><p class="lead">Grey sleeves are ones you haven't heard. Hover (or tap) for details, and press + once you've listened.</p>
+  <div class="row"><input type="search" id="q" placeholder="Search band or album" value="${esc(filters.q)}">
+  <select id="g"><option value="">All genres</option>${genres.map(g => `<option ${g === filters.genre ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
+  <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+  <div id="shelves"></div>`;
+  const draw = () => {
+    const list = ALBUMS.filter(a => (!filters.genre || genreOf(a) === filters.genre)
+      && (filters.only === 'all' || (filters.only === 'heard') === heard(a))
+      && norm(a.title + a.band.name + a.band.aliases.join()).includes(norm(filters.q)));
+    $('#shelves').innerHTML = genres.filter(g => list.some(a => genreOf(a) === g)).map(g => `<h2>${esc(g)}</h2><div class="crate grid">${list.filter(a => genreOf(a) === g).map(a => `
+      <div class="sleeve ${heard(a) ? '' : 'unheard'}" tabindex="0" data-id="${a.id}">${art(a)}
+        ${a.band.suggested && !heard(a) ? '<span class="tag">STAFF PICK</span>' : ''}
+        <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(a.band.subgenres.join(', '))}</span></div>
+        <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button>
+      </div>`).join('')}</div>`).join('') || '<p class="lead">Nothing on these shelves.</p>';
+    $('#shelves').querySelectorAll('.sleeve').forEach(el => {
+      const a = ALBUMS.find(x => x.id === el.dataset.id);
+      el.onclick = e => {
+        if (e.target.closest('.tick')) { S.heard[a.id] = !heard(a); save(); draw(); return; }
+        if (matchMedia('(hover: none)').matches && !el.classList.contains('show')) {
+          document.querySelectorAll('.show').forEach(x => x.classList.remove('show')); el.classList.add('show'); return;
+        }
+        location.hash = 'album-' + a.id;
+      };
+      el.onkeydown = e => { if (e.key === 'Enter' && e.target === el) location.hash = 'album-' + a.id; };
+    });
+  };
+  $('#q').oninput = e => { filters.q = e.target.value; draw(); };
+  $('#g').onchange = e => { filters.genre = e.target.value; draw(); };
+  $('#o').onchange = e => { filters.only = e.target.value; draw(); };
+  draw();
+}
+
+function album(id) {
+  const a = ALBUMS.find(x => x.id === id); if (!a) return library();
+  const fav = new Set(favourites(a).map(t => t.id));
+  app.innerHTML = `<div class="album"><div>
+    <div class="deck" data-deck><div class="disc"><i></i></div><div class="cover">${art(a)}</div></div>
+    <h1>${esc(a.title)}</h1>
+    <p class="lead"><a href="#band-${slug(a.band.name)}"><u>${esc(a.band.name)}</u></a> · ${a.year} · ${esc([genreOf(a), ...a.band.subgenres].join(' / '))}</p>
+    <div class="row"><button id="heard" class="${heard(a) ? '' : 'ghost'}">${heard(a) ? '✓ Listened' : 'Mark as listened'}</button>
+    <input id="genre" style="max-width:220px" aria-label="Main genre" value="${esc(genreOf(a))}"></div><br>
+    <textarea id="note" rows="3" placeholder="Your own memory hook…">${esc(S.notes[a.id] || '')}</textarea></div>
+    <div class="paper"><p class="lead" style="color:#7b6a4d">▶ plays a 30-second clip. ★ marks the songs you're quizzed on.</p>
+    <ol class="tracks">${a.tracks.map((t, i) => `<li><span class="n">${i + 1}</span><span>${esc(t.title)}</span>
+      <button data-star="${t.id}" class="ghost" style="color:inherit" aria-label="Favourite">${fav.has(t.id) ? '★' : '☆'}</button>
+      <button data-play="${t.id}" aria-label="Play clip">▶</button></li>`).join('') || '<li>Tracklist not fetched yet.</li>'}</ol></div></div>`;
+  $('#heard').onclick = () => { S.heard[a.id] = !heard(a); save(); album(id); paintPlayer(); };
+  $('#genre').onchange = e => { const v = e.target.value.trim(); if (v && v !== a.band.genre) S.genres[a.id] = v; else delete S.genres[a.id]; save(); };
+  $('#note').oninput = e => { S.notes[a.id] = e.target.value; save(); };
+  app.querySelectorAll('[data-play]').forEach(b => b.onclick = () => play(+b.dataset.play));
+  app.querySelectorAll('[data-star]').forEach(b => b.onclick = () => {
+    if (!a.tracks.some(t => S.stars[t.id])) favourites(a).forEach(t => S.stars[t.id] = true);
+    const k = b.dataset.star; if (S.stars[k]) delete S.stars[k]; else S.stars[k] = true; save(); album(id); paintPlayer();
+  });
+}
+
+const photo = b => b.photo ? `<img class="photo" src="${esc(b.photo)}" alt="" loading="lazy">` : `<div class="photo blank">${esc(b.name)}</div>`;
+function bands() {
+  app.innerHTML = `<h1>Bands</h1><p class="lead">Who's who behind the sleeves.</p><div class="grid">${BANDS.map(b => `
+    <a class="sleeve ${b.albums.some(heard) ? '' : 'unheard'}" href="#band-${slug(b.name)}">${photo(b).replace('class="photo', 'class="art photo')}
+    <div class="info"><b>${esc(b.name)}</b><span>${esc(b.genre)}</span><span>${esc(b.city)}, ${b.formed}</span></div></a>`).join('')}</div>`;
+}
+function band(s) {
+  const b = BANDS.find(x => slug(x.name) === s); if (!b) return bands();
+  app.innerHTML = `<div class="album"><div>${photo(b)}</div><div><h1>${esc(b.name)}</h1>
+    <p class="lead">${esc([b.genre, ...b.subgenres].join(' / '))}<br>Formed ${b.formed} in ${esc(b.city)}, ${esc(b.country)}</p>
+    <div class="paper"><ul class="tracks">${b.members.map(m => `<li><span>${esc(m.name)}</span>${esc(m.role)}</li>`).join('')}</ul></div>
+    <p class="lead">${esc(b.note)}</p></div></div>
+    <h2>Discography</h2><div class="grid">${b.albums.map(a => `<a class="sleeve ${heard(a) ? '' : 'unheard'}" href="#album-${a.id}">${art(a)}
+    <div class="info"><b>${esc(a.title)}</b><span>${a.year}</span></div></a>`).join('')}</div>`;
+}
+
+/* ---------- questions ---------- */
+let hard = false;
+const sleeve = a => {
+  if (!a.cover) return `<div class="frame blank">No cover yet</div>`;
+  const style = hard ? `transform:scale(5);transform-origin:${15 + Math.random() * 70}% ${15 + Math.random() * 70}%` : '';
+  return `<div class="frame"><img src="${esc(a.cover)}" alt="Album cover" style="${style}"></div>${hard ? '<button type="button" class="ghost" data-zoom="5">Zoom out a bit</button>' : ''}`;
+};
+const one = (key, label, answers, shown) => ({ label, answers, shown: shown || answers[0], key });
+const Q = {
+  band: a => ({ key: a.id + ':band', html: () => sleeve(a), fields: [one(a.id + ':band', 'Which band?', bandAnswers(a.band))], reveal: a }),
+  title: a => ({ key: a.id + ':title', html: () => sleeve(a), fields: [one(a.id + ':title', 'Album title?', titleAnswers(a), a.title)], reveal: a }),
+  year: a => ({ key: a.id + ':year', html: () => sleeve({ ...a }) + `<p><b>${esc(a.title)}</b> · ${esc(a.band.name)}</p>`,
+    fields: [{ ...one(a.id + ':year', 'Release year?', [String(a.year)]), near: 1, numeric: true }], reveal: a }),
+  genre: a => ({ key: a.id + ':genre', html: () => sleeve(a) + `<p><b>${esc(a.title)}</b> · ${esc(a.band.name)}</p>`,
+    fields: [one(a.id + ':genre', 'Genre?', [genreOf(a), ...a.band.subgenres], [genreOf(a), ...a.band.subgenres].join(' / '))], reveal: a }),
+  tracklist: a => ({ key: a.id + ':tracklist', reveal: a,
+    html: () => `<div class="paper"><ol class="tracks">${a.tracks.map((t, i) => `<li><span class="n">${i + 1}</span><span>${esc(norm(plain(t.title)) === norm(a.title) ? '— title track —' : t.title)}</span></li>`).join('')}</ol></div>`,
+    fields: [one(a.id + ':tracklist', 'Which album is this?', titleAnswers(a), a.title)] }),
+  clip: (a, t) => ({ key: 't' + t.id + ':clip', reveal: a, track: t,
+    html: () => `<div class="solo" data-deck><div class="disc"><i></i></div></div><button type="button" data-play="${t.id}" data-off="▶ Drop the needle" data-on="■ Lift the needle">▶ Drop the needle</button>`,
+    fields: [one('t' + t.id + ':clip', 'Song title?', [plain(t.title), t.title]), one('t' + t.id + ':clipband', 'Which band?', bandAnswers(a.band))] }),
+  photo: b => ({ key: slug(b.name) + ':photo', band: b, html: () => `<div class="frame">${photo(b)}</div>`,
+    fields: [one(slug(b.name) + ':photo', 'Which band is this?', bandAnswers(b))] }),
+  facts: b => {
+    const id = slug(b.name), m = b.members[Math.random() * b.members.length | 0];
+    const same = b.members.filter(x => x.role === m.role);
+    const kind = shuffle(['member', 'member', 'origin', 'formed'])[0];
+    const head = () => `<div class="frame">${photo(b)}</div><h2 style="margin:8px 0">${esc(b.name)}</h2>`;
+    const f = kind === 'member' ? one(`${id}:m:${m.name}`, `Who? Role: ${m.role}`, same.flatMap(x => [x.name, x.name.split(' ').pop()]), same.map(x => x.name).join(' or '))
+      : kind === 'origin' ? one(id + ':origin', 'From which city or country?', [b.city, b.country].concat(b.country === 'USA' ? ['United States', 'US', 'America'] : ['UK', 'United Kingdom']), `${b.city}, ${b.country}`)
+      : { ...one(id + ':formed', 'Formed in which year? (within 2 is fine)', [String(b.formed)]), ok: 2, numeric: true };
+    return { key: f.key, band: b, html: head, fields: [f] };
+  },
+};
+const playable = a => a.tracks.length > 0;
+const pool = {
+  band: () => myAlbums().filter(a => a.cover).map(Q.band),
+  title: () => myAlbums().filter(a => a.cover).map(Q.title),
+  year: () => myAlbums().map(Q.year),
+  genre: () => myAlbums().map(Q.genre),
+  tracklist: () => myAlbums().filter(playable).map(Q.tracklist),
+  clip: () => myAlbums().filter(playable).flatMap(a => favourites(a).map(t => Q.clip(a, t))),
+  photo: () => myBands().filter(b => b.photo).map(Q.photo),
+  facts: () => myBands().flatMap(b => [Q.facts(b), Q.facts(b)]),
+  daily: () => ['band', 'title', 'year', 'genre', 'tracklist', 'clip', 'photo', 'facts'].flatMap(k => schedule(pool[k](), 3)),
+};
+const MODES = [
+  ['daily', "Today's session", 'A mix of whatever is due or new.'],
+  ['band', 'Cover → band', 'See the sleeve, name who made it.'],
+  ['title', 'Cover → title', 'Name the album.'],
+  ['year', 'Release year', 'When did it drop?'],
+  ['genre', 'Genre', 'File it in the right crate.'],
+  ['tracklist', 'Tracklist → album', 'The whole back cover, no title.'],
+  ['recall', 'Tracklist from memory', 'Type every song on one album.'],
+  ['clip', 'Needle drop', 'Hear a clip, name song and band.'],
+  ['photo', 'Band photo', 'Who are these people?'],
+  ['facts', 'Band facts', 'Members, hometown, year formed.'],
+  ['timeline', 'Timeline', 'Put four albums in release order.'],
+];
+function practice() {
+  app.innerHTML = `<h1>Practice</h1><p class="lead">Small spelling slips are forgiven. Only albums you've heard are quizzed.</p>
+  <label class="row lead"><input type="checkbox" id="hard" style="width:auto" ${hard ? 'checked' : ''}> Hard mode: covers start zoomed right in</label>
+  <div class="modes">${MODES.map(([k, t, d]) => `<button class="mode" data-m="${k}"><b>${t}</b><span>${d}</span></button>`).join('')}</div>`;
+  $('#hard').onchange = e => hard = e.target.checked;
+  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => startQuiz(b.dataset.m));
+}
+function startQuiz(mode) {
+  if (mode === 'timeline') return timeline();
+  if (mode === 'recall') return recallPicker();
+  const items = mode === 'daily' ? shuffle(pool.daily()).slice(0, 15) : schedule(pool[mode](), 10);
+  run(items, mode);
+}
+function run(queue, mode) {
+  let i = 0, right = 0;
+  const total = queue.length, retried = new Set();
+  if (!total) { app.innerHTML = '<p class="lead">Nothing to quiz here yet. The music data may still be loading onto GitHub.</p>'; return; }
+  const next = () => {
+    stop();
+    if (i >= queue.length) {
+      app.innerHTML = `<div class="card"><h1>Side ${right === total ? 'A' : 'B'} finished</h1><p class="lead">${right} of ${total} right first time.</p>
+        <div class="row"><button id="again">Go again</button><button class="ghost" id="back">Back</button></div></div>`;
+      $('#again').onclick = () => mode === 'wall' ? wall() : startQuiz(mode);
+      $('#back').onclick = () => mode === 'wall' ? wall() : practice();
+      return;
+    }
+    const q = queue[i];
+    app.innerHTML = `<form class="card" autocomplete="off"><p class="lead">${i + 1} / ${queue.length}</p>${q.html()}
+      ${q.fields.map((f, n) => `<label>${esc(f.label)}<input name="f${n}" ${f.numeric ? 'inputmode="numeric"' : ''} autocapitalize="off" spellcheck="false"></label>`).join('')}
+      <div id="result"></div><div class="row"><button id="submit">Check</button><button type="button" class="ghost" id="quit">Quit</button></div></form>`;
+    const form = $('form');
+    form.querySelector('input')?.focus();
+    form.querySelectorAll('[data-play]').forEach(b => b.onclick = () => play(+b.dataset.play));
+    form.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => {
+      const s = +b.dataset.zoom - 1.3; b.dataset.zoom = s; $('.frame img', form).style.transform = `scale(${Math.max(1, s)})`;
+    });
+    $('#quit').onclick = () => { stop(); mode === 'wall' ? wall() : practice(); };
+    let checked = false, results;
+    const commit = () => {
+      q.fields.forEach((f, n) => grade(f.key, results[n]));
+      const ok = results.every(r => r === 'good');
+      if (ok && !retried.has(q)) right++;
+      if (results.includes('bad') && !retried.has(q) && mode !== 'wall') { retried.add(q); queue.push(q); }
+      i++; next();
+    };
+    form.onsubmit = e => {
+      e.preventDefault();
+      if (checked) return commit();
+      checked = true;
+      results = q.fields.map((f, n) => {
+        const v = form['f' + n].value; form['f' + n].readOnly = true;
+        if (f.numeric) { const d = Math.abs(+v - +f.answers[0]); return v.trim() && d <= (f.ok || 0) ? 'good' : v.trim() && d <= (f.near || 0) ? 'close' : 'bad'; }
+        return matches(v, f.answers) ? 'good' : 'bad';
+      });
+      const img = $('.frame img', form); if (img) img.style.transform = '';
+      const a = q.reveal;
+      $('#result').innerHTML = q.fields.map((f, n) => `<p class="verdict ${results[n]}">${{ good: 'Correct', close: 'So close', bad: 'Not quite' }[results[n]]}: ${esc(f.shown)}</p>`).join('')
+        + (a ? `<p class="lead">${esc(a.title)} · ${esc(a.band.name)} · ${a.year}${S.notes[a.id] ? '<br>Your note: ' + esc(S.notes[a.id]) : ''}</p>` : '')
+        + (results.includes('bad') ? '<button type="button" class="ghost" id="override">I was right</button>' : '');
+      $('#override')?.addEventListener('click', () => { results = results.map(() => 'good'); commit(); });
+      $('#submit').textContent = 'Next'; $('#submit').focus();
+    };
+  };
+  next();
+}
+function recallPicker() {
+  const list = myAlbums().filter(playable);
+  app.innerHTML = `<h1>Tracklist from memory</h1><p class="lead">Pick an album.</p><div class="grid">${list.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}<div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span></div></div>`).join('')}</div>`;
+  app.querySelectorAll('[data-id]').forEach(el => el.onclick = () => recall(list.find(a => a.id === el.dataset.id)));
+}
+function recall(a) {
+  const got = new Set(); let over = false;
+  app.innerHTML = `<div class="card"><h2 style="margin:0">${esc(a.title)}</h2><p class="lead">${esc(a.band.name)}</p>
+    <form autocomplete="off"><input id="g" placeholder="Type a song and press Enter" spellcheck="false"></form><p id="count" class="lead"></p>
+    <div class="paper"><ol class="tracks" id="list"></ol></div><button class="ghost" id="end">Give up</button></div>`;
+  const draw = () => {
+    $('#count').textContent = `${got.size} of ${a.tracks.length}`;
+    $('#list').innerHTML = a.tracks.map((t, n) => `<li><span class="n">${n + 1}</span><span>${got.has(t.id) ? esc(t.title) : over ? `<i style="color:var(--rust)">${esc(t.title)}</i>` : '……'}</span></li>`).join('');
+  };
+  const end = () => { if (over) return; over = true; grade(a.id + ':recall', got.size === a.tracks.length ? 'good' : got.size >= a.tracks.length * .6 ? 'close' : 'bad'); $('#end').textContent = 'Pick another'; $('#end').onclick = recallPicker; draw(); };
+  $('form').onsubmit = e => {
+    e.preventDefault(); if (over) return;
+    const hit = a.tracks.find(t => !got.has(t.id) && matches($('#g').value, [plain(t.title), t.title]));
+    if (hit) { got.add(hit.id); $('#g').value = ''; draw(); if (got.size === a.tracks.length) end(); }
+    else $('#g').select();
+  };
+  $('#end').onclick = end; draw(); $('#g').focus();
+}
+function timeline() {
+  const years = new Set();
+  const four = shuffle(myAlbums()).filter(a => !years.has(a.year) && years.add(a.year)).slice(0, 4);
+  if (four.length < 4) { app.innerHTML = '<p class="lead">You need four albums from different years.</p>'; return; }
+  let picked = [];
+  app.innerHTML = `<h1>Timeline</h1><p class="lead">Click the sleeves from oldest to newest.</p><div class="time">${four.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}</div>`).join('')}</div><div id="result"></div>`;
+  app.querySelectorAll('[data-id]').forEach(el => el.onclick = () => {
+    if (picked.includes(el.dataset.id) || picked.length === 4) return;
+    picked.push(el.dataset.id); el.insertAdjacentHTML('beforeend', `<b>${picked.length}</b>`);
+    if (picked.length < 4) return;
+    const order = [...four].sort((x, y) => x.year - y.year);
+    const ok = order.every((a, n) => a.id === picked[n]);
+    $('#result').innerHTML = `<br><p class="verdict ${ok ? 'good' : 'bad'}">${ok ? 'Perfect order' : 'Not quite'}</p><ol class="tracks">${order.map(a => `<li><span>${esc(a.title)} · ${esc(a.band.name)}</span>${a.year}</li>`).join('')}</ol><br><button id="again">Next four</button>`;
+    $('#again').onclick = timeline;
+  });
+}
+
+function ledger() {
+  const skills = [['band', 'Band from cover'], ['title', 'Title from cover'], ['year', 'Release year'], ['genre', 'Genre'], ['tracklist', 'Tracklist']];
+  const list = myAlbums();
+  const score = b => { const al = b.albums.filter(heard); return al.reduce((s, a) => s + skills.reduce((t, [k]) => t + Math.min(boxOf(a.id, k), 3), 0), 0) / (al.length * skills.length * 3); };
+  const bar = v => `<div class="bar"><i style="width:${Math.round(v * 100)}%"></i></div>`;
+  app.innerHTML = `<h1>Ledger</h1><h2>By skill</h2>${skills.map(([k, l]) => { const v = list.reduce((s, a) => s + Math.min(boxOf(a.id, k), 3), 0) / (3 * list.length || 1); return `<p>${l} · ${Math.round(v * 100)}%</p>${bar(v)}<br>`; }).join('')}
+  <h2>By band, weakest first</h2>${myBands().sort((a, b) => score(a) - score(b)).map(b => `<p>${esc(b.name)} · ${Math.round(score(b) * 100)}%</p>${bar(score(b))}<br>`).join('')}
+  <h2>Move your progress</h2><p class="lead">Progress stays in this browser. To move it to your phone, copy this text there and press Load.</p>
+  <textarea id="data" rows="4">${esc(JSON.stringify(S))}</textarea><br><br><button id="load">Load</button>`;
+  $('#load').onclick = () => {
+    try { const d = JSON.parse($('#data').value); if (!d.srs || !d.heard) throw 0; Object.assign(S, d); save(); ledger(); }
+    catch (e) { alert("That doesn't look like saved progress."); }
+  };
+}
+
+function route() {
+  stop();
+  const h = location.hash.slice(1) || 'wall';
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.hash === '#' + h));
+  if (h.startsWith('album-')) album(h.slice(6));
+  else if (h.startsWith('band-')) band(h.slice(5));
+  else ({ wall, library, bands, practice, ledger }[h] || wall)();
+  scrollTo(0, 0);
+}
+
+(async () => {
+  const load = f => fetch(f, { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const data = await load('data/library.json') || await load('data/catalog.json');
+  if (!data) { app.innerHTML = '<p class="lead">Could not load the music data.</p>'; return; }
+  BANDS = data.bands;
+  BANDS.forEach(b => b.albums.forEach(a => { a.band = b; a.id = slug(b.name + ' ' + a.title); a.tracks = a.tracks || []; ALBUMS.push(a); }));
+  addEventListener('hashchange', route); route();
+})();

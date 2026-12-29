@@ -1,0 +1,916 @@
+{
+ "bands": [
+  {
+   "name": "Pierce the Veil",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo",
+    "Alternative rock"
+   ],
+   "city": "San Diego",
+   "country": "USA",
+   "formed": 2006,
+   "members": [
+    {
+     "name": "Vic Fuentes",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Tony Perry",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jaime Preciado",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [
+    "PTV"
+   ],
+   "suggested": false,
+   "note": "Mike Fuentes was the drummer until 2017.",
+   "albums": [
+    {
+     "title": "A Flair for the Dramatic",
+     "year": 2007,
+     "heard": true
+    },
+    {
+     "title": "Selfish Machines",
+     "year": 2010,
+     "heard": true
+    },
+    {
+     "title": "Collide with the Sky",
+     "year": 2012,
+     "heard": true
+    },
+    {
+     "title": "Misadventures",
+     "year": 2016,
+     "heard": true
+    },
+    {
+     "title": "The Jaws of Life",
+     "year": 2023,
+     "heard": true
+    }
+   ]
+  },
+  {
+   "name": "My Chemical Romance",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo",
+    "Pop punk"
+   ],
+   "city": "Newark",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Gerard Way",
+     "role": "Vocals"
+    },
+    {
+     "name": "Ray Toro",
+     "role": "Guitar"
+    },
+    {
+     "name": "Frank Iero",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mikey Way",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [
+    "MCR"
+   ],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "I Brought You My Bullets, You Brought Me Your Love",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Three Cheers for Sweet Revenge",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "The Black Parade",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Danger Days: The True Lives of the Fabulous Killjoys",
+     "year": 2010,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "genre": "Funk rock",
+   "subgenres": [
+    "Alternative rock",
+    "Funk metal"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1983,
+   "members": [
+    {
+     "name": "Anthony Kiedis",
+     "role": "Vocals"
+    },
+    {
+     "name": "Flea",
+     "role": "Bass"
+    },
+    {
+     "name": "John Frusciante",
+     "role": "Guitar"
+    },
+    {
+     "name": "Chad Smith",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [
+    "RHCP",
+    "Chili Peppers"
+   ],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "The Red Hot Chili Peppers",
+     "year": 1984,
+     "heard": true
+    },
+    {
+     "title": "Freaky Styley",
+     "year": 1985,
+     "heard": true
+    },
+    {
+     "title": "The Uplift Mofo Party Plan",
+     "year": 1987,
+     "heard": true
+    },
+    {
+     "title": "Mother's Milk",
+     "year": 1989,
+     "heard": true
+    },
+    {
+     "title": "Blood Sugar Sex Magik",
+     "year": 1991,
+     "heard": true
+    },
+    {
+     "title": "One Hot Minute",
+     "year": 1995,
+     "heard": true
+    },
+    {
+     "title": "Californication",
+     "year": 1999,
+     "heard": true
+    },
+    {
+     "title": "By the Way",
+     "year": 2002,
+     "heard": true
+    },
+    {
+     "title": "Stadium Arcadium",
+     "year": 2006,
+     "heard": true
+    },
+    {
+     "title": "I'm with You",
+     "year": 2011,
+     "heard": true
+    },
+    {
+     "title": "The Getaway",
+     "year": 2016,
+     "heard": true
+    },
+    {
+     "title": "Unlimited Love",
+     "year": 2022,
+     "heard": true
+    },
+    {
+     "title": "Return of the Dream Canteen",
+     "year": 2022,
+     "heard": true
+    }
+   ]
+  },
+  {
+   "name": "Pearl Jam",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative rock",
+    "Hard rock"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1990,
+   "members": [
+    {
+     "name": "Eddie Vedder",
+     "role": "Vocals"
+    },
+    {
+     "name": "Stone Gossard",
+     "role": "Rhythm guitar"
+    },
+    {
+     "name": "Mike McCready",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Jeff Ament",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Drummer Matt Cameron (1998-2025) has left.",
+   "albums": [
+    {
+     "title": "Ten",
+     "year": 1991,
+     "heard": true
+    },
+    {
+     "title": "Vs.",
+     "year": 1993,
+     "heard": true
+    },
+    {
+     "title": "Vitalogy",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "No Code",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Yield",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Binaural",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Riot Act",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Pearl Jam",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Backspacer",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Lightning Bolt",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Gigaton",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Dark Matter",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Soundgarden",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative metal",
+    "Hard rock"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1984,
+   "members": [
+    {
+     "name": "Chris Cornell",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Kim Thayil",
+     "role": "Guitar"
+    },
+    {
+     "name": "Ben Shepherd",
+     "role": "Bass"
+    },
+    {
+     "name": "Matt Cameron",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Classic line-up.",
+   "albums": [
+    {
+     "title": "Ultramega OK",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Louder Than Love",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Badmotorfinger",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Superunknown",
+     "year": 1994,
+     "heard": true
+    },
+    {
+     "title": "Down on the Upside",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "King Animal",
+     "year": 2012,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Nirvana",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative rock",
+    "Punk rock"
+   ],
+   "city": "Aberdeen",
+   "country": "USA",
+   "formed": 1987,
+   "members": [
+    {
+     "name": "Kurt Cobain",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Krist Novoselic",
+     "role": "Bass"
+    },
+    {
+     "name": "Dave Grohl",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Bleach",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Nevermind",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "In Utero",
+     "year": 1993,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Alice in Chains",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative metal",
+    "Sludge metal"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1987,
+   "members": [
+    {
+     "name": "Layne Staley",
+     "role": "Original vocals"
+    },
+    {
+     "name": "Jerry Cantrell",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Mike Inez",
+     "role": "Bass"
+    },
+    {
+     "name": "Sean Kinney",
+     "role": "Drums"
+    },
+    {
+     "name": "William DuVall",
+     "role": "Vocals, guitar"
+    }
+   ],
+   "aliases": [
+    "AIC"
+   ],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Facelift",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Dirt",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Alice in Chains",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Black Gives Way to Blue",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "The Devil Put Dinosaurs Here",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Rainier Fog",
+     "year": 2018,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Radiohead",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Art rock",
+    "Electronic rock"
+   ],
+   "city": "Abingdon",
+   "country": "England",
+   "formed": 1985,
+   "members": [
+    {
+     "name": "Thom Yorke",
+     "role": "Vocals, guitar, piano"
+    },
+    {
+     "name": "Jonny Greenwood",
+     "role": "Lead guitar, keyboards"
+    },
+    {
+     "name": "Ed O'Brien",
+     "role": "Guitar"
+    },
+    {
+     "name": "Colin Greenwood",
+     "role": "Bass"
+    },
+    {
+     "name": "Philip Selway",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "Pablo Honey",
+     "year": 1993,
+     "heard": true
+    },
+    {
+     "title": "The Bends",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "OK Computer",
+     "year": 1997,
+     "heard": true
+    },
+    {
+     "title": "Kid A",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Amnesiac",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Hail to the Thief",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "In Rainbows",
+     "year": 2007,
+     "heard": true
+    },
+    {
+     "title": "The King of Limbs",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "A Moon Shaped Pool",
+     "year": 2016,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Audioslave",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Hard rock",
+    "Post-grunge"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Chris Cornell",
+     "role": "Vocals"
+    },
+    {
+     "name": "Tom Morello",
+     "role": "Guitar"
+    },
+    {
+     "name": "Tim Commerford",
+     "role": "Bass"
+    },
+    {
+     "name": "Brad Wilk",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "Audioslave",
+     "year": 2002,
+     "heard": true
+    },
+    {
+     "title": "Out of Exile",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Revelations",
+     "year": 2006,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "System of a Down",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Nu metal",
+    "Progressive metal"
+   ],
+   "city": "Glendale",
+   "country": "USA",
+   "formed": 1994,
+   "members": [
+    {
+     "name": "Serj Tankian",
+     "role": "Vocals"
+    },
+    {
+     "name": "Daron Malakian",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Shavo Odadjian",
+     "role": "Bass"
+    },
+    {
+     "name": "John Dolmayan",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [
+    "SOAD"
+   ],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "System of a Down",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Toxicity",
+     "year": 2001,
+     "heard": true
+    },
+    {
+     "title": "Steal This Album!",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Mezmerize",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Hypnotize",
+     "year": 2005,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Deftones",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Nu metal",
+    "Shoegaze"
+   ],
+   "city": "Sacramento",
+   "country": "USA",
+   "formed": 1988,
+   "members": [
+    {
+     "name": "Chino Moreno",
+     "role": "Vocals"
+    },
+    {
+     "name": "Stephen Carpenter",
+     "role": "Guitar"
+    },
+    {
+     "name": "Abe Cunningham",
+     "role": "Drums"
+    },
+    {
+     "name": "Frank Delgado",
+     "role": "Keyboards, turntables"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Adrenaline",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Around the Fur",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "White Pony",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Deftones",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Saturday Night Wrist",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Diamond Eyes",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Koi No Yokan",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Gore",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Ohms",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Private Music",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Pantera",
+   "genre": "Groove metal",
+   "subgenres": [
+    "Thrash metal",
+    "Heavy metal"
+   ],
+   "city": "Arlington",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "Phil Anselmo",
+     "role": "Vocals"
+    },
+    {
+     "name": "Dimebag Darrell",
+     "role": "Guitar"
+    },
+    {
+     "name": "Rex Brown",
+     "role": "Bass"
+    },
+    {
+     "name": "Vinnie Paul",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Classic line-up. The 1980s independent albums are left out.",
+   "albums": [
+    {
+     "title": "Cowboys from Hell",
+     "year": 1990,
+     "heard": true
+    },
+    {
+     "title": "Vulgar Display of Power",
+     "year": 1992,
+     "heard": true
+    },
+    {
+     "title": "Far Beyond Driven",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "The Great Southern Trendkill",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Reinventing the Steel",
+     "year": 2000,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Metallica",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "James Hetfield",
+     "role": "Vocals, rhythm guitar"
+    },
+    {
+     "name": "Lars Ulrich",
+     "role": "Drums"
+    },
+    {
+     "name": "Kirk Hammett",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Robert Trujillo",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Kill 'Em All",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Ride the Lightning",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Master of Puppets",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "...And Justice for All",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Metallica",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Load",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Reload",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "St. Anger",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Death Magnetic",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Hardwired... to Self-Destruct",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "72 Seasons",
+     "year": 2023,
+     "heard": false
+    }
+   ]
+  }
+ ]
+}
