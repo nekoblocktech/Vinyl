@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- saved state (stays in this browser) ---------- */
 const KEY = 'recordshop.v1';
-let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {} };
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {} };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -123,15 +123,15 @@ const filters = { q: '', genre: '', only: 'all', sort: 'genre' };
 const sortName = b => b.name.replace(/^(The|A) /, '');
 function library() {
   const genres = [...new Set(ALBUMS.map(genreOf))].sort();
-  app.innerHTML = `<h1>Library</h1><p class="lead">Grey sleeves are ones you haven't heard. Hover (or tap) for details. The + there marks an album as listened.</p>
+  app.innerHTML = `<h1>Library</h1><p class="lead">Grey sleeves are ones you haven't heard. Hover (or tap) for details. The + there marks an album as listened, and ☆ adds it to your favourites.</p>
   <div class="row"><input type="search" id="q" placeholder="Search band or album" value="${esc(filters.q)}">
   <select id="g"><option value="">All genres</option>${genres.map(g => `<option ${g === filters.genre ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
-  <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select>
+  <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet'], ['fav', '★ Favourites']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select>
   <select id="s" aria-label="Sort"><option value="genre">By genre</option><option value="az" ${filters.sort === 'az' ? 'selected' : ''}>Artist A–Z</option></select></div>
   <div id="shelves"></div>`;
   const draw = () => {
     const list = ALBUMS.filter(a => (!filters.genre || genreOf(a) === filters.genre)
-      && (filters.only === 'all' || (filters.only === 'heard') === heard(a))
+      && (filters.only === 'all' || (filters.only === 'fav' ? !!S.favs[a.id] : (filters.only === 'heard') === heard(a)))
       && norm(a.title + a.band.name + a.band.aliases.join()).includes(norm(filters.q)));
     const az = filters.sort === 'az';
     const shelf = a => az ? sortName(a.band)[0].toUpperCase() : genreOf(a);
@@ -140,11 +140,13 @@ function library() {
     $('#shelves').innerHTML = shelves.map(g => `<h2>${esc(g)}</h2><div class="crate grid">${sorted.filter(a => shelf(a) === g).map(a => `
       <div class="sleeve ${heard(a) ? '' : 'unheard'}" tabindex="0" data-id="${a.id}">${art(a)}
         <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(a.band.subgenres.join(', '))}</span>
+        <button class="fav ${S.favs[a.id] ? 'on' : ''}" title="${S.favs[a.id] ? 'Remove from favourites' : 'Add to favourites'}" aria-label="Toggle favourite">${S.favs[a.id] ? '★' : '☆'}</button>
         <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button></div>
       </div>`).join('')}</div>`).join('') || '<p class="lead">Nothing on these shelves.</p>';
     $('#shelves').querySelectorAll('.sleeve').forEach(el => {
       const a = ALBUMS.find(x => x.id === el.dataset.id);
       el.onclick = e => {
+        if (e.target.closest('.fav')) { if (S.favs[a.id]) delete S.favs[a.id]; else S.favs[a.id] = true; save(); draw(); return; }
         if (e.target.closest('.tick')) { S.heard[a.id] = !heard(a); save(); draw(); return; }
         if (matchMedia('(hover: none)').matches && !el.classList.contains('show')) {
           document.querySelectorAll('.show').forEach(x => x.classList.remove('show')); el.classList.add('show'); return;
