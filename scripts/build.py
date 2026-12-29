@@ -19,7 +19,7 @@ def get(path):
     return {}
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", s.replace("ı", "i").replace("Æ", "Ae")).encode("ascii", "ignore").decode().lower()
+    s = unicodedata.normalize("NFKD", s.replace("ı", "i").replace("Æ", "Ae").replace("æ", "ae")).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]", "", s.replace("&", "and"))
 
 def base(s):

@@ -5891,12 +5891,14 @@
     {
      "title": "Exile on Main St.",
      "year": 1972,
-     "heard": false
+     "heard": false,
+     "search": "Exile On Main Street"
     },
     {
      "title": "Goats Head Soup",
      "year": 1973,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "It's Only Rock 'n' Roll",
@@ -6003,17 +6005,20 @@
     {
      "title": "My Generation",
      "year": 1965,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "A Quick One",
      "year": 1966,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "The Who Sell Out",
      "year": 1967,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Tommy",
@@ -6023,17 +6028,20 @@
     {
      "title": "Who's Next",
      "year": 1971,
-     "heard": false
+     "heard": false,
+     "standard": 9
     },
     {
      "title": "Quadrophenia",
      "year": 1973,
-     "heard": false
+     "heard": false,
+     "standard": 17
     },
     {
      "title": "The Who by Numbers",
      "year": 1975,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Who Are You",
@@ -6048,7 +6056,8 @@
     {
      "title": "It's Hard",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Endless Wire",
@@ -7166,7 +7175,8 @@
     {
      "title": "Close to the Edge",
      "year": 1972,
-     "heard": false
+     "heard": false,
+     "standard": 3
     },
     {
      "title": "Tales from Topographic Oceans",
@@ -7226,7 +7236,8 @@
     {
      "title": "Fly from Here",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "search": "Fly From Here"
     },
     {
      "title": "Heaven & Earth",
@@ -7725,7 +7736,8 @@
     {
      "title": "Aftershock",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Bad Magic",
@@ -7837,7 +7849,8 @@
     {
      "title": "Blizzard of Ozz",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "standard": 9
     },
     {
      "title": "Diary of a Madman",
@@ -8212,7 +8225,8 @@
     {
      "title": "Leprosy",
      "year": 1988,
-     "heard": false
+     "heard": false,
+     "standard": 8
     },
     {
      "title": "Spiritual Healing",
@@ -8237,7 +8251,8 @@
     {
      "title": "The Sound of Perseverance",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "standard": 9
     }
    ]
   },
@@ -8299,7 +8314,8 @@
     {
      "title": "Chaos A.D.",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Roots",
@@ -8597,7 +8613,8 @@
     {
      "title": ".5: The Gray Chapter",
      "year": 2014,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "We Are Not Your Kind",
@@ -8741,7 +8758,8 @@
     {
      "title": "Time for Annihilation",
      "year": 2010,
-     "heard": false
+     "heard": false,
+     "search": "Time for Annihilation... On the Record and On the Road"
     },
     {
      "title": "The Connection",
@@ -9088,7 +9106,8 @@
     {
      "title": "One by One",
      "year": 2002,
-     "heard": false
+     "heard": false,
+     "standard": 11
     },
     {
      "title": "In Your Honor",
@@ -9171,7 +9190,8 @@
     {
      "title": "Siamese Dream",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Mellon Collie and the Infinite Sadness",
@@ -9181,7 +9201,8 @@
     {
      "title": "Adore",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "standard": 16
     },
     {
      "title": "Machina/The Machines of God",
@@ -9206,7 +9227,8 @@
     {
      "title": "Shiny and Oh So Bright, Vol. 1",
      "year": 2018,
-     "heard": false
+     "heard": false,
+     "search": "Shiny And Oh So Bright, Vol. 1 / LP: No Past. No Future. No Sun."
     },
     {
      "title": "Cyr",
@@ -9278,7 +9300,8 @@
     {
      "title": "Indie Cindy",
      "year": 2014,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Head Carrier",
@@ -9288,7 +9311,8 @@
     {
      "title": "Beneath the Eyrie",
      "year": 2019,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Doggerel",
@@ -9544,12 +9568,14 @@
     {
      "title": "Ramones",
      "year": 1976,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Leave Home",
      "year": 1977,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Rocket to Russia",
@@ -9836,7 +9862,8 @@
     {
      "title": "How Could Hell Be Any Worse?",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "Into the Unknown",
@@ -9906,7 +9933,8 @@
     {
      "title": "The Dissent of Man",
      "year": 2010,
-     "heard": false
+     "heard": false,
+     "standard": 15
     },
     {
      "title": "True North",
@@ -10300,12 +10328,14 @@
     {
      "title": "Unknown Pleasures",
      "year": 1979,
-     "heard": false
+     "heard": false,
+     "standard": 10
     },
     {
      "title": "Closer",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "standard": 9
     }
    ]
   },
@@ -10430,7 +10460,8 @@
     {
      "title": "Kaleidoscope",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Juju",
@@ -10569,7 +10600,8 @@
     {
      "title": "Pygmalion",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "standard": 9
     },
     {
      "title": "Slowdive",

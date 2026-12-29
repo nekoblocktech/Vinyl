@@ -23,7 +23,7 @@ const boxOf = (id, skill) => S.srs[id + ':' + skill]?.box || 0;
 const mastery = a => (Math.min(boxOf(a.id, 'band'), 3) + Math.min(boxOf(a.id, 'title'), 3)) / 6;
 
 /* ---------- answer checking ---------- */
-const norm = s => String(s).replace(/ı/g, 'i').replace(/Æ/g, 'Ae').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+const norm = s => String(s).replace(/ı/g, 'i').replace(/Æ/g, 'Ae').replace(/æ/g, 'ae').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '').replace(/ /g, '');
 const plain = t => t.replace(/\s*[\(\[].*?[\)\]]/g, '').replace(/\s+-\s+.*(remaster|version|mix|edit).*$/i, '') || t;
 function dist(a, b) {
