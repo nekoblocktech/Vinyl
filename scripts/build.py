@@ -63,7 +63,7 @@ def main():
             p = prevalbums.get(al["title"], {})
             al["cover"] = (hit or {}).get("cover_big") or p.get("cover")
             al["source"] = (hit or {}).get("title") or p.get("source")
-            al["tracks"] = tracks or p.get("tracks", [])
+            al["tracks"] = (tracks or p.get("tracks", []))[:al.get("standard")]   # drop bonus tracks
             if not al["cover"] or not al["tracks"]:
                 missing.append(f"{name} - {al['title']}")
     lib["missing"] = missing

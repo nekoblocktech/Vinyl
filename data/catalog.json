@@ -166,7 +166,8 @@
     {
      "title": "Mother's Milk",
      "year": 1989,
-     "heard": true
+     "heard": true,
+     "standard": 13
     },
     {
      "title": "Blood Sugar Sex Magik",
@@ -191,7 +192,8 @@
     {
      "title": "Stadium Arcadium",
      "year": 2006,
-     "heard": true
+     "heard": true,
+     "standard": 28
     },
     {
      "title": "I'm with You",
@@ -255,12 +257,14 @@
     {
      "title": "Vs.",
      "year": 1993,
-     "heard": true
+     "heard": true,
+     "standard": 12
     },
     {
      "title": "Vitalogy",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "standard": 14
     },
     {
      "title": "No Code",
@@ -344,7 +348,8 @@
     {
      "title": "Ultramega OK",
      "year": 1988,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Louder Than Love",
@@ -354,12 +359,14 @@
     {
      "title": "Badmotorfinger",
      "year": 1991,
-     "heard": false
+     "heard": false,
+     "standard": 12
     },
     {
      "title": "Superunknown",
      "year": 1994,
-     "heard": true
+     "heard": true,
+     "standard": 15
     },
     {
      "title": "Down on the Upside",
@@ -404,7 +411,8 @@
     {
      "title": "Bleach",
      "year": 1989,
-     "heard": false
+     "heard": false,
+     "standard": 13
     },
     {
      "title": "Nevermind",
