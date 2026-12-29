@@ -1,0 +1,7553 @@
+{
+ "bands": [
+  {
+   "name": "Pierce the Veil",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo",
+    "Alternative rock"
+   ],
+   "city": "San Diego",
+   "country": "USA",
+   "formed": 2006,
+   "members": [
+    {
+     "name": "Vic Fuentes",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Tony Perry",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jaime Preciado",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [
+    "PTV"
+   ],
+   "suggested": false,
+   "note": "Mike Fuentes was the drummer until 2017.",
+   "albums": [
+    {
+     "title": "A Flair for the Dramatic",
+     "year": 2007,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a94d6e2aee68acaefaf34304eedf6d8b/500x500-000000-80-0-0.jpg",
+     "source": "A Flair For The Dramatic",
+     "tracks": [
+      {
+       "id": 15978179,
+       "title": "Chemical Kids and Mechanical Brides",
+       "rank": 294460
+      },
+      {
+       "id": 15978180,
+       "title": "Currents Convulsive",
+       "rank": 297386
+      },
+      {
+       "id": 15978181,
+       "title": "Yeah Boy and Doll Face",
+       "rank": 407784
+      },
+      {
+       "id": 15978182,
+       "title": "I'd Rather Die Than Be Famous",
+       "rank": 297062
+      },
+      {
+       "id": 15978183,
+       "title": "The Cheap Bouquet",
+       "rank": 289838
+      },
+      {
+       "id": 15978184,
+       "title": "Falling Asleep on a Stranger",
+       "rank": 314349
+      },
+      {
+       "id": 15978185,
+       "title": "She Sings in the Morning",
+       "rank": 302704
+      },
+      {
+       "id": 15978186,
+       "title": "The Balcony Scene",
+       "rank": 283175
+      },
+      {
+       "id": 15978187,
+       "title": "Drella",
+       "rank": 306858
+      },
+      {
+       "id": 15978188,
+       "title": "Diamonds and Why Men Buy Them",
+       "rank": 260811
+      },
+      {
+       "id": 15978189,
+       "title": "Wonderless",
+       "rank": 356594
+      }
+     ]
+    },
+    {
+     "title": "Selfish Machines",
+     "year": 2010,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/79821e3a8a0a575f286099309b0c6d5f/500x500-000000-80-0-0.jpg",
+     "source": "Selfish Machines",
+     "tracks": [
+      {
+       "id": 15618515,
+       "title": "Besitos",
+       "rank": 361681
+      },
+      {
+       "id": 15618517,
+       "title": "Southern Constellations",
+       "rank": 307543
+      },
+      {
+       "id": 15618518,
+       "title": "The Boy Who Could Fly",
+       "rank": 402055
+      },
+      {
+       "id": 15618520,
+       "title": "Caraphernelia",
+       "rank": 457561
+      },
+      {
+       "id": 15618521,
+       "title": "Fast Times at Clairemont High",
+       "rank": 351069
+      },
+      {
+       "id": 15618523,
+       "title": "The New National Anthem",
+       "rank": 314315
+      },
+      {
+       "id": 15618524,
+       "title": "Bulletproof Love",
+       "rank": 422211
+      },
+      {
+       "id": 15618526,
+       "title": "Stay Away from My Friends",
+       "rank": 337384
+      },
+      {
+       "id": 15618527,
+       "title": "I Don't Care If You're Contagious",
+       "rank": 431855
+      },
+      {
+       "id": 15618528,
+       "title": "Disasterology",
+       "rank": 344865
+      },
+      {
+       "id": 15618530,
+       "title": "Million Dollar Houses (The Painter)",
+       "rank": 352411
+      },
+      {
+       "id": 15618532,
+       "title": "The Sky Under the Sea",
+       "rank": 304773
+      }
+     ]
+    },
+    {
+     "title": "Collide with the Sky",
+     "year": 2012,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a0a025af2f439c566b9eda65e350fac0/500x500-000000-80-0-0.jpg",
+     "source": "Collide With The Sky",
+     "tracks": [
+      {
+       "id": 121922460,
+       "title": "May These Noises Startle You In Your Sleep Tonight",
+       "rank": 405778
+      },
+      {
+       "id": 121922464,
+       "title": "Hell Above",
+       "rank": 500404
+      },
+      {
+       "id": 121922466,
+       "title": "A Match Into Water",
+       "rank": 571494
+      },
+      {
+       "id": 121922468,
+       "title": "King For A Day",
+       "rank": 653666
+      },
+      {
+       "id": 121922470,
+       "title": "Bulls In The Bronx",
+       "rank": 526708
+      },
+      {
+       "id": 121922472,
+       "title": "Props & Mayhem",
+       "rank": 442442
+      },
+      {
+       "id": 121922474,
+       "title": "Tangled In The Great Escape",
+       "rank": 411893
+      },
+      {
+       "id": 121922476,
+       "title": "I'm Low On Gas And You Need A Jacket",
+       "rank": 456937
+      },
+      {
+       "id": 121922478,
+       "title": "The First Punch",
+       "rank": 415370
+      },
+      {
+       "id": 121922482,
+       "title": "One Hundred Sleepless Nights",
+       "rank": 455983
+      },
+      {
+       "id": 121922486,
+       "title": "Stained Glass Eyes And Colorful Tears",
+       "rank": 376679
+      },
+      {
+       "id": 121922490,
+       "title": "Hold On Till May",
+       "rank": 499555
+      }
+     ]
+    },
+    {
+     "title": "Misadventures",
+     "year": 2016,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a71226c855a10bed6b42659de3e1df56/500x500-000000-80-0-0.jpg",
+     "source": "Misadventures",
+     "tracks": [
+      {
+       "id": 124599982,
+       "title": "Dive In",
+       "rank": 415620
+      },
+      {
+       "id": 124599984,
+       "title": "Texas Is Forever",
+       "rank": 329981
+      },
+      {
+       "id": 124599986,
+       "title": "The Divine Zero",
+       "rank": 367512
+      },
+      {
+       "id": 124599988,
+       "title": "Floral & Fading",
+       "rank": 395136
+      },
+      {
+       "id": 124599994,
+       "title": "Phantom Power And Ludicrous Speed",
+       "rank": 310266
+      },
+      {
+       "id": 124599998,
+       "title": "Circles",
+       "rank": 489709
+      },
+      {
+       "id": 124600002,
+       "title": "Today I Saw The Whole World",
+       "rank": 385726
+      },
+      {
+       "id": 124600006,
+       "title": "Gold Medal Ribbon",
+       "rank": 364749
+      },
+      {
+       "id": 124600010,
+       "title": "Bedless",
+       "rank": 319419
+      },
+      {
+       "id": 124600014,
+       "title": "Sambuka",
+       "rank": 296148
+      },
+      {
+       "id": 124600024,
+       "title": "Song For Isabelle",
+       "rank": 339621
+      }
+     ]
+    },
+    {
+     "title": "The Jaws of Life",
+     "year": 2023,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9a2170713e07863b75e05f24a5c7785b/500x500-000000-80-0-0.jpg",
+     "source": "The Jaws Of Life",
+     "tracks": [
+      {
+       "id": 2135303797,
+       "title": "Death Of An Executioner",
+       "rank": 401738
+      },
+      {
+       "id": 2135303807,
+       "title": "Pass The Nirvana",
+       "rank": 453865
+      },
+      {
+       "id": 2135303817,
+       "title": "Even When I’m Not With You",
+       "rank": 298339
+      },
+      {
+       "id": 2135303827,
+       "title": "Emergency Contact",
+       "rank": 412705
+      },
+      {
+       "id": 2135303837,
+       "title": "Flawless Execution",
+       "rank": 303415
+      },
+      {
+       "id": 2135303847,
+       "title": "The Jaws Of Life",
+       "rank": 303405
+      },
+      {
+       "id": 2135303857,
+       "title": "Damn The Man, Save The Empire",
+       "rank": 282654
+      },
+      {
+       "id": 2135303867,
+       "title": "Resilience",
+       "rank": 308429
+      },
+      {
+       "id": 2135303877,
+       "title": "Irrational Fears (Interlude)",
+       "rank": 18217
+      },
+      {
+       "id": 2135303887,
+       "title": "Shared Trauma",
+       "rank": 233347
+      },
+      {
+       "id": 2135303897,
+       "title": "So Far So Fake",
+       "rank": 651096
+      },
+      {
+       "id": 2135303907,
+       "title": "12 Fractures",
+       "rank": 292459
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/8fce2d17e548bebe0f9c7455008f0ac0/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "My Chemical Romance",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo",
+    "Pop punk"
+   ],
+   "city": "Newark",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Gerard Way",
+     "role": "Vocals"
+    },
+    {
+     "name": "Ray Toro",
+     "role": "Guitar"
+    },
+    {
+     "name": "Frank Iero",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mikey Way",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [
+    "MCR"
+   ],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "I Brought You My Bullets, You Brought Me Your Love",
+     "year": 2002,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/dafef999cc8651971389bedbd79643b8/500x500-000000-80-0-0.jpg",
+     "source": "I Brought You My Bullets, You Brought Me Your Love",
+     "tracks": [
+      {
+       "id": 132715116,
+       "title": "Romance",
+       "rank": 349344
+      },
+      {
+       "id": 132715122,
+       "title": "Honey, This Mirror Isn't Big Enough for the Two of Us",
+       "rank": 431106
+      },
+      {
+       "id": 132715126,
+       "title": "Vampires Will Never Hurt You",
+       "rank": 438726
+      },
+      {
+       "id": 132715128,
+       "title": "Drowning Lessons",
+       "rank": 363002
+      },
+      {
+       "id": 132715130,
+       "title": "Our Lady of Sorrows",
+       "rank": 405841
+      },
+      {
+       "id": 132715132,
+       "title": "Headfirst for Halos",
+       "rank": 380063
+      },
+      {
+       "id": 132715134,
+       "title": "Skylines and Turnstiles",
+       "rank": 387368
+      },
+      {
+       "id": 132715136,
+       "title": "Early Sunsets Over Monroeville",
+       "rank": 412691
+      },
+      {
+       "id": 132715138,
+       "title": "This Is the Best Day Ever",
+       "rank": 363549
+      },
+      {
+       "id": 132715140,
+       "title": "Cubicles",
+       "rank": 357312
+      },
+      {
+       "id": 132715142,
+       "title": "Demolition Lovers",
+       "rank": 522906
+      }
+     ]
+    },
+    {
+     "title": "Three Cheers for Sweet Revenge",
+     "year": 2004,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9aba5b418a311c0bbefb6699ebc58a4b/500x500-000000-80-0-0.jpg",
+     "source": "Three Cheers for Sweet Revenge",
+     "tracks": [
+      {
+       "id": 785938,
+       "title": "Helena",
+       "rank": 653129
+      },
+      {
+       "id": 785942,
+       "title": "Give 'Em Hell, Kid",
+       "rank": 489667
+      },
+      {
+       "id": 785948,
+       "title": "To the End",
+       "rank": 478150
+      },
+      {
+       "id": 785955,
+       "title": "You Know What They Do to Guys Like Us in Prison",
+       "rank": 494761
+      },
+      {
+       "id": 785961,
+       "title": "I'm Not Okay (I Promise)",
+       "rank": 636069
+      },
+      {
+       "id": 785965,
+       "title": "The Ghost of You",
+       "rank": 588531
+      },
+      {
+       "id": 785970,
+       "title": "The Jetset Life Is Gonna Kill You",
+       "rank": 441595
+      },
+      {
+       "id": 785976,
+       "title": "Interlude",
+       "rank": 355783
+      },
+      {
+       "id": 785982,
+       "title": "Thank You for the Venom",
+       "rank": 518520
+      },
+      {
+       "id": 785985,
+       "title": "Hang 'Em High",
+       "rank": 444724
+      },
+      {
+       "id": 785989,
+       "title": "It's Not a Fashion Statement, It's a Deathwish",
+       "rank": 447857
+      },
+      {
+       "id": 785996,
+       "title": "Cemetery Drive",
+       "rank": 501214
+      },
+      {
+       "id": 785999,
+       "title": "I Never Told You What I Do for a Living",
+       "rank": 460355
+      }
+     ]
+    },
+    {
+     "title": "The Black Parade",
+     "year": 2006,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0f23ab7de2b53c5298044ef1de148c50/500x500-000000-80-0-0.jpg",
+     "source": "The Black Parade",
+     "tracks": [
+      {
+       "id": 676559,
+       "title": "The End.",
+       "rank": 506038
+      },
+      {
+       "id": 676563,
+       "title": "Dead!",
+       "rank": 563619
+      },
+      {
+       "id": 676566,
+       "title": "This Is How I Disappear",
+       "rank": 542271
+      },
+      {
+       "id": 676569,
+       "title": "The Sharpest Lives",
+       "rank": 563298
+      },
+      {
+       "id": 676573,
+       "title": "Welcome to the Black Parade",
+       "rank": 727175
+      },
+      {
+       "id": 676576,
+       "title": "I Don't Love You",
+       "rank": 601535
+      },
+      {
+       "id": 676579,
+       "title": "House of Wolves",
+       "rank": 494750
+      },
+      {
+       "id": 676582,
+       "title": "Cancer",
+       "rank": 529539
+      },
+      {
+       "id": 676585,
+       "title": "Mama",
+       "rank": 564684
+      },
+      {
+       "id": 676588,
+       "title": "Sleep",
+       "rank": 479152
+      },
+      {
+       "id": 676590,
+       "title": "Teenagers",
+       "rank": 710858
+      },
+      {
+       "id": 676592,
+       "title": "Disenchanted",
+       "rank": 546419
+      },
+      {
+       "id": 676594,
+       "title": "Famous Last Words",
+       "rank": 597492
+      },
+      {
+       "id": 676597,
+       "title": "Blood (Hidden Track)",
+       "rank": 406763
+      }
+     ]
+    },
+    {
+     "title": "Danger Days: The True Lives of the Fabulous Killjoys",
+     "year": 2010,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/44c297f29b81346405a58f4e2df19f14/500x500-000000-80-0-0.jpg",
+     "source": "Danger Days: The True Lives of the Fabulous Killjoys",
+     "tracks": [
+      {
+       "id": 7718384,
+       "title": "Look Alive, Sunshine",
+       "rank": 215604
+      },
+      {
+       "id": 7718385,
+       "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
+       "rank": 579139
+      },
+      {
+       "id": 7718386,
+       "title": "Bulletproof Heart",
+       "rank": 421175
+      },
+      {
+       "id": 7718387,
+       "title": "SING",
+       "rank": 477622
+      },
+      {
+       "id": 7718388,
+       "title": "Planetary (GO!)",
+       "rank": 432326
+      },
+      {
+       "id": 7718389,
+       "title": "The Only Hope for Me Is You",
+       "rank": 367315
+      },
+      {
+       "id": 7718390,
+       "title": "Jet-Star and the Kobra Kid / Traffic Report",
+       "rank": 69102
+      },
+      {
+       "id": 7718391,
+       "title": "Party Poison",
+       "rank": 362485
+      },
+      {
+       "id": 7718392,
+       "title": "Save Yourself, I'll Hold Them Back",
+       "rank": 361051
+      },
+      {
+       "id": 7718393,
+       "title": "S/C/A/R/E/C/R/O/W",
+       "rank": 348475
+      },
+      {
+       "id": 7718394,
+       "title": "Summertime",
+       "rank": 399908
+      },
+      {
+       "id": 7718395,
+       "title": "DESTROYA",
+       "rank": 404983
+      },
+      {
+       "id": 7718396,
+       "title": "The Kids from Yesterday",
+       "rank": 382637
+      },
+      {
+       "id": 7718397,
+       "title": "Goodnite, Dr. Death",
+       "rank": 258563
+      },
+      {
+       "id": 7718398,
+       "title": "Vampire Money",
+       "rank": 363626
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/8c78e78c01bbdc0c80fb4556c762d3bb/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Red Hot Chili Peppers",
+   "genre": "Funk rock",
+   "subgenres": [
+    "Alternative rock",
+    "Funk metal"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1983,
+   "members": [
+    {
+     "name": "Anthony Kiedis",
+     "role": "Vocals"
+    },
+    {
+     "name": "Flea",
+     "role": "Bass"
+    },
+    {
+     "name": "John Frusciante",
+     "role": "Guitar"
+    },
+    {
+     "name": "Chad Smith",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [
+    "RHCP",
+    "Chili Peppers"
+   ],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "The Red Hot Chili Peppers",
+     "year": 1984,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/96dd6edefe88fa07aa9a79db550724b4/500x500-000000-80-0-0.jpg",
+     "source": "The Red Hot Chili Peppers",
+     "tracks": [
+      {
+       "id": 4129666421,
+       "title": "True Men Don't Kill Coyotes",
+       "rank": 39494
+      },
+      {
+       "id": 4129666431,
+       "title": "Baby Appeal",
+       "rank": 51198
+      },
+      {
+       "id": 4129666441,
+       "title": "Buckle Down",
+       "rank": 20982
+      },
+      {
+       "id": 4129666451,
+       "title": "Get Up and Jump",
+       "rank": 55807
+      },
+      {
+       "id": 4129666461,
+       "title": "Why Don't You Love Me",
+       "rank": 20981
+      },
+      {
+       "id": 4129666471,
+       "title": "Green Heaven",
+       "rank": 65866
+      },
+      {
+       "id": 4129666491,
+       "title": "Mommy, Where's Daddy?",
+       "rank": 39389
+      },
+      {
+       "id": 4129666501,
+       "title": "Out in L.A.",
+       "rank": 30966
+      },
+      {
+       "id": 4129666511,
+       "title": "Police Helicopter",
+       "rank": 30410
+      },
+      {
+       "id": 4129666521,
+       "title": "You Always Sing the Same",
+       "rank": 100000
+      },
+      {
+       "id": 4129666531,
+       "title": "Grand Pappy Du Plenty",
+       "rank": 55133
+      }
+     ]
+    },
+    {
+     "title": "Freaky Styley",
+     "year": 1985,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b2bd10062e7df5c1caf1d0712bd92519/500x500-000000-80-0-0.jpg",
+     "source": "Freaky Styley",
+     "tracks": [
+      {
+       "id": 4127669541,
+       "title": "Jungle Man (2003 Remaster)",
+       "rank": 54450
+      },
+      {
+       "id": 4127669551,
+       "title": "Hollywood (Africa) (2003 Remaster)",
+       "rank": 39523
+      },
+      {
+       "id": 4127669561,
+       "title": "American Ghost Dance (2003 Remaster)",
+       "rank": 25809
+      },
+      {
+       "id": 4127669571,
+       "title": "If You Want Me to Stay (2003 Remaster)",
+       "rank": 91240
+      },
+      {
+       "id": 4127669581,
+       "title": "Nevermind (2003 Remaster)",
+       "rank": 30427
+      },
+      {
+       "id": 4127669591,
+       "title": "Freaky Styley (2003 Remaster)",
+       "rank": 38965
+      },
+      {
+       "id": 4127669601,
+       "title": "Blackeyed Blonde (2003 Remaster)",
+       "rank": 65176
+      },
+      {
+       "id": 4127669611,
+       "title": "The Brothers Cup (2003 Remaster)",
+       "rank": 22341
+      },
+      {
+       "id": 4127669621,
+       "title": "Battle Ship (2003 Remaster)",
+       "rank": 15014
+      },
+      {
+       "id": 4127669631,
+       "title": "Lovin' and Touchin' (2003 Remaster)",
+       "rank": 24427
+      },
+      {
+       "id": 4127669641,
+       "title": "Catholic School Girls Rule (2003 Remaster)",
+       "rank": 10186
+      },
+      {
+       "id": 4127669651,
+       "title": "Sex Rap (2003 Remaster)",
+       "rank": 32554
+      },
+      {
+       "id": 4127669661,
+       "title": "Thirty Dirty Birds (2003 Remaster)",
+       "rank": 100000
+      },
+      {
+       "id": 4127669671,
+       "title": "Yertle the Turtle (2003 Remaster)",
+       "rank": 25342
+      }
+     ]
+    },
+    {
+     "title": "The Uplift Mofo Party Plan",
+     "year": 1987,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a4910aaf596172687c011331a2af8447/500x500-000000-80-0-0.jpg",
+     "source": "The Uplift Mofo Party Plan",
+     "tracks": [
+      {
+       "id": 4129666661,
+       "title": "Fight Like A Brave (2003 Remaster)",
+       "rank": 39319
+      },
+      {
+       "id": 4129666671,
+       "title": "Funky Crime (2003 Remaster)",
+       "rank": 73661
+      },
+      {
+       "id": 4129666681,
+       "title": "Me And My Friends (2003 Remaster)",
+       "rank": 38668
+      },
+      {
+       "id": 4129666691,
+       "title": "Backwoods (2003 Remaster)",
+       "rank": 21237
+      },
+      {
+       "id": 4129666701,
+       "title": "Skinny Sweaty Man (2003 Remaster)",
+       "rank": 33002
+      },
+      {
+       "id": 4129666711,
+       "title": "Behind The Sun (2003 Remaster)",
+       "rank": 73854
+      },
+      {
+       "id": 4129666721,
+       "title": "Subterranean Homesick Blues (2003 Remaster)",
+       "rank": 9313
+      },
+      {
+       "id": 4129666731,
+       "title": "Special Secret Song Inside (2003 Remaster)",
+       "rank": 38248
+      },
+      {
+       "id": 4129666741,
+       "title": "No Chump Love Sucker (2003 Remaster)",
+       "rank": 27943
+      },
+      {
+       "id": 4129666751,
+       "title": "Walkin' On Down the Road (2003 Remaster)",
+       "rank": 31269
+      },
+      {
+       "id": 4129666761,
+       "title": "Love Trilogy (2003 Remaster)",
+       "rank": 39882
+      },
+      {
+       "id": 4129666771,
+       "title": "Organic Anti-Beat Box Band (2003 Remaster)",
+       "rank": 24267
+      }
+     ]
+    },
+    {
+     "title": "Mother's Milk",
+     "year": 1989,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5b5cc843a93a3c4b4f15e0044df25a3a/500x500-000000-80-0-0.jpg",
+     "source": "Mother's Milk",
+     "tracks": [
+      {
+       "id": 4129668321,
+       "title": "Good Time Boys (Remastered 2003)",
+       "rank": 9378
+      },
+      {
+       "id": 4129668331,
+       "title": "Higher Ground (Remastered 2003)",
+       "rank": 2270
+      },
+      {
+       "id": 4129668341,
+       "title": "Subway to Venus (Remastered 2003)",
+       "rank": 22025
+      },
+      {
+       "id": 4129668351,
+       "title": "Magic Johnson (Remastered 2003)",
+       "rank": 29066
+      },
+      {
+       "id": 4129668361,
+       "title": "Nobody Weird Like Me (Remastered 2003)",
+       "rank": 33352
+      },
+      {
+       "id": 4129668371,
+       "title": "Knock Me Down (Remastered 2003)",
+       "rank": 104701
+      },
+      {
+       "id": 4129668381,
+       "title": "Taste the Pain (Remastered 2003)",
+       "rank": 71086
+      },
+      {
+       "id": 4129668391,
+       "title": "Stone Cold Bush (Remastered 2003)",
+       "rank": 7814
+      },
+      {
+       "id": 4129668401,
+       "title": "Fire (Remastered 2003)",
+       "rank": 28816
+      },
+      {
+       "id": 4129668411,
+       "title": "Pretty Little Ditty (Remastered 2003)",
+       "rank": 154525
+      },
+      {
+       "id": 4129668421,
+       "title": "Punk Rock Classic (Remastered 2003)",
+       "rank": 7029
+      },
+      {
+       "id": 4129668431,
+       "title": "Sexy Mexican Maid (Remastered 2003)",
+       "rank": 20902
+      },
+      {
+       "id": 4129668441,
+       "title": "Johnny, Kick a Hole in the Sky (Remastered 2003)",
+       "rank": 6915
+      },
+      {
+       "id": 4129668451,
+       "title": "Song That Made Us What We Are Today (Demo)",
+       "rank": 18551
+      },
+      {
+       "id": 4129668461,
+       "title": "Knock Me Down (Original Long Version)",
+       "rank": 25252
+      },
+      {
+       "id": 4129668471,
+       "title": "Sexy Mexican Maid (Original Long Version)",
+       "rank": 6163
+      },
+      {
+       "id": 4129668481,
+       "title": "Salute to Kareem (Demo)",
+       "rank": 58628
+      },
+      {
+       "id": 4129668491,
+       "title": "Castles Made of Sand (Live)",
+       "rank": 1476
+      },
+      {
+       "id": 4129668501,
+       "title": "Crosstown Traffic (Live)",
+       "rank": 62508
+      }
+     ]
+    },
+    {
+     "title": "Blood Sugar Sex Magik",
+     "year": 1991,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5d7af03204d679ef877b9033d279d8bd/500x500-000000-80-0-0.jpg",
+     "source": "Blood Sugar Sex Magik",
+     "tracks": [
+      {
+       "id": 724789,
+       "title": "The Power of Equality",
+       "rank": 48443
+      },
+      {
+       "id": 724794,
+       "title": "If You Have to Ask",
+       "rank": 31558
+      },
+      {
+       "id": 724799,
+       "title": "Breaking the Girl",
+       "rank": 74412
+      },
+      {
+       "id": 724804,
+       "title": "Funky Monks",
+       "rank": 30656
+      },
+      {
+       "id": 724811,
+       "title": "Suck My Kiss",
+       "rank": 66704
+      },
+      {
+       "id": 724817,
+       "title": "I Could Have Lied",
+       "rank": 78113
+      },
+      {
+       "id": 724822,
+       "title": "Mellowship Slinky in B Major",
+       "rank": 30802
+      },
+      {
+       "id": 724825,
+       "title": "The Righteous & the Wicked",
+       "rank": 37726
+      },
+      {
+       "id": 724829,
+       "title": "Give It Away",
+       "rank": 81055
+      },
+      {
+       "id": 724834,
+       "title": "Blood Sugar Sex Magik",
+       "rank": 33742
+      },
+      {
+       "id": 724838,
+       "title": "Under the Bridge",
+       "rank": 150660
+      },
+      {
+       "id": 724844,
+       "title": "Naked in the Rain",
+       "rank": 98370
+      },
+      {
+       "id": 724849,
+       "title": "Apache Rose Peacock",
+       "rank": 53652
+      },
+      {
+       "id": 724854,
+       "title": "The Greeting Song",
+       "rank": 97316
+      },
+      {
+       "id": 724858,
+       "title": "My Lovely Man",
+       "rank": 65593
+      },
+      {
+       "id": 724862,
+       "title": "Sir Psycho Sexy",
+       "rank": 11736
+      },
+      {
+       "id": 724865,
+       "title": "They're Red Hot",
+       "rank": 18500
+      }
+     ]
+    },
+    {
+     "title": "One Hot Minute",
+     "year": 1995,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9cc1d61dba0176e55e407c1bfe6dde0f/500x500-000000-80-0-0.jpg",
+     "source": "One Hot Minute",
+     "tracks": [
+      {
+       "id": 775221,
+       "title": "Warped",
+       "rank": 268063
+      },
+      {
+       "id": 775232,
+       "title": "Aeroplane",
+       "rank": 372507
+      },
+      {
+       "id": 775243,
+       "title": "Deep Kick",
+       "rank": 259321
+      },
+      {
+       "id": 775251,
+       "title": "My Friends",
+       "rank": 337347
+      },
+      {
+       "id": 775258,
+       "title": "Coffee Shop",
+       "rank": 311734
+      },
+      {
+       "id": 775260,
+       "title": "Pea",
+       "rank": 251302
+      },
+      {
+       "id": 775271,
+       "title": "One Big Mob",
+       "rank": 232784
+      },
+      {
+       "id": 775281,
+       "title": "Walkabout",
+       "rank": 268097
+      },
+      {
+       "id": 775286,
+       "title": "Tearjerker",
+       "rank": 280545
+      },
+      {
+       "id": 775295,
+       "title": "One Hot Minute",
+       "rank": 185188
+      },
+      {
+       "id": 775302,
+       "title": "Falling into Grace",
+       "rank": 225693
+      },
+      {
+       "id": 775310,
+       "title": "Shallow Be Thy Game",
+       "rank": 237921
+      },
+      {
+       "id": 775321,
+       "title": "Transcending",
+       "rank": 243280
+      }
+     ]
+    },
+    {
+     "title": "Californication",
+     "year": 1999,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg",
+     "source": "Californication",
+     "tracks": [
+      {
+       "id": 774239,
+       "title": "Around the World",
+       "rank": 540895
+      },
+      {
+       "id": 774246,
+       "title": "Parallel Universe",
+       "rank": 398285
+      },
+      {
+       "id": 774253,
+       "title": "Scar Tissue",
+       "rank": 509781
+      },
+      {
+       "id": 774261,
+       "title": "Otherside",
+       "rank": 507980
+      },
+      {
+       "id": 774269,
+       "title": "Get on Top",
+       "rank": 339680
+      },
+      {
+       "id": 774278,
+       "title": "Californication",
+       "rank": 545592
+      },
+      {
+       "id": 774282,
+       "title": "Easily",
+       "rank": 332396
+      },
+      {
+       "id": 774287,
+       "title": "Porcelain",
+       "rank": 308488
+      },
+      {
+       "id": 774294,
+       "title": "Emit Remmus",
+       "rank": 292325
+      },
+      {
+       "id": 774301,
+       "title": "I Like Dirt",
+       "rank": 259215
+      },
+      {
+       "id": 774309,
+       "title": "This Velvet Glove",
+       "rank": 314306
+      },
+      {
+       "id": 774316,
+       "title": "Savior",
+       "rank": 287869
+      },
+      {
+       "id": 774322,
+       "title": "Purple Stain",
+       "rank": 303872
+      },
+      {
+       "id": 774329,
+       "title": "Right on Time",
+       "rank": 249885
+      },
+      {
+       "id": 774336,
+       "title": "Road Trippin'",
+       "rank": 400744
+      }
+     ]
+    },
+    {
+     "title": "By the Way",
+     "year": 2002,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/49b073f55550d41055e02c493f9a7d39/500x500-000000-80-0-0.jpg",
+     "source": "By the Way",
+     "tracks": [
+      {
+       "id": 782016,
+       "title": "By the Way",
+       "rank": 632106
+      },
+      {
+       "id": 782023,
+       "title": "Universally Speaking",
+       "rank": 326329
+      },
+      {
+       "id": 782030,
+       "title": "This Is the Place",
+       "rank": 310835
+      },
+      {
+       "id": 782036,
+       "title": "Dosed",
+       "rank": 345267
+      },
+      {
+       "id": 782044,
+       "title": "Don't Forget Me",
+       "rank": 312214
+      },
+      {
+       "id": 782053,
+       "title": "The Zephyr Song",
+       "rank": 369718
+      },
+      {
+       "id": 782060,
+       "title": "Can't Stop",
+       "rank": 471709
+      },
+      {
+       "id": 782065,
+       "title": "I Could Die for You",
+       "rank": 271606
+      },
+      {
+       "id": 782071,
+       "title": "Midnight",
+       "rank": 266758
+      },
+      {
+       "id": 782076,
+       "title": "Throw Away Your Television",
+       "rank": 411543
+      },
+      {
+       "id": 782084,
+       "title": "Cabron",
+       "rank": 240526
+      },
+      {
+       "id": 782092,
+       "title": "Tear",
+       "rank": 253620
+      },
+      {
+       "id": 782099,
+       "title": "On Mercury",
+       "rank": 248162
+      },
+      {
+       "id": 782102,
+       "title": "Minor Thing",
+       "rank": 406629
+      },
+      {
+       "id": 782106,
+       "title": "Warm Tape",
+       "rank": 212425
+      },
+      {
+       "id": 782117,
+       "title": "Venice Queen",
+       "rank": 296879
+      }
+     ]
+    },
+    {
+     "title": "Stadium Arcadium",
+     "year": 2006,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a3a4028b1192c50d82a579439cbfc4af/500x500-000000-80-0-0.jpg",
+     "source": "Stadium Arcadium",
+     "tracks": [
+      {
+       "id": 680516,
+       "title": "Dani California",
+       "rank": 824326
+      },
+      {
+       "id": 680518,
+       "title": "Snow (Hey Oh)",
+       "rank": 920396
+      },
+      {
+       "id": 680520,
+       "title": "Charlie",
+       "rank": 497554
+      },
+      {
+       "id": 680522,
+       "title": "Stadium Arcadium",
+       "rank": 577144
+      },
+      {
+       "id": 680524,
+       "title": "Hump de Bump",
+       "rank": 519011
+      },
+      {
+       "id": 680525,
+       "title": "She's Only 18",
+       "rank": 475901
+      },
+      {
+       "id": 680528,
+       "title": "Slow Cheetah",
+       "rank": 522641
+      },
+      {
+       "id": 680529,
+       "title": "Torture Me",
+       "rank": 481758
+      },
+      {
+       "id": 680532,
+       "title": "Strip My Mind",
+       "rank": 471379
+      },
+      {
+       "id": 680534,
+       "title": "Especially in Michigan",
+       "rank": 450363
+      },
+      {
+       "id": 680536,
+       "title": "Warlocks",
+       "rank": 395895
+      },
+      {
+       "id": 680537,
+       "title": "C'mon Girl",
+       "rank": 416887
+      },
+      {
+       "id": 680538,
+       "title": "Wet Sand",
+       "rank": 593357
+      },
+      {
+       "id": 680539,
+       "title": "Hey",
+       "rank": 478626
+      },
+      {
+       "id": 680540,
+       "title": "Desecration Smile",
+       "rank": 482448
+      },
+      {
+       "id": 680542,
+       "title": "Tell Me Baby",
+       "rank": 624354
+      },
+      {
+       "id": 680544,
+       "title": "Hard to Concentrate",
+       "rank": 487918
+      },
+      {
+       "id": 680546,
+       "title": "21st Century",
+       "rank": 420580
+      },
+      {
+       "id": 680548,
+       "title": "She Looks to Me",
+       "rank": 427204
+      },
+      {
+       "id": 680550,
+       "title": "Readymade",
+       "rank": 371985
+      },
+      {
+       "id": 680552,
+       "title": "If",
+       "rank": 353587
+      },
+      {
+       "id": 680555,
+       "title": "Make You Feel Better",
+       "rank": 429275
+      },
+      {
+       "id": 680557,
+       "title": "Animal Bar",
+       "rank": 357524
+      },
+      {
+       "id": 680559,
+       "title": "So Much I",
+       "rank": 318864
+      },
+      {
+       "id": 680560,
+       "title": "Storm in a Teacup",
+       "rank": 372720
+      },
+      {
+       "id": 680562,
+       "title": "We Believe",
+       "rank": 296377
+      },
+      {
+       "id": 680564,
+       "title": "Turn It Again",
+       "rank": 406872
+      },
+      {
+       "id": 680566,
+       "title": "Death of a Martian",
+       "rank": 370544
+      },
+      {
+       "id": 680569,
+       "title": "Audio Commentary for Stadium Arcadium (Short Version)",
+       "rank": 221338
+      }
+     ]
+    },
+    {
+     "title": "I'm with You",
+     "year": 2011,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/658b79cadf674bbab714b17ae7112a46/500x500-000000-80-0-0.jpg",
+     "source": "I'm with You",
+     "tracks": [
+      {
+       "id": 14500369,
+       "title": "Monarchy of Roses",
+       "rank": 423414
+      },
+      {
+       "id": 14500370,
+       "title": "Factory of Faith",
+       "rank": 446136
+      },
+      {
+       "id": 14500371,
+       "title": "Brendan's Death Song",
+       "rank": 354647
+      },
+      {
+       "id": 14500372,
+       "title": "Ethiopia",
+       "rank": 303472
+      },
+      {
+       "id": 14500373,
+       "title": "Annie Wants a Baby",
+       "rank": 315803
+      },
+      {
+       "id": 14500374,
+       "title": "Look Around",
+       "rank": 478774
+      },
+      {
+       "id": 14500375,
+       "title": "The Adventures of Rain Dance Maggie",
+       "rank": 596496
+      },
+      {
+       "id": 14500376,
+       "title": "Did I Let You Know",
+       "rank": 421468
+      },
+      {
+       "id": 14500377,
+       "title": "Goodbye Hooray",
+       "rank": 310205
+      },
+      {
+       "id": 14500378,
+       "title": "Happiness Loves Company",
+       "rank": 281576
+      },
+      {
+       "id": 14500379,
+       "title": "Police Station",
+       "rank": 330901
+      },
+      {
+       "id": 14500380,
+       "title": "Even You Brutus?",
+       "rank": 261594
+      },
+      {
+       "id": 14500381,
+       "title": "Meet Me at the Corner",
+       "rank": 296256
+      },
+      {
+       "id": 14500382,
+       "title": "Dance, Dance, Dance",
+       "rank": 244826
+      }
+     ]
+    },
+    {
+     "title": "The Getaway",
+     "year": 2016,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2d7eaff95342162e1e346dc8407be5d6/500x500-000000-80-0-0.jpg",
+     "source": "The Getaway",
+     "tracks": [
+      {
+       "id": 126534871,
+       "title": "The Getaway",
+       "rank": 504555
+      },
+      {
+       "id": 126534873,
+       "title": "Dark Necessities",
+       "rank": 782722
+      },
+      {
+       "id": 126534875,
+       "title": "We Turn Red",
+       "rank": 382933
+      },
+      {
+       "id": 126534877,
+       "title": "The Longest Wave",
+       "rank": 570543
+      },
+      {
+       "id": 126534879,
+       "title": "Goodbye Angels",
+       "rank": 602576
+      },
+      {
+       "id": 126534881,
+       "title": "Sick Love",
+       "rank": 624212
+      },
+      {
+       "id": 126534883,
+       "title": "Go Robot",
+       "rank": 505822
+      },
+      {
+       "id": 126534885,
+       "title": "Feasting on the Flowers",
+       "rank": 438016
+      },
+      {
+       "id": 126534887,
+       "title": "Detroit",
+       "rank": 376403
+      },
+      {
+       "id": 126534889,
+       "title": "This Ticonderoga",
+       "rank": 341605
+      },
+      {
+       "id": 126534891,
+       "title": "Encore",
+       "rank": 497985
+      },
+      {
+       "id": 126534893,
+       "title": "The Hunter",
+       "rank": 401659
+      },
+      {
+       "id": 126534895,
+       "title": "Dreams of a Samurai",
+       "rank": 333348
+      }
+     ]
+    },
+    {
+     "title": "Unlimited Love",
+     "year": 2022,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e68b2fbc27e04a5b936de68725955c47/500x500-000000-80-0-0.jpg",
+     "source": "Unlimited Love",
+     "tracks": [
+      {
+       "id": 1683706687,
+       "title": "Black Summer",
+       "rank": 685338
+      },
+      {
+       "id": 1683706697,
+       "title": "Here Ever After",
+       "rank": 514999
+      },
+      {
+       "id": 1683706707,
+       "title": "Aquatic Mouth Dance",
+       "rank": 445041
+      },
+      {
+       "id": 1683706717,
+       "title": "Not the One",
+       "rank": 394681
+      },
+      {
+       "id": 1683706727,
+       "title": "Poster Child",
+       "rank": 441829
+      },
+      {
+       "id": 1683706737,
+       "title": "The Great Apes",
+       "rank": 363607
+      },
+      {
+       "id": 1683706747,
+       "title": "It's Only Natural",
+       "rank": 411945
+      },
+      {
+       "id": 1683706757,
+       "title": "She's a Lover",
+       "rank": 521263
+      },
+      {
+       "id": 1683706767,
+       "title": "These Are the Ways",
+       "rank": 441929
+      },
+      {
+       "id": 1683706777,
+       "title": "Whatchu Thinkin'",
+       "rank": 386247
+      },
+      {
+       "id": 1683706787,
+       "title": "Bastards of Light",
+       "rank": 315047
+      },
+      {
+       "id": 1683706797,
+       "title": "White Braids & Pillow Chair",
+       "rank": 415158
+      },
+      {
+       "id": 1683706807,
+       "title": "One Way Traffic",
+       "rank": 349733
+      },
+      {
+       "id": 1683706817,
+       "title": "Veronica",
+       "rank": 366339
+      },
+      {
+       "id": 1683706827,
+       "title": "Let 'Em Cry",
+       "rank": 376689
+      },
+      {
+       "id": 1683706837,
+       "title": "The Heavy Wing",
+       "rank": 337852
+      },
+      {
+       "id": 1683706847,
+       "title": "Tangelo",
+       "rank": 343828
+      }
+     ]
+    },
+    {
+     "title": "Return of the Dream Canteen",
+     "year": 2022,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9064e4169639f1e8f901a9d5e0ef5029/500x500-000000-80-0-0.jpg",
+     "source": "Return of the Dream Canteen",
+     "tracks": [
+      {
+       "id": 1928560177,
+       "title": "Tippa My Tongue",
+       "rank": 466948
+      },
+      {
+       "id": 1928560187,
+       "title": "Peace and Love",
+       "rank": 387970
+      },
+      {
+       "id": 1928560197,
+       "title": "Reach Out",
+       "rank": 361375
+      },
+      {
+       "id": 1928560207,
+       "title": "Eddie",
+       "rank": 484586
+      },
+      {
+       "id": 1928560217,
+       "title": "Fake as Fu@k",
+       "rank": 347148
+      },
+      {
+       "id": 1928560227,
+       "title": "Bella",
+       "rank": 340662
+      },
+      {
+       "id": 1928560237,
+       "title": "Roulette",
+       "rank": 280037
+      },
+      {
+       "id": 1928560247,
+       "title": "My Cigarette",
+       "rank": 291796
+      },
+      {
+       "id": 1928560257,
+       "title": "Afterlife",
+       "rank": 298259
+      },
+      {
+       "id": 1928560267,
+       "title": "Shoot Me a Smile",
+       "rank": 290455
+      },
+      {
+       "id": 1928560277,
+       "title": "Handful",
+       "rank": 267221
+      },
+      {
+       "id": 1928560287,
+       "title": "The Drummer",
+       "rank": 417325
+      },
+      {
+       "id": 1928560297,
+       "title": "Bag of Grins",
+       "rank": 276971
+      },
+      {
+       "id": 1928560307,
+       "title": "La La La La La La La La",
+       "rank": 256556
+      },
+      {
+       "id": 1928560317,
+       "title": "Copperbelly",
+       "rank": 271100
+      },
+      {
+       "id": 1928560327,
+       "title": "Carry Me Home",
+       "rank": 298794
+      },
+      {
+       "id": 1928560337,
+       "title": "In the Snow",
+       "rank": 277570
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/238f5524a401dfdd5cac685f0f7989bd/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Pearl Jam",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative rock",
+    "Hard rock"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1990,
+   "members": [
+    {
+     "name": "Eddie Vedder",
+     "role": "Vocals"
+    },
+    {
+     "name": "Stone Gossard",
+     "role": "Rhythm guitar"
+    },
+    {
+     "name": "Mike McCready",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Jeff Ament",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Drummer Matt Cameron (1998-2025) has left.",
+   "albums": [
+    {
+     "title": "Ten",
+     "year": 1991,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg",
+     "source": "Ten",
+     "tracks": [
+      {
+       "id": 7675128,
+       "title": "Once",
+       "rank": 554582
+      },
+      {
+       "id": 7675129,
+       "title": "Even Flow",
+       "rank": 792202
+      },
+      {
+       "id": 7675130,
+       "title": "Alive",
+       "rank": 782364
+      },
+      {
+       "id": 7675131,
+       "title": "Why Go",
+       "rank": 522507
+      },
+      {
+       "id": 7675132,
+       "title": "Black",
+       "rank": 836540
+      },
+      {
+       "id": 7675133,
+       "title": "Jeremy",
+       "rank": 713358
+      },
+      {
+       "id": 7675134,
+       "title": "Oceans",
+       "rank": 526585
+      },
+      {
+       "id": 7675135,
+       "title": "Porch",
+       "rank": 503119
+      },
+      {
+       "id": 7675136,
+       "title": "Garden",
+       "rank": 543871
+      },
+      {
+       "id": 7675137,
+       "title": "Deep",
+       "rank": 415542
+      },
+      {
+       "id": 7675138,
+       "title": "Release",
+       "rank": 500411
+      }
+     ]
+    },
+    {
+     "title": "Vs.",
+     "year": 1993,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/918446de170e0fc78d6e2780d52278f2/500x500-000000-80-0-0.jpg",
+     "source": "Vs.",
+     "tracks": [
+      {
+       "id": 10273978,
+       "title": "Go (Remastered)",
+       "rank": 452397
+      },
+      {
+       "id": 10273979,
+       "title": "Animal (Remastered)",
+       "rank": 536009
+      },
+      {
+       "id": 10273980,
+       "title": "Daughter (Remastered)",
+       "rank": 663346
+      },
+      {
+       "id": 10273981,
+       "title": "Glorified G (Remastered)",
+       "rank": 387439
+      },
+      {
+       "id": 10273982,
+       "title": "Dissident (Remastered)",
+       "rank": 454082
+      },
+      {
+       "id": 10273983,
+       "title": "W.M.A. (Remastered)",
+       "rank": 378106
+      },
+      {
+       "id": 10273984,
+       "title": "Blood (Remastered)",
+       "rank": 359494
+      },
+      {
+       "id": 10273985,
+       "title": "Rearviewmirror (Remastered)",
+       "rank": 520774
+      },
+      {
+       "id": 10273986,
+       "title": "Rats (Remastered)",
+       "rank": 355149
+      },
+      {
+       "id": 10273987,
+       "title": "Elderly Woman Behind the Counter in a Small Town (Remastered)",
+       "rank": 501380
+      },
+      {
+       "id": 10273988,
+       "title": "Leash (Remastered)",
+       "rank": 348345
+      },
+      {
+       "id": 10273989,
+       "title": "Indifference (Remastered)",
+       "rank": 457533
+      },
+      {
+       "id": 10273990,
+       "title": "Hold On (bonus track)",
+       "rank": 313086
+      },
+      {
+       "id": 10273991,
+       "title": "Cready Stomp (bonus track)",
+       "rank": 273712
+      },
+      {
+       "id": 10273992,
+       "title": "Crazy Mary (Remastered)",
+       "rank": 392784
+      }
+     ]
+    },
+    {
+     "title": "Vitalogy",
+     "year": 1994,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/fe6bb4fba9c1a3892e0dcacf5df5465e/500x500-000000-80-0-0.jpg",
+     "source": "Vitalogy",
+     "tracks": [
+      {
+       "id": 10244853,
+       "title": "Last Exit",
+       "rank": 356843
+      },
+      {
+       "id": 10244854,
+       "title": "Spin the Black Circle",
+       "rank": 359961
+      },
+      {
+       "id": 10244855,
+       "title": "Not for You",
+       "rank": 372189
+      },
+      {
+       "id": 10244856,
+       "title": "Tremor Christ",
+       "rank": 340748
+      },
+      {
+       "id": 10244857,
+       "title": "Nothingman",
+       "rank": 501173
+      },
+      {
+       "id": 10244858,
+       "title": "Whipping",
+       "rank": 302240
+      },
+      {
+       "id": 10244859,
+       "title": "Pry, To",
+       "rank": 234220
+      },
+      {
+       "id": 10244860,
+       "title": "Corduroy",
+       "rank": 482315
+      },
+      {
+       "id": 10244861,
+       "title": "Bugs",
+       "rank": 226372
+      },
+      {
+       "id": 10244862,
+       "title": "Satan's Bed",
+       "rank": 243701
+      },
+      {
+       "id": 10244863,
+       "title": "Better Man",
+       "rank": 590607
+      },
+      {
+       "id": 10244864,
+       "title": "Aya Davanita",
+       "rank": 237276
+      },
+      {
+       "id": 10244865,
+       "title": "Immortality",
+       "rank": 512780
+      },
+      {
+       "id": 10244866,
+       "title": "Stupidmop",
+       "rank": 243891
+      },
+      {
+       "id": 10244867,
+       "title": "Better Man (Guitar / Organ Only)",
+       "rank": 301074
+      },
+      {
+       "id": 10244868,
+       "title": "Corduroy (Alternate Take)",
+       "rank": 222979
+      },
+      {
+       "id": 10244869,
+       "title": "Nothingman (Demo)",
+       "rank": 235548
+      }
+     ]
+    },
+    {
+     "title": "No Code",
+     "year": 1996,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a0c282859a34b4c363ad96dfa625ac95/500x500-000000-80-0-0.jpg",
+     "source": "No Code",
+     "tracks": [
+      {
+       "id": 622438,
+       "title": "Sometimes",
+       "rank": 317344
+      },
+      {
+       "id": 623849,
+       "title": "Hail, Hail",
+       "rank": 358436
+      },
+      {
+       "id": 622439,
+       "title": "Who You Are",
+       "rank": 314295
+      },
+      {
+       "id": 623614,
+       "title": "In My Tree",
+       "rank": 268831
+      },
+      {
+       "id": 622440,
+       "title": "Smile",
+       "rank": 360888
+      },
+      {
+       "id": 625021,
+       "title": "Off He Goes",
+       "rank": 523342
+      },
+      {
+       "id": 624905,
+       "title": "Habit",
+       "rank": 234722
+      },
+      {
+       "id": 622441,
+       "title": "Red Mosquito",
+       "rank": 247116
+      },
+      {
+       "id": 830893,
+       "title": "Lukin",
+       "rank": 258681
+      },
+      {
+       "id": 623850,
+       "title": "Present Tense",
+       "rank": 464931
+      },
+      {
+       "id": 622442,
+       "title": "Mankind",
+       "rank": 238063
+      },
+      {
+       "id": 624510,
+       "title": "I'm Open",
+       "rank": 180254
+      },
+      {
+       "id": 623344,
+       "title": "Around the Bend",
+       "rank": 262526
+      }
+     ]
+    },
+    {
+     "title": "Yield",
+     "year": 1998,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b550af651fe441afb4fee30757a134fb/500x500-000000-80-0-0.jpg",
+     "source": "Yield",
+     "tracks": [
+      {
+       "id": 7634972,
+       "title": "Brain of J.",
+       "rank": 326042
+      },
+      {
+       "id": 7634973,
+       "title": "Faithful",
+       "rank": 308997
+      },
+      {
+       "id": 7634974,
+       "title": "No Way",
+       "rank": 340492
+      },
+      {
+       "id": 7634975,
+       "title": "Given to Fly",
+       "rank": 646263
+      },
+      {
+       "id": 7634976,
+       "title": "Wishlist",
+       "rank": 550003
+      },
+      {
+       "id": 7634977,
+       "title": "Pilate",
+       "rank": 250685
+      },
+      {
+       "id": 7634978,
+       "title": "Do the Evolution",
+       "rank": 574190
+      },
+      {
+       "id": 7634979,
+       "title": "Red Bar",
+       "rank": 218855
+      },
+      {
+       "id": 7634980,
+       "title": "MFC",
+       "rank": 248826
+      },
+      {
+       "id": 7634981,
+       "title": "Low Light",
+       "rank": 296987
+      },
+      {
+       "id": 7634982,
+       "title": "In Hiding",
+       "rank": 319562
+      },
+      {
+       "id": 7634983,
+       "title": "Push Me, Pull Me",
+       "rank": 188627
+      },
+      {
+       "id": 7634984,
+       "title": "All Those Yesterdays",
+       "rank": 298889
+      }
+     ]
+    },
+    {
+     "title": "Binaural",
+     "year": 2000,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f6da85704cf68ae4db65fc83346ee894/500x500-000000-80-0-0.jpg",
+     "source": "Binaural",
+     "tracks": [
+      {
+       "id": 70026908,
+       "title": "Breakerfall",
+       "rank": 241669
+      },
+      {
+       "id": 70026909,
+       "title": "Gods' Dice",
+       "rank": 179745
+      },
+      {
+       "id": 70026910,
+       "title": "Evacuation",
+       "rank": 194722
+      },
+      {
+       "id": 70026911,
+       "title": "Light Years",
+       "rank": 432621
+      },
+      {
+       "id": 70026912,
+       "title": "Nothing As It Seems",
+       "rank": 336766
+      },
+      {
+       "id": 70026913,
+       "title": "Thin Air",
+       "rank": 332673
+      },
+      {
+       "id": 70026914,
+       "title": "Insignificance",
+       "rank": 316402
+      },
+      {
+       "id": 70026915,
+       "title": "Of the Girl",
+       "rank": 242258
+      },
+      {
+       "id": 70026916,
+       "title": "Grievance",
+       "rank": 196401
+      },
+      {
+       "id": 70026917,
+       "title": "Rival",
+       "rank": 232622
+      },
+      {
+       "id": 70026918,
+       "title": "Sleight of Hand",
+       "rank": 226131
+      },
+      {
+       "id": 70026919,
+       "title": "Soon Forget",
+       "rank": 234209
+      },
+      {
+       "id": 70026920,
+       "title": "Parting Ways",
+       "rank": 186600
+      }
+     ]
+    },
+    {
+     "title": "Riot Act",
+     "year": 2002,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2d80c1a7056764468b79db3865c0dcf4/500x500-000000-80-0-0.jpg",
+     "source": "Riot Act",
+     "tracks": [
+      {
+       "id": 72294185,
+       "title": "Can't Keep",
+       "rank": 236424
+      },
+      {
+       "id": 72294186,
+       "title": "Save You",
+       "rank": 255806
+      },
+      {
+       "id": 72294187,
+       "title": "Love Boat Captain",
+       "rank": 281299
+      },
+      {
+       "id": 72294188,
+       "title": "Cropduster",
+       "rank": 177821
+      },
+      {
+       "id": 72294189,
+       "title": "Ghost",
+       "rank": 152237
+      },
+      {
+       "id": 72294190,
+       "title": "I Am Mine",
+       "rank": 466972
+      },
+      {
+       "id": 72294191,
+       "title": "Thumbing My Way",
+       "rank": 230090
+      },
+      {
+       "id": 72294192,
+       "title": "You Are",
+       "rank": 290778
+      },
+      {
+       "id": 72294193,
+       "title": "Get Right",
+       "rank": 162251
+      },
+      {
+       "id": 72294194,
+       "title": "Green Disease",
+       "rank": 195725
+      },
+      {
+       "id": 72294195,
+       "title": "Help Help",
+       "rank": 141200
+      },
+      {
+       "id": 72294196,
+       "title": "Bu$hleaguer",
+       "rank": 187752
+      },
+      {
+       "id": 72294197,
+       "title": "1/2 Full",
+       "rank": 127889
+      },
+      {
+       "id": 72294198,
+       "title": "Arc",
+       "rank": 146946
+      },
+      {
+       "id": 72294199,
+       "title": "All or None",
+       "rank": 364444
+      }
+     ]
+    },
+    {
+     "title": "Pearl Jam",
+     "year": 2006,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1c76714a46a1cbdf131d4b97f12e9664/500x500-000000-80-0-0.jpg",
+     "source": "Pearl Jam",
+     "tracks": [
+      {
+       "id": 547505,
+       "title": "Life Wasted",
+       "rank": 285469
+      },
+      {
+       "id": 547506,
+       "title": "World Wide Suicide",
+       "rank": 284659
+      },
+      {
+       "id": 547507,
+       "title": "Comatose",
+       "rank": 156224
+      },
+      {
+       "id": 547508,
+       "title": "Severed Hand",
+       "rank": 144819
+      },
+      {
+       "id": 547509,
+       "title": "Marker In The Sand",
+       "rank": 173038
+      },
+      {
+       "id": 547510,
+       "title": "Parachutes",
+       "rank": 177092
+      },
+      {
+       "id": 547511,
+       "title": "Unemployable",
+       "rank": 168855
+      },
+      {
+       "id": 547512,
+       "title": "Big Wave",
+       "rank": 166952
+      },
+      {
+       "id": 547513,
+       "title": "Gone",
+       "rank": 194937
+      },
+      {
+       "id": 547514,
+       "title": "Wasted Reprise",
+       "rank": 138460
+      },
+      {
+       "id": 547515,
+       "title": "Army Reserve",
+       "rank": 172313
+      },
+      {
+       "id": 547516,
+       "title": "Come Back",
+       "rank": 406650
+      },
+      {
+       "id": 547517,
+       "title": "Inside Job",
+       "rank": 220693
+      }
+     ]
+    },
+    {
+     "title": "Backspacer",
+     "year": 2009,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c4ed8df3660d28ae643bcc4d26094fce/500x500-000000-80-0-0.jpg",
+     "source": "Backspacer",
+     "tracks": [
+      {
+       "id": 44256391,
+       "title": "Gonna See My Friend",
+       "rank": 225864
+      },
+      {
+       "id": 44256411,
+       "title": "Got Some",
+       "rank": 238130
+      },
+      {
+       "id": 44256431,
+       "title": "The Fixer",
+       "rank": 467006
+      },
+      {
+       "id": 44256461,
+       "title": "Johnny Guitar",
+       "rank": 196729
+      },
+      {
+       "id": 44256471,
+       "title": "Just Breathe",
+       "rank": 645456
+      },
+      {
+       "id": 44256481,
+       "title": "Amongst The Waves",
+       "rank": 281847
+      },
+      {
+       "id": 44256491,
+       "title": "Unthought Known",
+       "rank": 378627
+      },
+      {
+       "id": 44256501,
+       "title": "Supersonic",
+       "rank": 310949
+      },
+      {
+       "id": 44256511,
+       "title": "Speed Of Sound",
+       "rank": 155062
+      },
+      {
+       "id": 44256521,
+       "title": "Force Of Nature",
+       "rank": 273690
+      },
+      {
+       "id": 44256531,
+       "title": "The End",
+       "rank": 362721
+      },
+      {
+       "id": 44256541,
+       "title": "Better Man (Live)",
+       "rank": 217626
+      }
+     ]
+    },
+    {
+     "title": "Lightning Bolt",
+     "year": 2013,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/8653a6fd70be5ea94bf5b326c62b0fed/500x500-000000-80-0-0.jpg",
+     "source": "Lightning Bolt",
+     "tracks": [
+      {
+       "id": 71469173,
+       "title": "Getaway",
+       "rank": 344976
+      },
+      {
+       "id": 71469174,
+       "title": "Mind Your Manners",
+       "rank": 309582
+      },
+      {
+       "id": 71469175,
+       "title": "My Father’s Son",
+       "rank": 205464
+      },
+      {
+       "id": 71469176,
+       "title": "Sirens",
+       "rank": 668214
+      },
+      {
+       "id": 71469177,
+       "title": "Lightning Bolt",
+       "rank": 290546
+      },
+      {
+       "id": 71469178,
+       "title": "Infallible",
+       "rank": 249724
+      },
+      {
+       "id": 71469179,
+       "title": "Pendulum",
+       "rank": 400936
+      },
+      {
+       "id": 71469180,
+       "title": "Swallowed Whole",
+       "rank": 229103
+      },
+      {
+       "id": 71469181,
+       "title": "Let The Records Play",
+       "rank": 159507
+      },
+      {
+       "id": 71469182,
+       "title": "Sleeping By Myself",
+       "rank": 253873
+      },
+      {
+       "id": 71469183,
+       "title": "Yellow Moon",
+       "rank": 229766
+      },
+      {
+       "id": 71469184,
+       "title": "Future Days",
+       "rank": 418766
+      }
+     ]
+    },
+    {
+     "title": "Gigaton",
+     "year": 2020,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/24f024138221b1ea9e970cefd64a9b4a/500x500-000000-80-0-0.jpg",
+     "source": "Gigaton",
+     "tracks": [
+      {
+       "id": 914139972,
+       "title": "Who Ever Said",
+       "rank": 165010
+      },
+      {
+       "id": 914139982,
+       "title": "Superblood Wolfmoon",
+       "rank": 165352
+      },
+      {
+       "id": 914139992,
+       "title": "Dance Of The Clairvoyants",
+       "rank": 179145
+      },
+      {
+       "id": 914140002,
+       "title": "Quick Escape",
+       "rank": 159365
+      },
+      {
+       "id": 914140012,
+       "title": "Alright",
+       "rank": 104738
+      },
+      {
+       "id": 914140022,
+       "title": "Seven O'Clock",
+       "rank": 211000
+      },
+      {
+       "id": 914140032,
+       "title": "Never Destination",
+       "rank": 77670
+      },
+      {
+       "id": 914140042,
+       "title": "Take The Long Way",
+       "rank": 125810
+      },
+      {
+       "id": 914140052,
+       "title": "Buckle Up",
+       "rank": 63927
+      },
+      {
+       "id": 914140062,
+       "title": "Comes Then Goes",
+       "rank": 123240
+      },
+      {
+       "id": 914140072,
+       "title": "Retrograde",
+       "rank": 149801
+      },
+      {
+       "id": 914140082,
+       "title": "River Cross",
+       "rank": 157450
+      }
+     ]
+    },
+    {
+     "title": "Dark Matter",
+     "year": 2024,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/56710be0def93cc4426310f8693f2e51/500x500-000000-80-0-0.jpg",
+     "source": "Dark Matter",
+     "tracks": [
+      {
+       "id": 2752851031,
+       "title": "Scared Of Fear",
+       "rank": 366861
+      },
+      {
+       "id": 2752851041,
+       "title": "React, Respond",
+       "rank": 299182
+      },
+      {
+       "id": 2752851051,
+       "title": "Wreckage",
+       "rank": 427577
+      },
+      {
+       "id": 2752851061,
+       "title": "Dark Matter",
+       "rank": 319747
+      },
+      {
+       "id": 2752851071,
+       "title": "Won't Tell",
+       "rank": 329453
+      },
+      {
+       "id": 2752851081,
+       "title": "Upper Hand",
+       "rank": 281621
+      },
+      {
+       "id": 2752851091,
+       "title": "Waiting For Stevie",
+       "rank": 312001
+      },
+      {
+       "id": 2752851101,
+       "title": "Running",
+       "rank": 334783
+      },
+      {
+       "id": 2752851111,
+       "title": "Something Special",
+       "rank": 366650
+      },
+      {
+       "id": 2752851121,
+       "title": "Got To Give",
+       "rank": 266519
+      },
+      {
+       "id": 2752851131,
+       "title": "Setting Sun",
+       "rank": 299255
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/3e279f4e0269fdb2733474ddfa074a91/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Soundgarden",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative metal",
+    "Hard rock"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1984,
+   "members": [
+    {
+     "name": "Chris Cornell",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Kim Thayil",
+     "role": "Guitar"
+    },
+    {
+     "name": "Ben Shepherd",
+     "role": "Bass"
+    },
+    {
+     "name": "Matt Cameron",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Classic line-up.",
+   "albums": [
+    {
+     "title": "Ultramega OK",
+     "year": 1988,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ac68c22ec110280b7b20d1c3f4757130/500x500-000000-80-0-0.jpg",
+     "source": "Ultramega OK (Expanded Reissue)",
+     "tracks": [
+      {
+       "id": 1137141872,
+       "title": "Flower",
+       "rank": 181683
+      },
+      {
+       "id": 1137141882,
+       "title": "All Your Lies",
+       "rank": 135772
+      },
+      {
+       "id": 1137141892,
+       "title": "665",
+       "rank": 140904
+      },
+      {
+       "id": 1137141902,
+       "title": "Beyond the Wheel",
+       "rank": 242322
+      },
+      {
+       "id": 1137141912,
+       "title": "667",
+       "rank": 91077
+      },
+      {
+       "id": 1137141922,
+       "title": "Mood for Trouble",
+       "rank": 180069
+      },
+      {
+       "id": 1137141932,
+       "title": "Circle of Power",
+       "rank": 111770
+      },
+      {
+       "id": 1137141942,
+       "title": "He Didn't",
+       "rank": 107102
+      },
+      {
+       "id": 1137141952,
+       "title": "Smokestack Lightning",
+       "rank": 153604
+      },
+      {
+       "id": 1137141962,
+       "title": "Nazi Driver",
+       "rank": 131089
+      },
+      {
+       "id": 1137141972,
+       "title": "Head Injury",
+       "rank": 84068
+      },
+      {
+       "id": 1137141982,
+       "title": "Incessant Mace",
+       "rank": 155284
+      },
+      {
+       "id": 1137141992,
+       "title": "One Minute of Silence",
+       "rank": 36717
+      },
+      {
+       "id": 1137142002,
+       "title": "Head Injury (Early Version)",
+       "rank": 75349
+      },
+      {
+       "id": 1137142012,
+       "title": "Beyond the Wheel (Early Version)",
+       "rank": 133311
+      },
+      {
+       "id": 1137142022,
+       "title": "Incessant Mace (Short) (Early Version)",
+       "rank": 80328
+      },
+      {
+       "id": 1137142032,
+       "title": "He Didn't (Early Version)",
+       "rank": 71603
+      },
+      {
+       "id": 1137142042,
+       "title": "All Your Lies (Early Version)",
+       "rank": 89528
+      },
+      {
+       "id": 1137142052,
+       "title": "Incessant Mace (Long) (Early Version)",
+       "rank": 32741
+      }
+     ]
+    },
+    {
+     "title": "Louder Than Love",
+     "year": 1989,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7846a46a02f43f6c3f5f4d19c0c87006/500x500-000000-80-0-0.jpg",
+     "source": "Louder Than Love",
+     "tracks": [
+      {
+       "id": 1762582737,
+       "title": "Ugly Truth",
+       "rank": 181453
+      },
+      {
+       "id": 1762582747,
+       "title": "Hands All Over",
+       "rank": 215339
+      },
+      {
+       "id": 1762582757,
+       "title": "Gun",
+       "rank": 201082
+      },
+      {
+       "id": 1762582767,
+       "title": "Power Trip",
+       "rank": 186569
+      },
+      {
+       "id": 1762582777,
+       "title": "Get On The Snake",
+       "rank": 141687
+      },
+      {
+       "id": 1762582787,
+       "title": "Full On Kevin's Mom",
+       "rank": 161322
+      },
+      {
+       "id": 1762582797,
+       "title": "Loud Love",
+       "rank": 277946
+      },
+      {
+       "id": 1762582807,
+       "title": "I Awake",
+       "rank": 155834
+      },
+      {
+       "id": 1762582817,
+       "title": "No Wrong No Right",
+       "rank": 138499
+      },
+      {
+       "id": 1762582827,
+       "title": "Uncovered",
+       "rank": 126744
+      },
+      {
+       "id": 1762582837,
+       "title": "Big Dumb Sex",
+       "rank": 197911
+      },
+      {
+       "id": 1762582847,
+       "title": "Full On",
+       "rank": 128178
+      }
+     ]
+    },
+    {
+     "title": "Badmotorfinger",
+     "year": 1991,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1c0800946a8940dd727c1dd1b04e3881/500x500-000000-80-0-0.jpg",
+     "source": "Badmotorfinger (Super Deluxe Edition)",
+     "tracks": [
+      {
+       "id": 657792142,
+       "title": "Rusty Cage (Remastered 2016)",
+       "rank": 144750
+      },
+      {
+       "id": 657792152,
+       "title": "Outshined (Remastered 2016)",
+       "rank": 169647
+      },
+      {
+       "id": 657792162,
+       "title": "Slaves & Bulldozers (Remastered 2016)",
+       "rank": 167999
+      },
+      {
+       "id": 657792172,
+       "title": "Jesus Christ Pose (Remastered 2016)",
+       "rank": 107993
+      },
+      {
+       "id": 657792182,
+       "title": "Face Pollution (Remastered 2016)",
+       "rank": 105966
+      },
+      {
+       "id": 657792192,
+       "title": "Somewhere (Remastered 2016)",
+       "rank": 109846
+      },
+      {
+       "id": 657792202,
+       "title": "Searching With My Good Eye Closed (Remastered 2016)",
+       "rank": 88511
+      },
+      {
+       "id": 657792212,
+       "title": "Room A Thousand Years Wide (Remastered 2016)",
+       "rank": 82284
+      },
+      {
+       "id": 657792222,
+       "title": "Mind Riot (Remastered 2016)",
+       "rank": 115032
+      },
+      {
+       "id": 657792232,
+       "title": "Drawing Flies (Remastered 2016)",
+       "rank": 106465
+      },
+      {
+       "id": 657792242,
+       "title": "Holy Water (Remastered 2016)",
+       "rank": 70508
+      },
+      {
+       "id": 657792252,
+       "title": "New Damage (Remastered 2016)",
+       "rank": 46111
+      },
+      {
+       "id": 657792262,
+       "title": "Rusty Cage (Studio Outtake)",
+       "rank": 131154
+      },
+      {
+       "id": 657792272,
+       "title": "Outshined (Studio Outtake)",
+       "rank": 112769
+      },
+      {
+       "id": 657792282,
+       "title": "Slaves & Bulldozers (Studio Outtake)",
+       "rank": 89626
+      },
+      {
+       "id": 657792292,
+       "title": "Jesus Christ Pose (Studio Outtake)",
+       "rank": 71631
+      },
+      {
+       "id": 657792302,
+       "title": "Face Pollution (Studio Outtake)",
+       "rank": 72908
+      },
+      {
+       "id": 657792312,
+       "title": "Somewhere (Studio Outtake)",
+       "rank": 66396
+      },
+      {
+       "id": 657792322,
+       "title": "Searching With My Good Eye Closed (Studio Outtake)",
+       "rank": 92410
+      },
+      {
+       "id": 657792332,
+       "title": "Room A Thousand Years Wide (Studio Outtake)",
+       "rank": 96756
+      },
+      {
+       "id": 657792342,
+       "title": "Drawing Flies (Studio Outtake)",
+       "rank": 66656
+      },
+      {
+       "id": 657792352,
+       "title": "Holy Water (Studio Outtake)",
+       "rank": 68255
+      },
+      {
+       "id": 657792362,
+       "title": "Cold Bitch (Studio Outtake)",
+       "rank": 123005
+      },
+      {
+       "id": 657792372,
+       "title": "She's A Politician (Studio Outtake)",
+       "rank": 47334
+      },
+      {
+       "id": 657792382,
+       "title": "Black Rain (Black Days) (Studio Outtake)",
+       "rank": 55323
+      },
+      {
+       "id": 657792392,
+       "title": "Birth Ritual (Studio Outtake)",
+       "rank": 117209
+      },
+      {
+       "id": 657792402,
+       "title": "Blind Dogs (Studio Outtake)",
+       "rank": 123857
+      },
+      {
+       "id": 657792412,
+       "title": "New Damage",
+       "rank": 39159
+      },
+      {
+       "id": 657792422,
+       "title": "Searching With My Good Eye Closed (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 68971
+      },
+      {
+       "id": 657792432,
+       "title": "Hands All Over (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 56795
+      },
+      {
+       "id": 657792442,
+       "title": "Drawing Flies (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 64933
+      },
+      {
+       "id": 657792452,
+       "title": "Room A Thousand Years Wide (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 65535
+      },
+      {
+       "id": 657792462,
+       "title": "Gun (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 100600
+      },
+      {
+       "id": 657792472,
+       "title": "Flower (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 66647
+      },
+      {
+       "id": 657792482,
+       "title": "Little Joe (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 62996
+      },
+      {
+       "id": 657792492,
+       "title": "Big Dumb Sex (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 64433
+      },
+      {
+       "id": 657792502,
+       "title": "Face Pollution (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 59703
+      },
+      {
+       "id": 657792512,
+       "title": "Incessant Mace (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 71122
+      },
+      {
+       "id": 657792522,
+       "title": "Rusty Cage (Live At The Paramount Theatre, Seattle / 1992)",
+       "rank": 62971
+      },
+      {
+       "id": 657792532,
+       "title": "Outshined (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 71635
+      },
+      {
+       "id": 657792542,
+       "title": "Mind Riot (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 32046
+      },
+      {
+       "id": 657792552,
+       "title": "Beyond The Wheel (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 25132
+      },
+      {
+       "id": 657792562,
+       "title": "Into The Void (Sealth) (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 30200
+      },
+      {
+       "id": 657792572,
+       "title": "Jesus Christ Pose (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 22309
+      },
+      {
+       "id": 657792582,
+       "title": "Hunted Down (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 43502
+      },
+      {
+       "id": 657792592,
+       "title": "Somewhere (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 66173
+      },
+      {
+       "id": 657792602,
+       "title": "Slaves & Bulldozers (Live At The Paramount Theatre, Seattle/1992)",
+       "rank": 57753
+      }
+     ]
+    },
+    {
+     "title": "Superunknown",
+     "year": 1994,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/94248b664be0890be31cabf62a068293/500x500-000000-80-0-0.jpg",
+     "source": "Superunknown (Super Deluxe)",
+     "tracks": [
+      {
+       "id": 78631533,
+       "title": "Let Me Drown",
+       "rank": 186263
+      },
+      {
+       "id": 78631534,
+       "title": "My Wave",
+       "rank": 157857
+      },
+      {
+       "id": 78631535,
+       "title": "Fell On Black Days",
+       "rank": 209139
+      },
+      {
+       "id": 78631536,
+       "title": "Mailman",
+       "rank": 139274
+      },
+      {
+       "id": 78631537,
+       "title": "Superunknown",
+       "rank": 169486
+      },
+      {
+       "id": 78631538,
+       "title": "Head Down",
+       "rank": 138649
+      },
+      {
+       "id": 78631539,
+       "title": "Black Hole Sun",
+       "rank": 837608
+      },
+      {
+       "id": 78631540,
+       "title": "Spoonman",
+       "rank": 179770
+      },
+      {
+       "id": 78631541,
+       "title": "Limo Wreck",
+       "rank": 131976
+      },
+      {
+       "id": 78631542,
+       "title": "The Day I Tried To Live",
+       "rank": 196395
+      },
+      {
+       "id": 78631543,
+       "title": "Kickstand",
+       "rank": 157484
+      },
+      {
+       "id": 78631544,
+       "title": "Fresh Tendrils",
+       "rank": 125595
+      },
+      {
+       "id": 78631545,
+       "title": "4th Of July",
+       "rank": 206461
+      },
+      {
+       "id": 78631546,
+       "title": "Half",
+       "rank": 122085
+      },
+      {
+       "id": 78631547,
+       "title": "Like Suicide (Album Version)",
+       "rank": 119925
+      },
+      {
+       "id": 78631548,
+       "title": "She Likes Surprises",
+       "rank": 169358
+      },
+      {
+       "id": 78631549,
+       "title": "The Day I Tried To Live (Alternate Mix)",
+       "rank": 136112
+      },
+      {
+       "id": 78631550,
+       "title": "Spoonman (Alternate Steve Fisk Remix)",
+       "rank": 119917
+      },
+      {
+       "id": 78631551,
+       "title": "Beyond The Wheel (Live At Exibition Stadium, Toronto / 1993)",
+       "rank": 103185
+      },
+      {
+       "id": 78631552,
+       "title": "Fell On Black Days (Live At Pine Knob Music Theater, Clarkston, MI / 1993)",
+       "rank": 79425
+      },
+      {
+       "id": 78631553,
+       "title": "Birth Ritual (Original Demo Version)",
+       "rank": 127587
+      },
+      {
+       "id": 78631554,
+       "title": "Jesus Christ Pose (Live At Rushmore Plaza Civic Center, Rapid City, SD / 1993)",
+       "rank": 62181
+      },
+      {
+       "id": 78631555,
+       "title": "Like Suicide (Acoustic Version)",
+       "rank": 359206
+      },
+      {
+       "id": 78631556,
+       "title": "Kickstand (Live At Jones Beach Amphitheatre, Wantagh, NY / 1993)",
+       "rank": 71067
+      },
+      {
+       "id": 78631557,
+       "title": "My Wave (Live At Jones Beach Amphitheatre, Wantagh, NY / 1993)",
+       "rank": 64790
+      },
+      {
+       "id": 78631558,
+       "title": "Spoonman (Steve Fisk Remix)",
+       "rank": 100761
+      },
+      {
+       "id": 78631559,
+       "title": "Exit Stonehenge",
+       "rank": 132968
+      },
+      {
+       "id": 78631560,
+       "title": "Kyle Petty, Son Of Richard",
+       "rank": 66245
+      },
+      {
+       "id": 78631561,
+       "title": "Black Days III",
+       "rank": 76594
+      },
+      {
+       "id": 78631562,
+       "title": "Ghostmotorfinger",
+       "rank": 53998
+      },
+      {
+       "id": 78631563,
+       "title": "Jerry Garcia's Finger",
+       "rank": 88183
+      },
+      {
+       "id": 78631564,
+       "title": "Fell On Black Days (Video Version)",
+       "rank": 158290
+      },
+      {
+       "id": 78631565,
+       "title": "Let Me Drown (Demo Version)",
+       "rank": 76590
+      },
+      {
+       "id": 78631566,
+       "title": "Fell On Black Days (Demo Version)",
+       "rank": 106493
+      },
+      {
+       "id": 78631567,
+       "title": "Superunknown",
+       "rank": 121994
+      },
+      {
+       "id": 78631568,
+       "title": "Black Hole Sun (Demo Version)",
+       "rank": 148351
+      },
+      {
+       "id": 78631569,
+       "title": "Spoonman (Demo Version)",
+       "rank": 85007
+      },
+      {
+       "id": 78631570,
+       "title": "Fresh Tendrils (Demo Version)",
+       "rank": 104781
+      },
+      {
+       "id": 78631573,
+       "title": "4th Of July (Demo Version)",
+       "rank": 64907
+      },
+      {
+       "id": 78631574,
+       "title": "Half (Demo Version)",
+       "rank": 104778
+      },
+      {
+       "id": 78631576,
+       "title": "Like Suicide (Demo Version)",
+       "rank": 127833
+      },
+      {
+       "id": 78631578,
+       "title": "Black Hole Sun (Rehearsal Version)",
+       "rank": 146853
+      },
+      {
+       "id": 78631580,
+       "title": "Bing Bing Goes To Church (Rehearsal Version)",
+       "rank": 75261
+      },
+      {
+       "id": 78631581,
+       "title": "Half (Instrumentally) (Rehearsal Version)",
+       "rank": 81433
+      },
+      {
+       "id": 78631582,
+       "title": "Head Down (Rehearsal Version)",
+       "rank": 39818
+      },
+      {
+       "id": 78631583,
+       "title": "Kyle Petty, Son Of Richard (Rehearsal Version)",
+       "rank": 112571
+      },
+      {
+       "id": 78631584,
+       "title": "Let Me Drown (Rehearsal Version)",
+       "rank": 82201
+      },
+      {
+       "id": 78631585,
+       "title": "Limo Wreck (Rehearsal Version)",
+       "rank": 67581
+      },
+      {
+       "id": 78631586,
+       "title": "My Wave (Rehearsal Version)",
+       "rank": 76590
+      },
+      {
+       "id": 78631587,
+       "title": "Fresh Tendrils (Rehearsal Version)",
+       "rank": 93398
+      },
+      {
+       "id": 78631588,
+       "title": "Like Suicide (Rehearsal Version)",
+       "rank": 8356
+      },
+      {
+       "id": 78631589,
+       "title": "Ruff Riff-Raff (Rehearsal Version)",
+       "rank": 129359
+      },
+      {
+       "id": 78631590,
+       "title": "Spoonman (Rehearsal Version)",
+       "rank": 47546
+      },
+      {
+       "id": 78631591,
+       "title": "The Date I Tried To Leave (Rehearsal Version)",
+       "rank": 32959
+      },
+      {
+       "id": 78631592,
+       "title": "The Day I Tried To Live (Rehearsal Version)",
+       "rank": 22003
+      }
+     ]
+    },
+    {
+     "title": "Down on the Upside",
+     "year": 1996,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6f75e96ee98aeee6b028ea6e478c846a/500x500-000000-80-0-0.jpg",
+     "source": "Down On The Upside",
+     "tracks": [
+      {
+       "id": 1124303,
+       "title": "Pretty Noose",
+       "rank": 377757
+      },
+      {
+       "id": 1124304,
+       "title": "Rhinosaur",
+       "rank": 219747
+      },
+      {
+       "id": 1124305,
+       "title": "Zero Chance",
+       "rank": 300005
+      },
+      {
+       "id": 1124306,
+       "title": "Dusty",
+       "rank": 271375
+      },
+      {
+       "id": 1124307,
+       "title": "Ty Cobb",
+       "rank": 254844
+      },
+      {
+       "id": 1124308,
+       "title": "Blow Up The Outside World",
+       "rank": 409640
+      },
+      {
+       "id": 1124309,
+       "title": "Burden In My Hand",
+       "rank": 455881
+      },
+      {
+       "id": 1124310,
+       "title": "Never Named",
+       "rank": 196450
+      },
+      {
+       "id": 1124311,
+       "title": "Applebite",
+       "rank": 215754
+      },
+      {
+       "id": 1124312,
+       "title": "Never The Machine Forever",
+       "rank": 174062
+      },
+      {
+       "id": 1124313,
+       "title": "Tighter & Tighter",
+       "rank": 206140
+      },
+      {
+       "id": 1124314,
+       "title": "No Attention",
+       "rank": 173736
+      },
+      {
+       "id": 1124315,
+       "title": "Switch Opens",
+       "rank": 150522
+      },
+      {
+       "id": 1124316,
+       "title": "Overfloater",
+       "rank": 242384
+      },
+      {
+       "id": 1124317,
+       "title": "An Unkind",
+       "rank": 145088
+      },
+      {
+       "id": 1124318,
+       "title": "Boot Camp",
+       "rank": 215432
+      }
+     ]
+    },
+    {
+     "title": "King Animal",
+     "year": 2012,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5612ff9fd92b181f0e715af1cad48c9e/500x500-000000-80-0-0.jpg",
+     "source": "King Animal",
+     "tracks": [
+      {
+       "id": 667824122,
+       "title": "Been Away Too Long",
+       "rank": 306972
+      },
+      {
+       "id": 667824132,
+       "title": "Non-State Actor",
+       "rank": 193939
+      },
+      {
+       "id": 667824142,
+       "title": "By Crooked Steps",
+       "rank": 196849
+      },
+      {
+       "id": 667824152,
+       "title": "A Thousand Days Before",
+       "rank": 179490
+      },
+      {
+       "id": 667824162,
+       "title": "Blood On The Valley Floor",
+       "rank": 152034
+      },
+      {
+       "id": 667824172,
+       "title": "Bones Of Birds",
+       "rank": 257363
+      },
+      {
+       "id": 667824182,
+       "title": "Taree",
+       "rank": 149108
+      },
+      {
+       "id": 667824192,
+       "title": "Attrition",
+       "rank": 98888
+      },
+      {
+       "id": 667824202,
+       "title": "Black Saturday",
+       "rank": 195010
+      },
+      {
+       "id": 667824212,
+       "title": "Halfway There",
+       "rank": 228550
+      },
+      {
+       "id": 667824222,
+       "title": "Worse Dreams",
+       "rank": 108206
+      },
+      {
+       "id": 667824232,
+       "title": "Eyelid's Mouth",
+       "rank": 155639
+      },
+      {
+       "id": 667824242,
+       "title": "Rowing",
+       "rank": 146912
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/b930cedb94fd49695baa3f39281bd804/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Nirvana",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative rock",
+    "Punk rock"
+   ],
+   "city": "Aberdeen",
+   "country": "USA",
+   "formed": 1987,
+   "members": [
+    {
+     "name": "Kurt Cobain",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Krist Novoselic",
+     "role": "Bass"
+    },
+    {
+     "name": "Dave Grohl",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Bleach",
+     "year": 1989,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/500x500-000000-80-0-0.jpg",
+     "source": "Bleach (Deluxe Edition)",
+     "tracks": [
+      {
+       "id": 1137168462,
+       "title": "Blew",
+       "rank": 485410
+      },
+      {
+       "id": 1137168472,
+       "title": "Floyd The Barber",
+       "rank": 423007
+      },
+      {
+       "id": 1137168482,
+       "title": "About A Girl",
+       "rank": 510495
+      },
+      {
+       "id": 1137168492,
+       "title": "School",
+       "rank": 503066
+      },
+      {
+       "id": 1137168502,
+       "title": "Love Buzz",
+       "rank": 551751
+      },
+      {
+       "id": 1137168512,
+       "title": "Paper Cuts",
+       "rank": 441471
+      },
+      {
+       "id": 1137168522,
+       "title": "Negative Creep",
+       "rank": 450949
+      },
+      {
+       "id": 1137168532,
+       "title": "Scoff",
+       "rank": 368368
+      },
+      {
+       "id": 1137168542,
+       "title": "Swap Meet",
+       "rank": 390636
+      },
+      {
+       "id": 1137168552,
+       "title": "Mr. Moustache",
+       "rank": 406687
+      },
+      {
+       "id": 1137168562,
+       "title": "Sifting",
+       "rank": 336195
+      },
+      {
+       "id": 1137168572,
+       "title": "Big Cheese",
+       "rank": 348109
+      },
+      {
+       "id": 1137168582,
+       "title": "Downer",
+       "rank": 314042
+      },
+      {
+       "id": 1137168592,
+       "title": "Intro (Live at Pine Street Theatre)",
+       "rank": 226422
+      },
+      {
+       "id": 1137168602,
+       "title": "School (Live at Pine Street Theatre)",
+       "rank": 253501
+      },
+      {
+       "id": 1137168612,
+       "title": "Floyd The Barber (Live at Pine Street Theatre)",
+       "rank": 209338
+      },
+      {
+       "id": 1137168622,
+       "title": "Dive (Live at Pine Street Theatre)",
+       "rank": 264588
+      },
+      {
+       "id": 1137168632,
+       "title": "Love Buzz (Live at Pine Street Theatre)",
+       "rank": 289502
+      },
+      {
+       "id": 1137168642,
+       "title": "Spank Thru (Live at Pine Street Theatre)",
+       "rank": 251897
+      },
+      {
+       "id": 1137168652,
+       "title": "Molly's Lips (Live at Pine Street Theatre)",
+       "rank": 213154
+      },
+      {
+       "id": 1137168662,
+       "title": "Sappy (Live at Pine Street Theatre)",
+       "rank": 262124
+      },
+      {
+       "id": 1137168672,
+       "title": "Scoff (Live at Pine Street Theatre)",
+       "rank": 227591
+      },
+      {
+       "id": 1137168682,
+       "title": "About A Girl (Live at Pine Street Theatre)",
+       "rank": 213489
+      },
+      {
+       "id": 1137168692,
+       "title": "Been A Son (Live at Pine Street Theatre)",
+       "rank": 222160
+      },
+      {
+       "id": 1137168702,
+       "title": "Blew (Live at Pine Street Theatre)",
+       "rank": 229195
+      }
+     ]
+    },
+    {
+     "title": "Nevermind",
+     "year": 1991,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/500x500-000000-80-0-0.jpg",
+     "source": "Nevermind (Remastered)",
+     "tracks": [
+      {
+       "id": 13693484,
+       "title": "Smells Like Teen Spirit",
+       "rank": 274227
+      },
+      {
+       "id": 13693485,
+       "title": "In Bloom",
+       "rank": 270239
+      },
+      {
+       "id": 13693486,
+       "title": "Come As You Are",
+       "rank": 292238
+      },
+      {
+       "id": 13693487,
+       "title": "Breed",
+       "rank": 366981
+      },
+      {
+       "id": 13693488,
+       "title": "Lithium",
+       "rank": 224285
+      },
+      {
+       "id": 13693489,
+       "title": "Polly",
+       "rank": 297492
+      },
+      {
+       "id": 13693490,
+       "title": "Territorial Pissings",
+       "rank": 250205
+      },
+      {
+       "id": 13693491,
+       "title": "Drain You",
+       "rank": 285012
+      },
+      {
+       "id": 13693492,
+       "title": "Lounge Act",
+       "rank": 268143
+      },
+      {
+       "id": 13693493,
+       "title": "Stay Away",
+       "rank": 288145
+      },
+      {
+       "id": 13693494,
+       "title": "On A Plain",
+       "rank": 212901
+      },
+      {
+       "id": 13693495,
+       "title": "Something In The Way",
+       "rank": 299255
+      },
+      {
+       "id": 13693496,
+       "title": "Endless, Nameless",
+       "rank": 139100
+      }
+     ]
+    },
+    {
+     "title": "In Utero",
+     "year": 1993,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/500x500-000000-80-0-0.jpg",
+     "source": "In Utero",
+     "tracks": [
+      {
+       "id": 70466225,
+       "title": "Serve The Servants",
+       "rank": 534271
+      },
+      {
+       "id": 70466226,
+       "title": "Scentless Apprentice",
+       "rank": 474965
+      },
+      {
+       "id": 70466227,
+       "title": "Heart-Shaped Box",
+       "rank": 792382
+      },
+      {
+       "id": 70466228,
+       "title": "Rape Me",
+       "rank": 753623
+      },
+      {
+       "id": 70466229,
+       "title": "Frances Farmer Will Have Her Revenge On Seattle",
+       "rank": 505773
+      },
+      {
+       "id": 70466230,
+       "title": "Dumb",
+       "rank": 685982
+      },
+      {
+       "id": 70466231,
+       "title": "Very Ape",
+       "rank": 489440
+      },
+      {
+       "id": 70466232,
+       "title": "Milk It",
+       "rank": 454543
+      },
+      {
+       "id": 70466233,
+       "title": "Pennyroyal Tea",
+       "rank": 484261
+      },
+      {
+       "id": 70466234,
+       "title": "Radio Friendly Unit Shifter",
+       "rank": 438683
+      },
+      {
+       "id": 70466235,
+       "title": "Tourette's",
+       "rank": 441045
+      },
+      {
+       "id": 70466236,
+       "title": "All Apologies",
+       "rank": 643198
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/3ec5542ff520ee74e2befdaba32ef2ef/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Alice in Chains",
+   "genre": "Grunge",
+   "subgenres": [
+    "Alternative metal",
+    "Sludge metal"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1987,
+   "members": [
+    {
+     "name": "Layne Staley",
+     "role": "Original vocals"
+    },
+    {
+     "name": "Jerry Cantrell",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Mike Inez",
+     "role": "Bass"
+    },
+    {
+     "name": "Sean Kinney",
+     "role": "Drums"
+    },
+    {
+     "name": "William DuVall",
+     "role": "Vocals, guitar"
+    }
+   ],
+   "aliases": [
+    "AIC"
+   ],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Facelift",
+     "year": 1990,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e35ea43ea08ab9a2fc3d542470acf47b/500x500-000000-80-0-0.jpg",
+     "source": "Facelift",
+     "tracks": [
+      {
+       "id": 15523333,
+       "title": "We Die Young",
+       "rank": 483296
+      },
+      {
+       "id": 15523335,
+       "title": "Man in the Box",
+       "rank": 687412
+      },
+      {
+       "id": 15523336,
+       "title": "Sea Of Sorrow",
+       "rank": 369581
+      },
+      {
+       "id": 15523338,
+       "title": "Bleed The Freak",
+       "rank": 571848
+      },
+      {
+       "id": 15523342,
+       "title": "I Can't Remember",
+       "rank": 347175
+      },
+      {
+       "id": 15523346,
+       "title": "Love, Hate, Love",
+       "rank": 471079
+      },
+      {
+       "id": 15523349,
+       "title": "It Ain't Like That",
+       "rank": 419029
+      },
+      {
+       "id": 15523350,
+       "title": "Sunshine",
+       "rank": 342159
+      },
+      {
+       "id": 15523352,
+       "title": "Put You Down",
+       "rank": 297395
+      },
+      {
+       "id": 15523356,
+       "title": "Confusion",
+       "rank": 318190
+      },
+      {
+       "id": 15523358,
+       "title": "I Know Somethin (Bout You)",
+       "rank": 314897
+      },
+      {
+       "id": 15523360,
+       "title": "Real Thing",
+       "rank": 272834
+      }
+     ]
+    },
+    {
+     "title": "Dirt",
+     "year": 1992,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/31752b79ecbbdc65a26593759c8e08f8/500x500-000000-80-0-0.jpg",
+     "source": "Dirt (2022 Remaster)",
+     "tracks": [
+      {
+       "id": 15178296,
+       "title": "Them Bones (2022 Remaster)",
+       "rank": 588502
+      },
+      {
+       "id": 15178683,
+       "title": "Dam That River (2022 Remaster)",
+       "rank": 482043
+      },
+      {
+       "id": 15178214,
+       "title": "Rain When I Die (2022 Remaster)",
+       "rank": 489238
+      },
+      {
+       "id": 15178637,
+       "title": "Down In A Hole (2022 Remaster)",
+       "rank": 604570
+      },
+      {
+       "id": 15178480,
+       "title": "Sickman (2022 Remaster)",
+       "rank": 407250
+      },
+      {
+       "id": 15178628,
+       "title": "Rooster (2022 Remaster)",
+       "rank": 475651
+      },
+      {
+       "id": 15178685,
+       "title": "Junkhead (2022 Remaster)",
+       "rank": 421378
+      },
+      {
+       "id": 15178438,
+       "title": "Dirt (2022 Remaster)",
+       "rank": 452970
+      },
+      {
+       "id": 15178745,
+       "title": "God Smack (2022 Remaster)",
+       "rank": 370895
+      },
+      {
+       "id": 15178953,
+       "title": "Untitled (2022 Remaster)",
+       "rank": 305071
+      },
+      {
+       "id": 15178339,
+       "title": "Hate To Feel (2022 Remaster)",
+       "rank": 336589
+      },
+      {
+       "id": 15178188,
+       "title": "Angry Chair (2022 Remaster)",
+       "rank": 410991
+      },
+      {
+       "id": 15178233,
+       "title": "Would? (2022 Remaster)",
+       "rank": 714069
+      }
+     ]
+    },
+    {
+     "title": "Alice in Chains",
+     "year": 1995,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ddd02a6b43d5d7b482c8b256d3d8b850/500x500-000000-80-0-0.jpg",
+     "source": "Alice In Chains",
+     "tracks": [
+      {
+       "id": 70857282,
+       "title": "Grind",
+       "rank": 384724
+      },
+      {
+       "id": 70857283,
+       "title": "Brush Away",
+       "rank": 315573
+      },
+      {
+       "id": 70857284,
+       "title": "Sludge Factory",
+       "rank": 380173
+      },
+      {
+       "id": 70857285,
+       "title": "Heaven Beside You",
+       "rank": 514525
+      },
+      {
+       "id": 70857286,
+       "title": "Head Creeps",
+       "rank": 327823
+      },
+      {
+       "id": 70857287,
+       "title": "Again",
+       "rank": 368642
+      },
+      {
+       "id": 70857288,
+       "title": "Shame In You",
+       "rank": 324642
+      },
+      {
+       "id": 70857289,
+       "title": "God Am",
+       "rank": 300876
+      },
+      {
+       "id": 70857290,
+       "title": "So Close",
+       "rank": 250577
+      },
+      {
+       "id": 70857291,
+       "title": "Nothin' Song",
+       "rank": 288899
+      },
+      {
+       "id": 70857292,
+       "title": "Frogs",
+       "rank": 330806
+      },
+      {
+       "id": 70857293,
+       "title": "Over Now",
+       "rank": 330878
+      }
+     ]
+    },
+    {
+     "title": "Black Gives Way to Blue",
+     "year": 2009,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/38ebe09bdac1af965aa7ea9458016958/500x500-000000-80-0-0.jpg",
+     "source": "Black Gives Way To Blue",
+     "tracks": [
+      {
+       "id": 2860972212,
+       "title": "All Secrets Known",
+       "rank": 281479
+      },
+      {
+       "id": 2860972222,
+       "title": "Check My Brain",
+       "rank": 461252
+      },
+      {
+       "id": 2860972232,
+       "title": "Last Of My Kind",
+       "rank": 256036
+      },
+      {
+       "id": 2860972242,
+       "title": "Your Decision",
+       "rank": 478567
+      },
+      {
+       "id": 2860972252,
+       "title": "A Looking In View",
+       "rank": 257425
+      },
+      {
+       "id": 2860972262,
+       "title": "When The Sun Rose Again",
+       "rank": 256590
+      },
+      {
+       "id": 2860972272,
+       "title": "Acid Bubble",
+       "rank": 264355
+      },
+      {
+       "id": 2860972282,
+       "title": "Lesson Learned",
+       "rank": 238286
+      },
+      {
+       "id": 2860972292,
+       "title": "Take Her Out",
+       "rank": 261972
+      },
+      {
+       "id": 2860972302,
+       "title": "Private Hell",
+       "rank": 246321
+      },
+      {
+       "id": 2860972312,
+       "title": "Black Gives Way To Blue",
+       "rank": 326358
+      },
+      {
+       "id": 2860972322,
+       "title": "Black Gives Way To Blue (Piano Mix)",
+       "rank": 234257
+      },
+      {
+       "id": 2860972332,
+       "title": "Your Decision (Live)",
+       "rank": 234605
+      }
+     ]
+    },
+    {
+     "title": "The Devil Put Dinosaurs Here",
+     "year": 2013,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/274c08de4ec02bcb244dedd5400925f0/500x500-000000-80-0-0.jpg",
+     "source": "The Devil Put Dinosaurs Here",
+     "tracks": [
+      {
+       "id": 2860972342,
+       "title": "Hollow",
+       "rank": 330663
+      },
+      {
+       "id": 2860972352,
+       "title": "Pretty Done",
+       "rank": 200884
+      },
+      {
+       "id": 2860972362,
+       "title": "Stone",
+       "rank": 415966
+      },
+      {
+       "id": 2860972372,
+       "title": "Voices",
+       "rank": 366418
+      },
+      {
+       "id": 2860972382,
+       "title": "The Devil Put Dinosaurs Here",
+       "rank": 268941
+      },
+      {
+       "id": 2860972392,
+       "title": "Lab Monkey",
+       "rank": 203993
+      },
+      {
+       "id": 2860972402,
+       "title": "Low Ceiling",
+       "rank": 212596
+      },
+      {
+       "id": 2860972412,
+       "title": "Breath On A Window",
+       "rank": 198081
+      },
+      {
+       "id": 2860972422,
+       "title": "Scalpel",
+       "rank": 239754
+      },
+      {
+       "id": 2860972432,
+       "title": "Phantom Limb",
+       "rank": 282283
+      },
+      {
+       "id": 2860972442,
+       "title": "Hung On A Hook",
+       "rank": 265579
+      },
+      {
+       "id": 2860972452,
+       "title": "Choke",
+       "rank": 288667
+      }
+     ]
+    },
+    {
+     "title": "Rainier Fog",
+     "year": 2018,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/5a5ba2b0aed7e8819f9bd1d6caa3da09/500x500-000000-80-0-0.jpg",
+     "source": "Rainier Fog",
+     "tracks": [
+      {
+       "id": 3783339892,
+       "title": "The One You Know",
+       "rank": 265364
+      },
+      {
+       "id": 3783339902,
+       "title": "Rainier Fog",
+       "rank": 290465
+      },
+      {
+       "id": 3783339912,
+       "title": "Red Giant",
+       "rank": 215748
+      },
+      {
+       "id": 3783339922,
+       "title": "Fly",
+       "rank": 257635
+      },
+      {
+       "id": 3783339932,
+       "title": "Drone",
+       "rank": 267359
+      },
+      {
+       "id": 3783339942,
+       "title": "Deaf Ears Blind Eyes",
+       "rank": 209911
+      },
+      {
+       "id": 3783339952,
+       "title": "Maybe",
+       "rank": 240541
+      },
+      {
+       "id": 3783339962,
+       "title": "So Far Under",
+       "rank": 228797
+      },
+      {
+       "id": 3783339982,
+       "title": "Never Fade",
+       "rank": 263049
+      },
+      {
+       "id": 3783339992,
+       "title": "All I Am",
+       "rank": 234973
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/3aa296910e3e6739fe4044d2959d31bc/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Radiohead",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Art rock",
+    "Electronic rock"
+   ],
+   "city": "Abingdon",
+   "country": "England",
+   "formed": 1985,
+   "members": [
+    {
+     "name": "Thom Yorke",
+     "role": "Vocals, guitar, piano"
+    },
+    {
+     "name": "Jonny Greenwood",
+     "role": "Lead guitar, keyboards"
+    },
+    {
+     "name": "Ed O'Brien",
+     "role": "Guitar"
+    },
+    {
+     "name": "Colin Greenwood",
+     "role": "Bass"
+    },
+    {
+     "name": "Philip Selway",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "Pablo Honey",
+     "year": 1993,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1dd56fd8824492e1a5106c99a00a85ec/500x500-000000-80-0-0.jpg",
+     "source": "Pablo Honey",
+     "tracks": [
+      {
+       "id": 138547413,
+       "title": "You",
+       "rank": 533617
+      },
+      {
+       "id": 138547415,
+       "title": "Creep",
+       "rank": 978547
+      },
+      {
+       "id": 138547417,
+       "title": "How Do You?",
+       "rank": 414511
+      },
+      {
+       "id": 138547419,
+       "title": "Stop Whispering",
+       "rank": 428150
+      },
+      {
+       "id": 138547421,
+       "title": "Thinking About You",
+       "rank": 502242
+      },
+      {
+       "id": 138547423,
+       "title": "Anyone Can Play Guitar",
+       "rank": 445420
+      },
+      {
+       "id": 138547425,
+       "title": "Ripcord",
+       "rank": 377177
+      },
+      {
+       "id": 138547427,
+       "title": "Vegetable",
+       "rank": 371621
+      },
+      {
+       "id": 138547429,
+       "title": "Prove Yourself",
+       "rank": 362324
+      },
+      {
+       "id": 138547431,
+       "title": "I Can't",
+       "rank": 397766
+      },
+      {
+       "id": 138547433,
+       "title": "Lurgee",
+       "rank": 335980
+      },
+      {
+       "id": 138547435,
+       "title": "Blow Out",
+       "rank": 518308
+      }
+     ]
+    },
+    {
+     "title": "The Bends",
+     "year": 1995,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/0d2ccaf5f7b35af57f3d9c8f4504a6e6/500x500-000000-80-0-0.jpg",
+     "source": "The Bends",
+     "tracks": [
+      {
+       "id": 138544257,
+       "title": "Planet Telex",
+       "rank": 542022
+      },
+      {
+       "id": 138544259,
+       "title": "The Bends",
+       "rank": 552178
+      },
+      {
+       "id": 138544261,
+       "title": "High and Dry",
+       "rank": 772321
+      },
+      {
+       "id": 138544263,
+       "title": "Fake Plastic Trees",
+       "rank": 777461
+      },
+      {
+       "id": 138544265,
+       "title": "Bones",
+       "rank": 489869
+      },
+      {
+       "id": 138544267,
+       "title": "(Nice Dream)",
+       "rank": 594639
+      },
+      {
+       "id": 138544269,
+       "title": "Just",
+       "rank": 648136
+      },
+      {
+       "id": 138544271,
+       "title": "My Iron Lung",
+       "rank": 581447
+      },
+      {
+       "id": 138544273,
+       "title": "Bullet Proof ... I Wish I Was",
+       "rank": 514632
+      },
+      {
+       "id": 138544275,
+       "title": "Black Star",
+       "rank": 594858
+      },
+      {
+       "id": 138544277,
+       "title": "Sulk",
+       "rank": 462584
+      },
+      {
+       "id": 138544279,
+       "title": "Street Spirit (Fade Out)",
+       "rank": 769683
+      }
+     ]
+    },
+    {
+     "title": "OK Computer",
+     "year": 1997,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/05a186e0a859a36f9cd51cdae2158fe1/500x500-000000-80-0-0.jpg",
+     "source": "OK Computer",
+     "tracks": [
+      {
+       "id": 138539971,
+       "title": "Airbag",
+       "rank": 597984
+      },
+      {
+       "id": 138539973,
+       "title": "Paranoid Android",
+       "rank": 756127
+      },
+      {
+       "id": 138539975,
+       "title": "Subterranean Homesick Alien",
+       "rank": 589882
+      },
+      {
+       "id": 138539977,
+       "title": "Exit Music (For A Film)",
+       "rank": 871121
+      },
+      {
+       "id": 138539979,
+       "title": "Let Down",
+       "rank": 897445
+      },
+      {
+       "id": 138539981,
+       "title": "Karma Police",
+       "rank": 898957
+      },
+      {
+       "id": 138539983,
+       "title": "Fitter Happier",
+       "rank": 501476
+      },
+      {
+       "id": 138539985,
+       "title": "Electioneering",
+       "rank": 534242
+      },
+      {
+       "id": 138539987,
+       "title": "Climbing Up the Walls",
+       "rank": 611025
+      },
+      {
+       "id": 138539989,
+       "title": "No Surprises",
+       "rank": 703480
+      },
+      {
+       "id": 138539991,
+       "title": "Lucky",
+       "rank": 615433
+      },
+      {
+       "id": 138539993,
+       "title": "The Tourist",
+       "rank": 559740
+      }
+     ]
+    },
+    {
+     "title": "Kid A",
+     "year": 2000,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e5925065cdb1cefbc3bd75af4a1f1801/500x500-000000-80-0-0.jpg",
+     "source": "Kid A",
+     "tracks": [
+      {
+       "id": 138547587,
+       "title": "Everything In Its Right Place",
+       "rank": 825929
+      },
+      {
+       "id": 138547589,
+       "title": "Kid A",
+       "rank": 479892
+      },
+      {
+       "id": 138547591,
+       "title": "The National Anthem",
+       "rank": 506497
+      },
+      {
+       "id": 138547593,
+       "title": "How to Disappear Completely",
+       "rank": 650819
+      },
+      {
+       "id": 138547595,
+       "title": "Treefingers",
+       "rank": 467331
+      },
+      {
+       "id": 138547597,
+       "title": "Optimistic",
+       "rank": 474547
+      },
+      {
+       "id": 138547599,
+       "title": "In Limbo",
+       "rank": 434786
+      },
+      {
+       "id": 138547601,
+       "title": "Idioteque",
+       "rank": 568232
+      },
+      {
+       "id": 138547603,
+       "title": "Morning Bell",
+       "rank": 436452
+      },
+      {
+       "id": 138547605,
+       "title": "Motion Picture Soundtrack",
+       "rank": 641206
+      },
+      {
+       "id": 138547607,
+       "title": "Untitled",
+       "rank": 388763
+      }
+     ]
+    },
+    {
+     "title": "Amnesiac",
+     "year": 2001,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d611b9ef9d7ce87a74c697d74be5ae15/500x500-000000-80-0-0.jpg",
+     "source": "Amnesiac",
+     "tracks": [
+      {
+       "id": 138540335,
+       "title": "Packt Like Sardines In a Crushd Tin Box",
+       "rank": 439756
+      },
+      {
+       "id": 138540337,
+       "title": "Pyramid Song",
+       "rank": 683038
+      },
+      {
+       "id": 138540339,
+       "title": "Pulk/Pull Revolving Doors",
+       "rank": 408526
+      },
+      {
+       "id": 138540341,
+       "title": "You And Whose Army?",
+       "rank": 627143
+      },
+      {
+       "id": 138540343,
+       "title": "I Might Be Wrong",
+       "rank": 602915
+      },
+      {
+       "id": 138540345,
+       "title": "Knives Out",
+       "rank": 565270
+      },
+      {
+       "id": 138540347,
+       "title": "Morning Bell/Amnesiac",
+       "rank": 409399
+      },
+      {
+       "id": 138540349,
+       "title": "Dollars and Cents",
+       "rank": 395668
+      },
+      {
+       "id": 138540351,
+       "title": "Hunting Bears",
+       "rank": 406491
+      },
+      {
+       "id": 138540353,
+       "title": "Like Spinning Plates",
+       "rank": 444127
+      },
+      {
+       "id": 138540355,
+       "title": "Life In a Glasshouse",
+       "rank": 505390
+      }
+     ]
+    },
+    {
+     "title": "Hail to the Thief",
+     "year": 2003,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d3d9e1f53d60c5d2c764b20870aab69e/500x500-000000-80-0-0.jpg",
+     "source": "Hail To the Thief",
+     "tracks": [
+      {
+       "id": 138540275,
+       "title": "2 + 2 = 5",
+       "rank": 612469
+      },
+      {
+       "id": 138540277,
+       "title": "Sit Down. Stand Up",
+       "rank": 465409
+      },
+      {
+       "id": 138540279,
+       "title": "Sail To The Moon",
+       "rank": 504747
+      },
+      {
+       "id": 138540281,
+       "title": "Backdrifts",
+       "rank": 446551
+      },
+      {
+       "id": 138540283,
+       "title": "Go To Sleep",
+       "rank": 462096
+      },
+      {
+       "id": 138540285,
+       "title": "Where I End and You Begin",
+       "rank": 510038
+      },
+      {
+       "id": 138540287,
+       "title": "We Suck Young Blood",
+       "rank": 400841
+      },
+      {
+       "id": 138540289,
+       "title": "The Gloaming",
+       "rank": 407191
+      },
+      {
+       "id": 138540291,
+       "title": "There, There",
+       "rank": 617882
+      },
+      {
+       "id": 138540293,
+       "title": "I Will",
+       "rank": 463451
+      },
+      {
+       "id": 138540295,
+       "title": "A Punch Up at a Wedding",
+       "rank": 445222
+      },
+      {
+       "id": 138540297,
+       "title": "Myxomatosis",
+       "rank": 465415
+      },
+      {
+       "id": 138540299,
+       "title": "Scatterbrain",
+       "rank": 401632
+      },
+      {
+       "id": 138540301,
+       "title": "A Wolf At the Door",
+       "rank": 538704
+      }
+     ]
+    },
+    {
+     "title": "In Rainbows",
+     "year": 2007,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a175af9b7d329bc678cb4d26fc13d6de/500x500-000000-80-0-0.jpg",
+     "source": "In Rainbows",
+     "tracks": [
+      {
+       "id": 138546803,
+       "title": "15 Step",
+       "rank": 664870
+      },
+      {
+       "id": 138546805,
+       "title": "Bodysnatchers",
+       "rank": 633897
+      },
+      {
+       "id": 138546807,
+       "title": "Nude",
+       "rank": 726750
+      },
+      {
+       "id": 138546809,
+       "title": "Weird Fishes / Arpeggi",
+       "rank": 799343
+      },
+      {
+       "id": 138546811,
+       "title": "All I Need",
+       "rank": 789150
+      },
+      {
+       "id": 138546813,
+       "title": "Faust Arp",
+       "rank": 588130
+      },
+      {
+       "id": 138546815,
+       "title": "Reckoner",
+       "rank": 719658
+      },
+      {
+       "id": 138546817,
+       "title": "House Of Cards",
+       "rank": 609077
+      },
+      {
+       "id": 138546819,
+       "title": "Jigsaw Falling Into Place",
+       "rank": 843887
+      },
+      {
+       "id": 138546821,
+       "title": "Videotape",
+       "rank": 622569
+      }
+     ]
+    },
+    {
+     "title": "The King of Limbs",
+     "year": 2011,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a8ce38894d6a4a08e8559bb3b8c22fc3/500x500-000000-80-0-0.jpg",
+     "source": "The King Of Limbs",
+     "tracks": [
+      {
+       "id": 138544241,
+       "title": "Bloom",
+       "rank": 421837
+      },
+      {
+       "id": 138544243,
+       "title": "Morning Mr Magpie",
+       "rank": 399860
+      },
+      {
+       "id": 138544245,
+       "title": "Little By Little",
+       "rank": 361907
+      },
+      {
+       "id": 138544247,
+       "title": "Feral",
+       "rank": 337360
+      },
+      {
+       "id": 138544249,
+       "title": "Lotus Flower",
+       "rank": 515840
+      },
+      {
+       "id": 138544251,
+       "title": "Codex",
+       "rank": 480475
+      },
+      {
+       "id": 138544253,
+       "title": "Give Up The Ghost",
+       "rank": 395439
+      },
+      {
+       "id": 138544255,
+       "title": "Separator",
+       "rank": 372222
+      }
+     ]
+    },
+    {
+     "title": "A Moon Shaped Pool",
+     "year": 2016,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e9232e4391ed1206cc0bd6ab17822177/500x500-000000-80-0-0.jpg",
+     "source": "A Moon Shaped Pool",
+     "tracks": [
+      {
+       "id": 138540791,
+       "title": "Burn the Witch",
+       "rank": 536887
+      },
+      {
+       "id": 138540793,
+       "title": "Daydreaming",
+       "rank": 596758
+      },
+      {
+       "id": 138540795,
+       "title": "Decks Dark",
+       "rank": 579014
+      },
+      {
+       "id": 138540797,
+       "title": "Desert Island Disk",
+       "rank": 465963
+      },
+      {
+       "id": 138540799,
+       "title": "Ful Stop",
+       "rank": 462762
+      },
+      {
+       "id": 138540801,
+       "title": "Glass Eyes",
+       "rank": 480330
+      },
+      {
+       "id": 138540803,
+       "title": "Identikit",
+       "rank": 494426
+      },
+      {
+       "id": 138540805,
+       "title": "The Numbers",
+       "rank": 485205
+      },
+      {
+       "id": 138540807,
+       "title": "Present Tense",
+       "rank": 585236
+      },
+      {
+       "id": 138540809,
+       "title": "Tinker Tailor Soldier Sailor Rich Man Poor Man Beggar Man Thief",
+       "rank": 424877
+      },
+      {
+       "id": 138540811,
+       "title": "True Love Waits",
+       "rank": 560957
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/0d58cfbc90f2e776608bcdc0c45a4711/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Audioslave",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Hard rock",
+    "Post-grunge"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Chris Cornell",
+     "role": "Vocals"
+    },
+    {
+     "name": "Tom Morello",
+     "role": "Guitar"
+    },
+    {
+     "name": "Tim Commerford",
+     "role": "Bass"
+    },
+    {
+     "name": "Brad Wilk",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "Audioslave",
+     "year": 2002,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/66997a3babcd76fced42425e063a0b55/500x500-000000-80-0-0.jpg",
+     "source": "Audioslave",
+     "tracks": [
+      {
+       "id": 851046,
+       "title": "Cochise",
+       "rank": 596314
+      },
+      {
+       "id": 851050,
+       "title": "Show Me How to Live",
+       "rank": 711175
+      },
+      {
+       "id": 851053,
+       "title": "Gasoline",
+       "rank": 512455
+      },
+      {
+       "id": 851055,
+       "title": "What You Are",
+       "rank": 509255
+      },
+      {
+       "id": 851057,
+       "title": "Like a Stone",
+       "rank": 837917
+      },
+      {
+       "id": 851058,
+       "title": "Set It Off",
+       "rank": 410695
+      },
+      {
+       "id": 851061,
+       "title": "Shadow on the Sun",
+       "rank": 580738
+      },
+      {
+       "id": 851063,
+       "title": "I Am the Highway",
+       "rank": 671042
+      },
+      {
+       "id": 851066,
+       "title": "Exploder",
+       "rank": 390733
+      },
+      {
+       "id": 851067,
+       "title": "Hypnotize",
+       "rank": 364711
+      },
+      {
+       "id": 851069,
+       "title": "Bring Em Back Alive",
+       "rank": 360468
+      },
+      {
+       "id": 851071,
+       "title": "Light My Way",
+       "rank": 369969
+      },
+      {
+       "id": 851073,
+       "title": "Getaway Car",
+       "rank": 466268
+      },
+      {
+       "id": 851075,
+       "title": "The Last Remaining Light",
+       "rank": 392543
+      }
+     ]
+    },
+    {
+     "title": "Out of Exile",
+     "year": 2005,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/77565ef29f9525992a2fdddcf44ca9de/500x500-000000-80-0-0.jpg",
+     "source": "Out of Exile",
+     "tracks": [
+      {
+       "id": 978820,
+       "title": "Your Time Has Come",
+       "rank": 388920
+      },
+      {
+       "id": 978821,
+       "title": "Out Of Exile",
+       "rank": 357175
+      },
+      {
+       "id": 978822,
+       "title": "Be Yourself",
+       "rank": 722122
+      },
+      {
+       "id": 978823,
+       "title": "Doesn't Remind Me",
+       "rank": 548793
+      },
+      {
+       "id": 978824,
+       "title": "Drown Me Slowly",
+       "rank": 285135
+      },
+      {
+       "id": 978825,
+       "title": "Heaven's Dead",
+       "rank": 333194
+      },
+      {
+       "id": 978826,
+       "title": "The Worm",
+       "rank": 323206
+      },
+      {
+       "id": 978827,
+       "title": "Man Or Animal",
+       "rank": 317606
+      },
+      {
+       "id": 978828,
+       "title": "Yesterday To Tomorrow",
+       "rank": 351693
+      },
+      {
+       "id": 978829,
+       "title": "Dandelion",
+       "rank": 352608
+      },
+      {
+       "id": 978830,
+       "title": "#1 Zero",
+       "rank": 345381
+      },
+      {
+       "id": 978831,
+       "title": "The Curse",
+       "rank": 311139
+      }
+     ]
+    },
+    {
+     "title": "Revelations",
+     "year": 2006,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/67618e4d8862c9c9dd978a84067bde6d/500x500-000000-80-0-0.jpg",
+     "source": "Revelations",
+     "tracks": [
+      {
+       "id": 13145828,
+       "title": "Revelations",
+       "rank": 370258
+      },
+      {
+       "id": 13145829,
+       "title": "One And The Same (Album Version)",
+       "rank": 260955
+      },
+      {
+       "id": 13145830,
+       "title": "Sound Of A Gun (Album Version)",
+       "rank": 267647
+      },
+      {
+       "id": 13145831,
+       "title": "Until We Fall (Album Version)",
+       "rank": 249724
+      },
+      {
+       "id": 13145832,
+       "title": "Original Fire",
+       "rank": 322427
+      },
+      {
+       "id": 13145833,
+       "title": "Broken City (Album Version)",
+       "rank": 229848
+      },
+      {
+       "id": 13145834,
+       "title": "Somedays (Album Version)",
+       "rank": 186965
+      },
+      {
+       "id": 13145835,
+       "title": "Shape of Things to Come",
+       "rank": 432751
+      },
+      {
+       "id": 13145836,
+       "title": "Jewel Of The Summertime (Album Version)",
+       "rank": 236223
+      },
+      {
+       "id": 13145837,
+       "title": "Wide Awake (Album Version)",
+       "rank": 438827
+      },
+      {
+       "id": 13145838,
+       "title": "Nothing Left To Say But Goodbye (Album Version)",
+       "rank": 210477
+      },
+      {
+       "id": 13145839,
+       "title": "Moth (Album Version)",
+       "rank": 270423
+      },
+      {
+       "id": 13145840,
+       "title": "Show Me How to Live (Live at the Quart Festival)",
+       "rank": 192753
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/3d438636d0eeb92ea657f69d52d78af9/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "System of a Down",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Nu metal",
+    "Progressive metal"
+   ],
+   "city": "Glendale",
+   "country": "USA",
+   "formed": 1994,
+   "members": [
+    {
+     "name": "Serj Tankian",
+     "role": "Vocals"
+    },
+    {
+     "name": "Daron Malakian",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Shavo Odadjian",
+     "role": "Bass"
+    },
+    {
+     "name": "John Dolmayan",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [
+    "SOAD"
+   ],
+   "suggested": false,
+   "note": "",
+   "albums": [
+    {
+     "title": "System of a Down",
+     "year": 1998,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d861e28aa0c976db91a019d6fe7c5463/500x500-000000-80-0-0.jpg",
+     "source": "System Of A Down",
+     "tracks": [
+      {
+       "id": 15210991,
+       "title": "Suite-Pee (Clean Version)",
+       "rank": 332137
+      },
+      {
+       "id": 15209210,
+       "title": "Know (Clean Version)",
+       "rank": 314017
+      },
+      {
+       "id": 15211829,
+       "title": "Sugar (Clean Version)",
+       "rank": 338045
+      },
+      {
+       "id": 15210990,
+       "title": "Suggestions",
+       "rank": 523616
+      },
+      {
+       "id": 15211808,
+       "title": "Spiders",
+       "rank": 431794
+      },
+      {
+       "id": 15212937,
+       "title": "DDevil",
+       "rank": 296834
+      },
+      {
+       "id": 15211851,
+       "title": "Soil (Clean Version)",
+       "rank": 470972
+      },
+      {
+       "id": 15210994,
+       "title": "War?",
+       "rank": 326596
+      },
+      {
+       "id": 15212086,
+       "title": "Mind (Clean Version)",
+       "rank": 262538
+      },
+      {
+       "id": 15211672,
+       "title": "Peephole",
+       "rank": 262634
+      },
+      {
+       "id": 15211118,
+       "title": "CUBErt (Clean Version)",
+       "rank": 252439
+      },
+      {
+       "id": 15212129,
+       "title": "Darts",
+       "rank": 464933
+      },
+      {
+       "id": 15210544,
+       "title": "P.L.U.C.K. (Clean Version)",
+       "rank": 263875
+      }
+     ]
+    },
+    {
+     "title": "Toxicity",
+     "year": 2001,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6baa3ad626e859f67bbddae6528fd949/500x500-000000-80-0-0.jpg",
+     "source": "Toxicity",
+     "tracks": [
+      {
+       "id": 15523769,
+       "title": "Prison Song",
+       "rank": 657427
+      },
+      {
+       "id": 15523770,
+       "title": "Needles",
+       "rank": 592467
+      },
+      {
+       "id": 15523772,
+       "title": "Deer Dance",
+       "rank": 618895
+      },
+      {
+       "id": 15523775,
+       "title": "Jet Pilot",
+       "rank": 546573
+      },
+      {
+       "id": 15523778,
+       "title": "X",
+       "rank": 543101
+      },
+      {
+       "id": 15523781,
+       "title": "Chop Suey!",
+       "rank": 703514
+      },
+      {
+       "id": 15523784,
+       "title": "Bounce",
+       "rank": 568018
+      },
+      {
+       "id": 15523788,
+       "title": "Forest",
+       "rank": 621460
+      },
+      {
+       "id": 15523790,
+       "title": "ATWA",
+       "rank": 727470
+      },
+      {
+       "id": 15523791,
+       "title": "Science",
+       "rank": 551241
+      },
+      {
+       "id": 15523792,
+       "title": "Shimmy",
+       "rank": 538129
+      },
+      {
+       "id": 15523793,
+       "title": "Toxicity",
+       "rank": 912452
+      },
+      {
+       "id": 15523796,
+       "title": "Psycho",
+       "rank": 603851
+      },
+      {
+       "id": 15523799,
+       "title": "Aerials",
+       "rank": 874720
+      },
+      {
+       "id": 15523803,
+       "title": "Der Voghormia",
+       "rank": 477830
+      }
+     ]
+    },
+    {
+     "title": "Steal This Album!",
+     "year": 2002,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c7ebea8ff81c8934916a1b102f52918f/500x500-000000-80-0-0.jpg",
+     "source": "Steal This Album!",
+     "tracks": [
+      {
+       "id": 70177130,
+       "title": "Chic 'N' Stu",
+       "rank": 510228
+      },
+      {
+       "id": 70177131,
+       "title": "Innervision",
+       "rank": 548222
+      },
+      {
+       "id": 70177132,
+       "title": "Bubbles",
+       "rank": 453350
+      },
+      {
+       "id": 70177133,
+       "title": "Boom!",
+       "rank": 479823
+      },
+      {
+       "id": 70177134,
+       "title": "Nüguns",
+       "rank": 399742
+      },
+      {
+       "id": 70177135,
+       "title": "A.D.D. (American Dream Denial)",
+       "rank": 459562
+      },
+      {
+       "id": 70177136,
+       "title": "Mr. Jack",
+       "rank": 526800
+      },
+      {
+       "id": 70177137,
+       "title": "I-E-A-I-A-I-O",
+       "rank": 717406
+      },
+      {
+       "id": 70177138,
+       "title": "36",
+       "rank": 305086
+      },
+      {
+       "id": 70177139,
+       "title": "Pictures",
+       "rank": 441796
+      },
+      {
+       "id": 70177140,
+       "title": "Highway Song",
+       "rank": 450807
+      },
+      {
+       "id": 70177141,
+       "title": "Fuck the System",
+       "rank": 512130
+      },
+      {
+       "id": 70177142,
+       "title": "Ego Brain",
+       "rank": 507675
+      },
+      {
+       "id": 70177143,
+       "title": "Thetawaves",
+       "rank": 395002
+      },
+      {
+       "id": 70177144,
+       "title": "Roulette",
+       "rank": 684201
+      },
+      {
+       "id": 70177146,
+       "title": "Streamline",
+       "rank": 427743
+      }
+     ]
+    },
+    {
+     "title": "Mezmerize",
+     "year": 2005,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/4954f43cc6033ddfa0fa3ee5514a26ca/500x500-000000-80-0-0.jpg",
+     "source": "Mezmerize",
+     "tracks": [
+      {
+       "id": 559787,
+       "title": "Soldier Side - Intro",
+       "rank": 463492
+      },
+      {
+       "id": 559789,
+       "title": "B.Y.O.B.",
+       "rank": 829804
+      },
+      {
+       "id": 559790,
+       "title": "Revenga",
+       "rank": 619700
+      },
+      {
+       "id": 559788,
+       "title": "Cigaro",
+       "rank": 571074
+      },
+      {
+       "id": 559728,
+       "title": "Radio/Video",
+       "rank": 725141
+      },
+      {
+       "id": 559724,
+       "title": "This Cocaine Makes Me Feel Like I'm On This Song",
+       "rank": 538953
+      },
+      {
+       "id": 559725,
+       "title": "Violent Pornography",
+       "rank": 688064
+      },
+      {
+       "id": 559727,
+       "title": "Question!",
+       "rank": 666198
+      },
+      {
+       "id": 559729,
+       "title": "Sad Statue",
+       "rank": 613863
+      },
+      {
+       "id": 559726,
+       "title": "Old School Hollywood",
+       "rank": 560229
+      },
+      {
+       "id": 559730,
+       "title": "Lost In Hollywood",
+       "rank": 749211
+      }
+     ]
+    },
+    {
+     "title": "Hypnotize",
+     "year": 2005,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/047bea0f3708bd88049e675c918f9605/500x500-000000-80-0-0.jpg",
+     "source": "Hypnotize",
+     "tracks": [
+      {
+       "id": 546568,
+       "title": "Attack",
+       "rank": 511821
+      },
+      {
+       "id": 546569,
+       "title": "Dreaming",
+       "rank": 571932
+      },
+      {
+       "id": 546570,
+       "title": "Kill Rock 'n Roll",
+       "rank": 556666
+      },
+      {
+       "id": 561753,
+       "title": "Hypnotize",
+       "rank": 739761
+      },
+      {
+       "id": 546576,
+       "title": "Stealing Society",
+       "rank": 501226
+      },
+      {
+       "id": 546571,
+       "title": "Tentative",
+       "rank": 509877
+      },
+      {
+       "id": 546577,
+       "title": "U-Fig",
+       "rank": 464331
+      },
+      {
+       "id": 546572,
+       "title": "Holy Mountains",
+       "rank": 597041
+      },
+      {
+       "id": 546573,
+       "title": "Vicinity Of Obscenity",
+       "rank": 640410
+      },
+      {
+       "id": 546574,
+       "title": "She's Like Heroin",
+       "rank": 491008
+      },
+      {
+       "id": 546578,
+       "title": "Lonely Day",
+       "rank": 922354
+      },
+      {
+       "id": 546575,
+       "title": "Soldier Side",
+       "rank": 683565
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/67460cdb0b52bfde1b807650958058d6/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Deftones",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Nu metal",
+    "Shoegaze"
+   ],
+   "city": "Sacramento",
+   "country": "USA",
+   "formed": 1988,
+   "members": [
+    {
+     "name": "Chino Moreno",
+     "role": "Vocals"
+    },
+    {
+     "name": "Stephen Carpenter",
+     "role": "Guitar"
+    },
+    {
+     "name": "Abe Cunningham",
+     "role": "Drums"
+    },
+    {
+     "name": "Frank Delgado",
+     "role": "Keyboards, turntables"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Adrenaline",
+     "year": 1995,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2a207c22e723c3bbb2e1aae278e57be4/500x500-000000-80-0-0.jpg",
+     "source": "Adrenaline",
+     "tracks": [
+      {
+       "id": 776817,
+       "title": "Bored",
+       "rank": 550334
+      },
+      {
+       "id": 776824,
+       "title": "Minus Blindfold",
+       "rank": 384144
+      },
+      {
+       "id": 776830,
+       "title": "One Weak",
+       "rank": 396388
+      },
+      {
+       "id": 776837,
+       "title": "Nosebleed",
+       "rank": 380006
+      },
+      {
+       "id": 776846,
+       "title": "Lifter",
+       "rank": 378034
+      },
+      {
+       "id": 776853,
+       "title": "Root",
+       "rank": 540495
+      },
+      {
+       "id": 776860,
+       "title": "7 Words",
+       "rank": 555369
+      },
+      {
+       "id": 776867,
+       "title": "Birthmark",
+       "rank": 358054
+      },
+      {
+       "id": 776875,
+       "title": "Engine No. 9",
+       "rank": 519720
+      },
+      {
+       "id": 776883,
+       "title": "Fireal",
+       "rank": 326742
+      },
+      {
+       "id": 776890,
+       "title": "Fist",
+       "rank": 280460
+      }
+     ]
+    },
+    {
+     "title": "Around the Fur",
+     "year": 1997,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b0edd62e4e62455aef58a3e60474e2bb/500x500-000000-80-0-0.jpg",
+     "source": "Around the Fur",
+     "tracks": [
+      {
+       "id": 778452,
+       "title": "My Own Summer (Shove It)",
+       "rank": 762214
+      },
+      {
+       "id": 778462,
+       "title": "Lhabia",
+       "rank": 461467
+      },
+      {
+       "id": 778472,
+       "title": "Mascara",
+       "rank": 595843
+      },
+      {
+       "id": 778476,
+       "title": "Around the Fur",
+       "rank": 563393
+      },
+      {
+       "id": 778484,
+       "title": "Rickets",
+       "rank": 418452
+      },
+      {
+       "id": 778493,
+       "title": "Be Quiet and Drive (Far Away)",
+       "rank": 698027
+      },
+      {
+       "id": 778500,
+       "title": "Lotion",
+       "rank": 453045
+      },
+      {
+       "id": 778509,
+       "title": "Dai the Flu",
+       "rank": 466070
+      },
+      {
+       "id": 778522,
+       "title": "Headup",
+       "rank": 486799
+      },
+      {
+       "id": 778566,
+       "title": "MX",
+       "rank": 405013
+      }
+     ]
+    },
+    {
+     "title": "White Pony",
+     "year": 2000,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c2942294fe29f749ca9ed2d1b25bb247/500x500-000000-80-0-0.jpg",
+     "source": "White Pony",
+     "tracks": [
+      {
+       "id": 846695,
+       "title": "Back to School (Mini Maggit)",
+       "rank": 578667
+      },
+      {
+       "id": 846696,
+       "title": "Feiticeira",
+       "rank": 443672
+      },
+      {
+       "id": 846697,
+       "title": "Digital Bath",
+       "rank": 596977
+      },
+      {
+       "id": 846698,
+       "title": "Elite",
+       "rank": 433711
+      },
+      {
+       "id": 846699,
+       "title": "Rx Queen",
+       "rank": 422890
+      },
+      {
+       "id": 846700,
+       "title": "Street Carp",
+       "rank": 408326
+      },
+      {
+       "id": 846701,
+       "title": "Teenager",
+       "rank": 398353
+      },
+      {
+       "id": 846702,
+       "title": "Knife Prty",
+       "rank": 504837
+      },
+      {
+       "id": 846703,
+       "title": "Korea",
+       "rank": 425197
+      },
+      {
+       "id": 846704,
+       "title": "Passenger",
+       "rank": 549405
+      },
+      {
+       "id": 846705,
+       "title": "Change (In the House of Flies)",
+       "rank": 721001
+      },
+      {
+       "id": 846706,
+       "title": "Pink Maggit",
+       "rank": 423873
+      }
+     ]
+    },
+    {
+     "title": "Deftones",
+     "year": 2003,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/be0eb1f921c1a24f2a18b8c0806227fa/500x500-000000-80-0-0.jpg",
+     "source": "Deftones",
+     "tracks": [
+      {
+       "id": 782782,
+       "title": "Hexagram",
+       "rank": 409302
+      },
+      {
+       "id": 782788,
+       "title": "Needles and Pins",
+       "rank": 422070
+      },
+      {
+       "id": 782797,
+       "title": "Minerva",
+       "rank": 472350
+      },
+      {
+       "id": 782803,
+       "title": "Good Morning Beautiful",
+       "rank": 324497
+      },
+      {
+       "id": 782812,
+       "title": "Deathblow",
+       "rank": 360734
+      },
+      {
+       "id": 782823,
+       "title": "When Girls Telephone Boys",
+       "rank": 260785
+      },
+      {
+       "id": 782831,
+       "title": "Battle-axe",
+       "rank": 340762
+      },
+      {
+       "id": 782837,
+       "title": "Lucky You",
+       "rank": 351095
+      },
+      {
+       "id": 782844,
+       "title": "Bloody Cape",
+       "rank": 349416
+      },
+      {
+       "id": 782851,
+       "title": "Anniversary of an Uninteresting Event",
+       "rank": 278877
+      },
+      {
+       "id": 782862,
+       "title": "Moana",
+       "rank": 227558
+      }
+     ]
+    },
+    {
+     "title": "Saturday Night Wrist",
+     "year": 2006,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6c595091ccb92537145ba46d94f8079e/500x500-000000-80-0-0.jpg",
+     "source": "Saturday Night Wrist",
+     "tracks": [
+      {
+       "id": 676267,
+       "title": "Hole in the Earth",
+       "rank": 261983
+      },
+      {
+       "id": 676268,
+       "title": "Rapture",
+       "rank": 89113
+      },
+      {
+       "id": 676273,
+       "title": "Beware",
+       "rank": 285758
+      },
+      {
+       "id": 676276,
+       "title": "Cherry Waves",
+       "rank": 390806
+      },
+      {
+       "id": 676278,
+       "title": "Mein",
+       "rank": 158753
+      },
+      {
+       "id": 676280,
+       "title": "U,U,D,D,L,R,L,R,A,B,Select,Start",
+       "rank": 177310
+      },
+      {
+       "id": 676283,
+       "title": "Xerces",
+       "rank": 251158
+      },
+      {
+       "id": 676285,
+       "title": "Rats!Rats!Rats!",
+       "rank": 109863
+      },
+      {
+       "id": 676289,
+       "title": "Pink Cellphone",
+       "rank": 156223
+      },
+      {
+       "id": 676292,
+       "title": "Combat",
+       "rank": 111568
+      },
+      {
+       "id": 676295,
+       "title": "Kimdracula",
+       "rank": 290171
+      },
+      {
+       "id": 676297,
+       "title": "Rivière",
+       "rank": 156452
+      }
+     ]
+    },
+    {
+     "title": "Diamond Eyes",
+     "year": 2010,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/1e4053ff58942026723d2fbdeb9f3ced/500x500-000000-80-0-0.jpg",
+     "source": "Diamond Eyes",
+     "tracks": [
+      {
+       "id": 5979787,
+       "title": "Diamond Eyes",
+       "rank": 432834
+      },
+      {
+       "id": 5979788,
+       "title": "Royal",
+       "rank": 373483
+      },
+      {
+       "id": 5979789,
+       "title": "CMND/CTRL",
+       "rank": 334511
+      },
+      {
+       "id": 5979790,
+       "title": "You've Seen the Butcher",
+       "rank": 354077
+      },
+      {
+       "id": 5979791,
+       "title": "Beauty School",
+       "rank": 408059
+      },
+      {
+       "id": 5979796,
+       "title": "Prince",
+       "rank": 297848
+      },
+      {
+       "id": 5979797,
+       "title": "Rocket Skates",
+       "rank": 301017
+      },
+      {
+       "id": 5979798,
+       "title": "Sextape",
+       "rank": 507923
+      },
+      {
+       "id": 5979799,
+       "title": "Risk",
+       "rank": 469629
+      },
+      {
+       "id": 5979800,
+       "title": "976-EVIL",
+       "rank": 343675
+      },
+      {
+       "id": 5979801,
+       "title": "This Place Is Death",
+       "rank": 286135
+      }
+     ]
+    },
+    {
+     "title": "Koi No Yokan",
+     "year": 2012,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/701a2d2032dea2b6b880058f90d67f9b/500x500-000000-80-0-0.jpg",
+     "source": "Koi No Yokan",
+     "tracks": [
+      {
+       "id": 61731760,
+       "title": "Swerve City",
+       "rank": 479410
+      },
+      {
+       "id": 61731761,
+       "title": "Romantic Dreams",
+       "rank": 431329
+      },
+      {
+       "id": 61731762,
+       "title": "Leathers",
+       "rank": 435237
+      },
+      {
+       "id": 61731763,
+       "title": "Poltergeist",
+       "rank": 405857
+      },
+      {
+       "id": 61731764,
+       "title": "Entombed",
+       "rank": 646655
+      },
+      {
+       "id": 61731765,
+       "title": "Graphic Nature",
+       "rank": 397097
+      },
+      {
+       "id": 61731766,
+       "title": "Tempest",
+       "rank": 488670
+      },
+      {
+       "id": 61731767,
+       "title": "Gauze",
+       "rank": 412647
+      },
+      {
+       "id": 61731768,
+       "title": "Rosemary",
+       "rank": 670497
+      },
+      {
+       "id": 61731769,
+       "title": "Goon Squad",
+       "rank": 363078
+      },
+      {
+       "id": 61731770,
+       "title": "What Happened to You?",
+       "rank": 401058
+      }
+     ]
+    },
+    {
+     "title": "Gore",
+     "year": 2016,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f9f11aaab0431d99c194febb05be49d6/500x500-000000-80-0-0.jpg",
+     "source": "Gore",
+     "tracks": [
+      {
+       "id": 121703540,
+       "title": "Prayers / Triangles",
+       "rank": 358929
+      },
+      {
+       "id": 121703542,
+       "title": "Acid Hologram",
+       "rank": 312505
+      },
+      {
+       "id": 121703544,
+       "title": "Doomed User",
+       "rank": 279882
+      },
+      {
+       "id": 121703546,
+       "title": "Geometric Headdress",
+       "rank": 237398
+      },
+      {
+       "id": 121703548,
+       "title": "Hearts / Wires",
+       "rank": 384669
+      },
+      {
+       "id": 121703550,
+       "title": "Pittura Infamante",
+       "rank": 221180
+      },
+      {
+       "id": 121703552,
+       "title": "Xenon",
+       "rank": 246119
+      },
+      {
+       "id": 121703554,
+       "title": "(L)MIRL",
+       "rank": 458490
+      },
+      {
+       "id": 121703556,
+       "title": "Gore",
+       "rank": 274537
+      },
+      {
+       "id": 121703558,
+       "title": "Phantom Bride",
+       "rank": 435806
+      },
+      {
+       "id": 121703560,
+       "title": "Rubicon",
+       "rank": 340617
+      }
+     ]
+    },
+    {
+     "title": "Ohms",
+     "year": 2020,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f7d7a4a499eb046f454b7f94d53eed72/500x500-000000-80-0-0.jpg",
+     "source": "Ohms",
+     "tracks": [
+      {
+       "id": 1087592192,
+       "title": "Genesis",
+       "rank": 411964
+      },
+      {
+       "id": 1087592202,
+       "title": "Ceremony",
+       "rank": 400668
+      },
+      {
+       "id": 1087592212,
+       "title": "Urantia",
+       "rank": 376395
+      },
+      {
+       "id": 1087592222,
+       "title": "Error",
+       "rank": 354529
+      },
+      {
+       "id": 1087592232,
+       "title": "The Spell of Mathematics",
+       "rank": 344394
+      },
+      {
+       "id": 1087592242,
+       "title": "Pompeji",
+       "rank": 341849
+      },
+      {
+       "id": 1087592252,
+       "title": "This Link Is Dead",
+       "rank": 304403
+      },
+      {
+       "id": 1087592262,
+       "title": "Radiant City",
+       "rank": 354264
+      },
+      {
+       "id": 1087592272,
+       "title": "Headless",
+       "rank": 373680
+      },
+      {
+       "id": 1087592282,
+       "title": "Ohms",
+       "rank": 426934
+      }
+     ]
+    },
+    {
+     "title": "Private Music",
+     "year": 2025,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c4ba2ef789f09b0ac549867d97f4a229/500x500-000000-80-0-0.jpg",
+     "source": "private music",
+     "tracks": [
+      {
+       "id": 3516066521,
+       "title": "my mind is a mountain",
+       "rank": 543893
+      },
+      {
+       "id": 3516066531,
+       "title": "locked club",
+       "rank": 428128
+      },
+      {
+       "id": 3516066541,
+       "title": "ecdysis",
+       "rank": 479417
+      },
+      {
+       "id": 3516066551,
+       "title": "infinite source",
+       "rank": 572466
+      },
+      {
+       "id": 3516066561,
+       "title": "souvenir",
+       "rank": 453307
+      },
+      {
+       "id": 3516066571,
+       "title": "cXz",
+       "rank": 419525
+      },
+      {
+       "id": 3516066581,
+       "title": "i think about you all the time",
+       "rank": 590042
+      },
+      {
+       "id": 3516066591,
+       "title": "milk of the madonna",
+       "rank": 505162
+      },
+      {
+       "id": 3516066611,
+       "title": "cut hands",
+       "rank": 403237
+      },
+      {
+       "id": 3516066621,
+       "title": "~metal dream",
+       "rank": 424384
+      },
+      {
+       "id": 3516066631,
+       "title": "departing the body",
+       "rank": 403684
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/a4fab59f82dc48f2c636ce8497282e67/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Pantera",
+   "genre": "Groove metal",
+   "subgenres": [
+    "Thrash metal",
+    "Heavy metal"
+   ],
+   "city": "Arlington",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "Phil Anselmo",
+     "role": "Vocals"
+    },
+    {
+     "name": "Dimebag Darrell",
+     "role": "Guitar"
+    },
+    {
+     "name": "Rex Brown",
+     "role": "Bass"
+    },
+    {
+     "name": "Vinnie Paul",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "suggested": false,
+   "note": "Classic line-up. The 1980s independent albums are left out.",
+   "albums": [
+    {
+     "title": "Cowboys from Hell",
+     "year": 1990,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/b8e78de81ec615be64c9179589439d17/500x500-000000-80-0-0.jpg",
+     "source": "Cowboys from Hell",
+     "tracks": [
+      {
+       "id": 714397,
+       "title": "Cowboys from Hell",
+       "rank": 647063
+      },
+      {
+       "id": 714401,
+       "title": "Primal Concrete Sledge",
+       "rank": 408025
+      },
+      {
+       "id": 714407,
+       "title": "Psycho Holiday",
+       "rank": 427758
+      },
+      {
+       "id": 714412,
+       "title": "Heresy",
+       "rank": 371628
+      },
+      {
+       "id": 714420,
+       "title": "Cemetery Gates",
+       "rank": 603598
+      },
+      {
+       "id": 714426,
+       "title": "Domination",
+       "rank": 557846
+      },
+      {
+       "id": 714429,
+       "title": "Shattered",
+       "rank": 338247
+      },
+      {
+       "id": 714435,
+       "title": "Clash with Reality",
+       "rank": 305327
+      },
+      {
+       "id": 714441,
+       "title": "Medicine Man",
+       "rank": 285502
+      },
+      {
+       "id": 714447,
+       "title": "Message in Blood",
+       "rank": 268497
+      },
+      {
+       "id": 714452,
+       "title": "The Sleep",
+       "rank": 350215
+      },
+      {
+       "id": 714456,
+       "title": "The Art of Shredding",
+       "rank": 368600
+      }
+     ]
+    },
+    {
+     "title": "Vulgar Display of Power",
+     "year": 1992,
+     "heard": true,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/ba6c7c231c21930465a4f51a41e3d5a5/500x500-000000-80-0-0.jpg",
+     "source": "Vulgar Display of Power",
+     "tracks": [
+      {
+       "id": 662875,
+       "title": "Mouth for War",
+       "rank": 499881
+      },
+      {
+       "id": 662877,
+       "title": "A New Level",
+       "rank": 483475
+      },
+      {
+       "id": 662879,
+       "title": "Walk",
+       "rank": 702173
+      },
+      {
+       "id": 662881,
+       "title": "Fucking Hostile",
+       "rank": 432578
+      },
+      {
+       "id": 662883,
+       "title": "This Love",
+       "rank": 566880
+      },
+      {
+       "id": 662885,
+       "title": "Rise",
+       "rank": 357702
+      },
+      {
+       "id": 662888,
+       "title": "No Good (Attack the Radical)",
+       "rank": 356594
+      },
+      {
+       "id": 662890,
+       "title": "Live in a Hole",
+       "rank": 325692
+      },
+      {
+       "id": 662893,
+       "title": "Regular People (Conceit)",
+       "rank": 330982
+      },
+      {
+       "id": 662895,
+       "title": "By Demons Be Driven",
+       "rank": 355882
+      },
+      {
+       "id": 662896,
+       "title": "Hollow",
+       "rank": 521534
+      }
+     ]
+    },
+    {
+     "title": "Far Beyond Driven",
+     "year": 1994,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/f2dfe56d80439f2871dc13d135fa99a1/500x500-000000-80-0-0.jpg",
+     "source": "Far Beyond Driven",
+     "tracks": [
+      {
+       "id": 662901,
+       "title": "Strength Beyond Strength",
+       "rank": 418456
+      },
+      {
+       "id": 662904,
+       "title": "Becoming",
+       "rank": 435537
+      },
+      {
+       "id": 662907,
+       "title": "5 Minutes Alone",
+       "rank": 502323
+      },
+      {
+       "id": 662909,
+       "title": "I'm Broken",
+       "rank": 543338
+      },
+      {
+       "id": 662911,
+       "title": "Good Friends and a Bottle of Pills",
+       "rank": 278498
+      },
+      {
+       "id": 662914,
+       "title": "Hard Lines Sunken Cheeks",
+       "rank": 339073
+      },
+      {
+       "id": 662915,
+       "title": "Slaughtered",
+       "rank": 363768
+      },
+      {
+       "id": 662916,
+       "title": "25 Years",
+       "rank": 349557
+      },
+      {
+       "id": 662918,
+       "title": "Shedding Skin",
+       "rank": 345188
+      },
+      {
+       "id": 662920,
+       "title": "Use My Third Arm",
+       "rank": 272529
+      },
+      {
+       "id": 662922,
+       "title": "Throes of Rejection",
+       "rank": 278791
+      },
+      {
+       "id": 662924,
+       "title": "Planet Caravan",
+       "rank": 453059
+      }
+     ]
+    },
+    {
+     "title": "The Great Southern Trendkill",
+     "year": 1996,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/6c5df693c44169ae721268d428a9e451/500x500-000000-80-0-0.jpg",
+     "source": "The Great Southern Trendkill",
+     "tracks": [
+      {
+       "id": 671018,
+       "title": "The Great Southern Trendkill",
+       "rank": 387298
+      },
+      {
+       "id": 671020,
+       "title": "War Nerve",
+       "rank": 330137
+      },
+      {
+       "id": 671022,
+       "title": "Drag the Waters",
+       "rank": 382207
+      },
+      {
+       "id": 671024,
+       "title": "10's",
+       "rank": 496584
+      },
+      {
+       "id": 671026,
+       "title": "13 Steps to Nowhere",
+       "rank": 298941
+      },
+      {
+       "id": 671029,
+       "title": "Suicide Note, Pt. 1",
+       "rank": 299223
+      },
+      {
+       "id": 671031,
+       "title": "Suicide Note, Pt. 2",
+       "rank": 288665
+      },
+      {
+       "id": 671034,
+       "title": "Living Through Me (Hells' Wrath)",
+       "rank": 278250
+      },
+      {
+       "id": 671036,
+       "title": "Floods",
+       "rank": 522544
+      },
+      {
+       "id": 671038,
+       "title": "The Underground in America",
+       "rank": 297655
+      },
+      {
+       "id": 671041,
+       "title": "Sandblasted Skin (Reprise)",
+       "rank": 259591
+      }
+     ]
+    },
+    {
+     "title": "Reinventing the Steel",
+     "year": 2000,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a5a7a18d94835ac9748edf35ee81d0be/500x500-000000-80-0-0.jpg",
+     "source": "Reinventing the Steel",
+     "tracks": [
+      {
+       "id": 4085629,
+       "title": "Hellbound",
+       "rank": 269618
+      },
+      {
+       "id": 4085630,
+       "title": "Goddamn Electric",
+       "rank": 284145
+      },
+      {
+       "id": 4085631,
+       "title": "Yesterday Don't Mean Shit",
+       "rank": 312916
+      },
+      {
+       "id": 4085632,
+       "title": "You've Got to Belong to It",
+       "rank": 230876
+      },
+      {
+       "id": 4085633,
+       "title": "Revolution Is My Name",
+       "rank": 449905
+      },
+      {
+       "id": 4085634,
+       "title": "Death Rattle",
+       "rank": 261137
+      },
+      {
+       "id": 4085635,
+       "title": "We'll Grind That Axe for a Long Time",
+       "rank": 225568
+      },
+      {
+       "id": 4085636,
+       "title": "Uplift",
+       "rank": 236488
+      },
+      {
+       "id": 4085637,
+       "title": "It Makes Them Disappear",
+       "rank": 284253
+      },
+      {
+       "id": 4085638,
+       "title": "I'll Cast a Shadow",
+       "rank": 271750
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/7b1fdf12dbf500e0ca36f27e60336697/1000x1000-000000-80-0-0.jpg"
+  },
+  {
+   "name": "Metallica",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "James Hetfield",
+     "role": "Vocals, rhythm guitar"
+    },
+    {
+     "name": "Lars Ulrich",
+     "role": "Drums"
+    },
+    {
+     "name": "Kirk Hammett",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Robert Trujillo",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "suggested": true,
+   "note": "",
+   "albums": [
+    {
+     "title": "Kill 'Em All",
+     "year": 1983,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c0ea1e17b015d6628895e8189533fc02/500x500-000000-80-0-0.jpg",
+     "source": "Kill 'Em All (Remastered)",
+     "tracks": [
+      {
+       "id": 136408158,
+       "title": "Hit The Lights (Remastered)",
+       "rank": 196285
+      },
+      {
+       "id": 136408160,
+       "title": "The Four Horsemen (Remastered)",
+       "rank": 252334
+      },
+      {
+       "id": 136408162,
+       "title": "Motorbreath (Remastered)",
+       "rank": 161824
+      },
+      {
+       "id": 136408164,
+       "title": "Jump In The Fire (Remastered)",
+       "rank": 171401
+      },
+      {
+       "id": 136408166,
+       "title": "(Anesthesia)--Pulling Teeth (Remastered)",
+       "rank": 156228
+      },
+      {
+       "id": 136408168,
+       "title": "Whiplash (Remastered)",
+       "rank": 215355
+      },
+      {
+       "id": 136408170,
+       "title": "Phantom Lord (Remastered)",
+       "rank": 138952
+      },
+      {
+       "id": 136408172,
+       "title": "No Remorse (Remastered)",
+       "rank": 160472
+      },
+      {
+       "id": 136408174,
+       "title": "Seek & Destroy (Remastered)",
+       "rank": 375625
+      },
+      {
+       "id": 136408176,
+       "title": "Metal Militia (Remastered)",
+       "rank": 146340
+      }
+     ]
+    },
+    {
+     "title": "Ride the Lightning",
+     "year": 1984,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/a0bd8b90e4b7fac3fd99f46497e803a7/500x500-000000-80-0-0.jpg",
+     "source": "Ride The Lightning (Remastered)",
+     "tracks": [
+      {
+       "id": 136408178,
+       "title": "Fight Fire With Fire (Remastered)",
+       "rank": 193417
+      },
+      {
+       "id": 136408180,
+       "title": "Ride The Lightning (Remastered)",
+       "rank": 340114
+      },
+      {
+       "id": 136408182,
+       "title": "For Whom The Bell Tolls (Remastered)",
+       "rank": 424775
+      },
+      {
+       "id": 136408184,
+       "title": "Fade To Black (Remastered)",
+       "rank": 402310
+      },
+      {
+       "id": 136408186,
+       "title": "Trapped Under Ice (Remastered)",
+       "rank": 205830
+      },
+      {
+       "id": 136408188,
+       "title": "Escape (Remastered)",
+       "rank": 148458
+      },
+      {
+       "id": 136408190,
+       "title": "Creeping Death (Remastered)",
+       "rank": 256850
+      },
+      {
+       "id": 136408192,
+       "title": "The Call Of Ktulu (Remastered)",
+       "rank": 221234
+      }
+     ]
+    },
+    {
+     "title": "Master of Puppets",
+     "year": 1986,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/d54a60499e494039d187a0ca7ed3f2f6/500x500-000000-80-0-0.jpg",
+     "source": "Master of Puppets (Remastered)",
+     "tracks": [
+      {
+       "id": 425695562,
+       "title": "Battery (Remastered)",
+       "rank": 337449
+      },
+      {
+       "id": 425695572,
+       "title": "Master Of Puppets (Remastered)",
+       "rank": 406475
+      },
+      {
+       "id": 425695582,
+       "title": "The Thing That Should Not Be (Remastered)",
+       "rank": 213719
+      },
+      {
+       "id": 425695592,
+       "title": "Welcome Home (Sanitarium) (Remastered)",
+       "rank": 314149
+      },
+      {
+       "id": 425695602,
+       "title": "Disposable Heroes (Remastered)",
+       "rank": 232647
+      },
+      {
+       "id": 425695612,
+       "title": "Leper Messiah (Remastered)",
+       "rank": 196455
+      },
+      {
+       "id": 425695622,
+       "title": "Orion (Remastered)",
+       "rank": 299666
+      },
+      {
+       "id": 425695632,
+       "title": "Damage, Inc. (Remastered)",
+       "rank": 191435
+      }
+     ]
+    },
+    {
+     "title": "...And Justice for All",
+     "year": 1988,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/9d6518025e697474239acdca042a0287/500x500-000000-80-0-0.jpg",
+     "source": "...And Justice for All (Remastered)",
+     "tracks": [
+      {
+       "id": 547126232,
+       "title": "Blackened (Remastered)",
+       "rank": 321297
+      },
+      {
+       "id": 547126242,
+       "title": "...And Justice for All (Remastered)",
+       "rank": 266455
+      },
+      {
+       "id": 547126252,
+       "title": "Eye of the Beholder (Remastered)",
+       "rank": 205828
+      },
+      {
+       "id": 547126262,
+       "title": "One (Remastered)",
+       "rank": 201906
+      },
+      {
+       "id": 547126272,
+       "title": "The Shortest Straw (Remastered)",
+       "rank": 200873
+      },
+      {
+       "id": 547126282,
+       "title": "Harvester of Sorrow (Remastered)",
+       "rank": 214886
+      },
+      {
+       "id": 547126292,
+       "title": "The Frayed Ends of Sanity (Remastered)",
+       "rank": 176923
+      },
+      {
+       "id": 547126302,
+       "title": "To Live Is to Die (Remastered)",
+       "rank": 154746
+      },
+      {
+       "id": 547126312,
+       "title": "Dyers Eve (Remastered)",
+       "rank": 210762
+      }
+     ]
+    },
+    {
+     "title": "Metallica",
+     "year": 1991,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/c67cda92f863a089d7dfeedf48be191e/500x500-000000-80-0-0.jpg",
+     "source": "Metallica",
+     "tracks": [
+      {
+       "id": 136408134,
+       "title": "Enter Sandman",
+       "rank": 491388
+      },
+      {
+       "id": 136408136,
+       "title": "Sad But True",
+       "rank": 374828
+      },
+      {
+       "id": 136408138,
+       "title": "Holier Than Thou",
+       "rank": 209043
+      },
+      {
+       "id": 136408140,
+       "title": "The Unforgiven",
+       "rank": 406731
+      },
+      {
+       "id": 136408142,
+       "title": "Wherever I May Roam",
+       "rank": 358510
+      },
+      {
+       "id": 136408144,
+       "title": "Don't Tread On Me",
+       "rank": 228405
+      },
+      {
+       "id": 136408146,
+       "title": "Through The Never",
+       "rank": 180749
+      },
+      {
+       "id": 136408148,
+       "title": "Nothing Else Matters",
+       "rank": 481751
+      },
+      {
+       "id": 136408150,
+       "title": "Of Wolf And Man",
+       "rank": 186813
+      },
+      {
+       "id": 136408152,
+       "title": "The God That Failed",
+       "rank": 167927
+      },
+      {
+       "id": 136408154,
+       "title": "My Friend Of Misery",
+       "rank": 193640
+      },
+      {
+       "id": 136408156,
+       "title": "The Struggle Within",
+       "rank": 122228
+      }
+     ]
+    },
+    {
+     "title": "Load",
+     "year": 1996,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2c546ced3b39061b1956bd30967aa5a9/500x500-000000-80-0-0.jpg",
+     "source": "Load (Remastered)",
+     "tracks": [
+      {
+       "id": 3344880371,
+       "title": "Ain't My Bitch (Remastered)",
+       "rank": 219413
+      },
+      {
+       "id": 3344880381,
+       "title": "2 x 4 (Remastered)",
+       "rank": 127259
+      },
+      {
+       "id": 3344880391,
+       "title": "The House Jack Built (Remastered)",
+       "rank": 151917
+      },
+      {
+       "id": 3344880401,
+       "title": "Until It Sleeps (Remastered)",
+       "rank": 277144
+      },
+      {
+       "id": 3344880411,
+       "title": "King Nothing (Remastered)",
+       "rank": 264525
+      },
+      {
+       "id": 3344880421,
+       "title": "Hero of the Day (Remastered)",
+       "rank": 301104
+      },
+      {
+       "id": 3344880431,
+       "title": "Bleeding Me (Remastered)",
+       "rank": 200327
+      },
+      {
+       "id": 3344880441,
+       "title": "Cure (Remastered)",
+       "rank": 152957
+      },
+      {
+       "id": 3344880451,
+       "title": "Poor Twisted Me (Remastered)",
+       "rank": 146924
+      },
+      {
+       "id": 3344880461,
+       "title": "Wasting My Hate (Remastered)",
+       "rank": 115146
+      },
+      {
+       "id": 3344880471,
+       "title": "Mama Said (Remastered)",
+       "rank": 212059
+      },
+      {
+       "id": 3344880481,
+       "title": "Thorn Within (Remastered)",
+       "rank": 140971
+      },
+      {
+       "id": 3344880491,
+       "title": "Ronnie (Remastered)",
+       "rank": 146209
+      },
+      {
+       "id": 3344880501,
+       "title": "The Outlaw Torn (Remastered)",
+       "rank": 117620
+      }
+     ]
+    },
+    {
+     "title": "Reload",
+     "year": 1997,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/2d314ffdeecfcc12770f3fc699175b43/500x500-000000-80-0-0.jpg",
+     "source": "ReLoad (Remastered)",
+     "tracks": [
+      {
+       "id": 3978193871,
+       "title": "Fuel (Remastered)",
+       "rank": 336428
+      },
+      {
+       "id": 3978193881,
+       "title": "The Memory Remains (Remastered)",
+       "rank": 233137
+      },
+      {
+       "id": 3978193891,
+       "title": "Devil's Dance (Remastered)",
+       "rank": 147127
+      },
+      {
+       "id": 3978193901,
+       "title": "The Unforgiven II (Remastered)",
+       "rank": 267950
+      },
+      {
+       "id": 3978193911,
+       "title": "Better Than You (Remastered)",
+       "rank": 142483
+      },
+      {
+       "id": 3978193921,
+       "title": "Slither (Remastered)",
+       "rank": 133254
+      },
+      {
+       "id": 3978193931,
+       "title": "Carpe Diem Baby (Remastered)",
+       "rank": 120213
+      },
+      {
+       "id": 3978193941,
+       "title": "Bad Seed (Remastered)",
+       "rank": 98173
+      },
+      {
+       "id": 3978193951,
+       "title": "Where the Wild Things Are (Remastered)",
+       "rank": 77604
+      },
+      {
+       "id": 3978193961,
+       "title": "Prince Charming (Remastered)",
+       "rank": 91973
+      },
+      {
+       "id": 3978193971,
+       "title": "Low Man's Lyric (Remastered)",
+       "rank": 142181
+      },
+      {
+       "id": 3978193981,
+       "title": "Attitude (Remastered)",
+       "rank": 78179
+      },
+      {
+       "id": 3978193991,
+       "title": "Fixxxer (Remastered)",
+       "rank": 123133
+      }
+     ]
+    },
+    {
+     "title": "St. Anger",
+     "year": 2003,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/e0c49ddfe7b5ccc1da175ee71674afac/500x500-000000-80-0-0.jpg",
+     "source": "St. Anger",
+     "tracks": [
+      {
+       "id": 136406222,
+       "title": "Frantic",
+       "rank": 187190
+      },
+      {
+       "id": 136406224,
+       "title": "St. Anger",
+       "rank": 308243
+      },
+      {
+       "id": 136406226,
+       "title": "Some Kind Of Monster",
+       "rank": 122179
+      },
+      {
+       "id": 136406230,
+       "title": "Dirty Window",
+       "rank": 123792
+      },
+      {
+       "id": 136406232,
+       "title": "Invisible Kid",
+       "rank": 118030
+      },
+      {
+       "id": 136406234,
+       "title": "My World",
+       "rank": 139360
+      },
+      {
+       "id": 136406236,
+       "title": "Shoot Me Again",
+       "rank": 94236
+      },
+      {
+       "id": 136406238,
+       "title": "Sweet Amber",
+       "rank": 130065
+      },
+      {
+       "id": 136406242,
+       "title": "The Unnamed Feeling",
+       "rank": 123900
+      },
+      {
+       "id": 136406244,
+       "title": "Purify",
+       "rank": 95584
+      },
+      {
+       "id": 136406246,
+       "title": "All Within My Hands",
+       "rank": 118001
+      }
+     ]
+    },
+    {
+     "title": "Death Magnetic",
+     "year": 2008,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/7c700c482f7ef73dea70adc47d44369e/500x500-000000-80-0-0.jpg",
+     "source": "Death Magnetic",
+     "tracks": [
+      {
+       "id": 136406378,
+       "title": "That Was Just Your Life",
+       "rank": 173766
+      },
+      {
+       "id": 136406380,
+       "title": "The End Of The Line",
+       "rank": 163682
+      },
+      {
+       "id": 136406382,
+       "title": "Broken, Beat & Scarred",
+       "rank": 139641
+      },
+      {
+       "id": 136406384,
+       "title": "The Day That Never Comes",
+       "rank": 331742
+      },
+      {
+       "id": 136406386,
+       "title": "All Nightmare Long",
+       "rank": 199437
+      },
+      {
+       "id": 136406388,
+       "title": "Cyanide",
+       "rank": 164595
+      },
+      {
+       "id": 136406390,
+       "title": "The Unforgiven III",
+       "rank": 228231
+      },
+      {
+       "id": 136406394,
+       "title": "The Judas Kiss",
+       "rank": 119824
+      },
+      {
+       "id": 136406396,
+       "title": "Suicide & Redemption",
+       "rank": 108667
+      },
+      {
+       "id": 136406398,
+       "title": "My Apocalypse",
+       "rank": 87597
+      }
+     ]
+    },
+    {
+     "title": "Hardwired... to Self-Destruct",
+     "year": 2016,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/aa1cda8d62221c9c7aed616ba55411db/500x500-000000-80-0-0.jpg",
+     "source": "Hardwired…To Self-Destruct",
+     "tracks": [
+      {
+       "id": 136371594,
+       "title": "Hardwired",
+       "rank": 246259
+      },
+      {
+       "id": 136371596,
+       "title": "Atlas, Rise!",
+       "rank": 165213
+      },
+      {
+       "id": 136371598,
+       "title": "Now That We're Dead",
+       "rank": 194747
+      },
+      {
+       "id": 136371600,
+       "title": "Moth Into Flame",
+       "rank": 152361
+      },
+      {
+       "id": 136371602,
+       "title": "Dream No More",
+       "rank": 106187
+      },
+      {
+       "id": 136371604,
+       "title": "Halo On Fire",
+       "rank": 140173
+      },
+      {
+       "id": 136371606,
+       "title": "Confusion",
+       "rank": 74135
+      },
+      {
+       "id": 136371608,
+       "title": "ManUNkind",
+       "rank": 88145
+      },
+      {
+       "id": 136371610,
+       "title": "Here Comes Revenge",
+       "rank": 104465
+      },
+      {
+       "id": 136371612,
+       "title": "Am I Savage?",
+       "rank": 93797
+      },
+      {
+       "id": 136371614,
+       "title": "Murder One",
+       "rank": 104067
+      },
+      {
+       "id": 136371616,
+       "title": "Spit Out the Bone",
+       "rank": 188340
+      }
+     ]
+    },
+    {
+     "title": "72 Seasons",
+     "year": 2023,
+     "heard": false,
+     "cover": "https://cdn-images.dzcdn.net/images/cover/71ea91c9fb8265ba1d9a93adda59c0cf/500x500-000000-80-0-0.jpg",
+     "source": "72 Seasons",
+     "tracks": [
+      {
+       "id": 2235238277,
+       "title": "72 Seasons",
+       "rank": 202841
+      },
+      {
+       "id": 2235238287,
+       "title": "Shadows Follow",
+       "rank": 153214
+      },
+      {
+       "id": 2235238297,
+       "title": "Screaming Suicide",
+       "rank": 106929
+      },
+      {
+       "id": 2235238307,
+       "title": "Sleepwalk My Life Away",
+       "rank": 88206
+      },
+      {
+       "id": 2235238317,
+       "title": "You Must Burn!",
+       "rank": 106720
+      },
+      {
+       "id": 2235238327,
+       "title": "Lux Æterna",
+       "rank": 230746
+      },
+      {
+       "id": 2235238337,
+       "title": "Crown of Barbed Wire",
+       "rank": 109605
+      },
+      {
+       "id": 2235238347,
+       "title": "Chasing Light",
+       "rank": 74618
+      },
+      {
+       "id": 2235238357,
+       "title": "If Darkness Had a Son",
+       "rank": 139821
+      },
+      {
+       "id": 2235238367,
+       "title": "Too Far Gone?",
+       "rank": 161462
+      },
+      {
+       "id": 2235238377,
+       "title": "Room of Mirrors",
+       "rank": 94189
+      },
+      {
+       "id": 2235238387,
+       "title": "Inamorata",
+       "rank": 131696
+      }
+     ]
+    }
+   ],
+   "photo": "https://cdn-images.dzcdn.net/images/artist/056578a9c2007f69ce198c81875eca41/1000x1000-000000-80-0-0.jpg"
+  }
+ ],
+ "missing": []
+}
