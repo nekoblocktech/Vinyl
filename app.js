@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- saved state (stays in this browser) ---------- */
 const KEY = 'recordshop.v1';
-let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {} };
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {}, cols: 0 };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -128,6 +128,7 @@ function library() {
   <select id="g"><option value="">All genres</option>${genres.map(g => `<option ${g === filters.genre ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
   <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet'], ['fav', '★ Favourites']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select>
   <select id="s" aria-label="Sort"><option value="genre">By genre</option><option value="az" ${filters.sort === 'az' ? 'selected' : ''}>Artist A–Z</option></select></div>
+  <div class="zoom"><button id="out" title="Zoom out" aria-label="Zoom out">−</button><button id="in" title="Zoom in" aria-label="Zoom in">+</button></div>
   <div id="shelves"></div>`;
   const draw = () => {
     const list = ALBUMS.filter(a => (!filters.genre || genreOf(a) === filters.genre)
@@ -156,6 +157,15 @@ function library() {
       el.onkeydown = e => { if (e.key === 'Enter' && e.target === el) location.hash = 'album-' + a.id; };
     });
   };
+  const phone = matchMedia('(max-width: 700px)').matches;
+  const zoom = step => {
+    const min = phone ? 1 : 2, max = phone ? 5 : 10;
+    const n = Math.max(min, Math.min(max, (S.cols || (phone ? 2 : 4)) + step));
+    if (step) { S.cols = n; save(); }
+    if (S.cols) $('#shelves').style.setProperty('--cols', n);
+    $('#in').disabled = n <= min; $('#out').disabled = n >= max;
+  };
+  $('#in').onclick = () => zoom(-1); $('#out').onclick = () => zoom(1); zoom(0);
   $('#q').oninput = e => { filters.q = e.target.value; draw(); };
   $('#g').onchange = e => { filters.genre = e.target.value; draw(); };
   $('#o').onchange = e => { filters.only = e.target.value; draw(); };

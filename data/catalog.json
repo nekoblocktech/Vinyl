@@ -5808,6 +5808,4780 @@
     }
    ],
    "solo": true
+  },
+  {
+   "name": "The Rolling Stones",
+   "genre": "Classic rock",
+   "subgenres": [
+    "Blues rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1962,
+   "members": [
+    {
+     "name": "Mick Jagger",
+     "role": "Vocals"
+    },
+    {
+     "name": "Keith Richards",
+     "role": "Guitar"
+    },
+    {
+     "name": "Ronnie Wood",
+     "role": "Guitar"
+    },
+    {
+     "name": "Charlie Watts",
+     "role": "Drums"
+    },
+    {
+     "name": "Bill Wyman",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Rolling Stones",
+     "year": 1964,
+     "heard": false
+    },
+    {
+     "title": "The Rolling Stones No. 2",
+     "year": 1965,
+     "heard": false
+    },
+    {
+     "title": "Out of Our Heads",
+     "year": 1965,
+     "heard": false
+    },
+    {
+     "title": "Aftermath",
+     "year": 1966,
+     "heard": false
+    },
+    {
+     "title": "Between the Buttons",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Their Satanic Majesties Request",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Beggars Banquet",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "Let It Bleed",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Sticky Fingers",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Exile on Main St.",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Goats Head Soup",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "It's Only Rock 'n' Roll",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Black and Blue",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Some Girls",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Emotional Rescue",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Tattoo You",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Undercover",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Dirty Work",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Steel Wheels",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Voodoo Lounge",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Bridges to Babylon",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "A Bigger Bang",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Blue & Lonesome",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Hackney Diamonds",
+     "year": 2023,
+     "heard": false
+    },
+    {
+     "title": "Foreign Tongues",
+     "year": 2026,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "The Who",
+   "genre": "Classic rock",
+   "subgenres": [
+    "Hard rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1964,
+   "members": [
+    {
+     "name": "Roger Daltrey",
+     "role": "Vocals"
+    },
+    {
+     "name": "Pete Townshend",
+     "role": "Guitar"
+    },
+    {
+     "name": "John Entwistle",
+     "role": "Bass"
+    },
+    {
+     "name": "Keith Moon",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "My Generation",
+     "year": 1965,
+     "heard": false
+    },
+    {
+     "title": "A Quick One",
+     "year": 1966,
+     "heard": false
+    },
+    {
+     "title": "The Who Sell Out",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Tommy",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Who's Next",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Quadrophenia",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "The Who by Numbers",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Who Are You",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Face Dances",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "It's Hard",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Endless Wire",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Who",
+     "year": 2019,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Queen",
+   "genre": "Classic rock",
+   "subgenres": [
+    "Hard rock",
+    "Glam rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1970,
+   "members": [
+    {
+     "name": "Freddie Mercury",
+     "role": "Vocals, piano"
+    },
+    {
+     "name": "Brian May",
+     "role": "Guitar"
+    },
+    {
+     "name": "Roger Taylor",
+     "role": "Drums"
+    },
+    {
+     "name": "John Deacon",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Queen",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Queen II",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Sheer Heart Attack",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "A Night at the Opera",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "A Day at the Races",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "News of the World",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Jazz",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "The Game",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Flash Gordon",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Hot Space",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "The Works",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "A Kind of Magic",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "The Miracle",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Innuendo",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Made in Heaven",
+     "year": 1995,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "David Bowie",
+   "genre": "Classic rock",
+   "subgenres": [
+    "Glam rock",
+    "Art rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1947,
+   "members": [
+    {
+     "name": "David Bowie",
+     "role": "Vocals, multi-instrumentalist"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "David Bowie",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Space Oddity",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "The Man Who Sold the World",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Hunky Dory",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Aladdin Sane",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Pin Ups",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Diamond Dogs",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Young Americans",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Station to Station",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Low",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Heroes",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Lodger",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Scary Monsters",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Let's Dance",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Tonight",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Never Let Me Down",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Black Tie White Noise",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Outside",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Earthling",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Hours",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Heathen",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Reality",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "The Next Day",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Blackstar",
+     "year": 2016,
+     "heard": false
+    }
+   ],
+   "solo": true
+  },
+  {
+   "name": "Creedence Clearwater Revival",
+   "genre": "Classic rock",
+   "subgenres": [
+    "Roots rock"
+   ],
+   "city": "El Cerrito",
+   "country": "USA",
+   "formed": 1967,
+   "members": [
+    {
+     "name": "John Fogerty",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Tom Fogerty",
+     "role": "Guitar"
+    },
+    {
+     "name": "Stu Cook",
+     "role": "Bass"
+    },
+    {
+     "name": "Doug Clifford",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Creedence Clearwater Revival",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "Bayou Country",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Green River",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Willy and the Poor Boys",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Cosmo's Factory",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Pendulum",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Mardi Gras",
+     "year": 1972,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Kiss",
+   "genre": "Hard rock",
+   "subgenres": [
+    "Glam metal"
+   ],
+   "city": "New York",
+   "country": "USA",
+   "formed": 1973,
+   "members": [
+    {
+     "name": "Paul Stanley",
+     "role": "Vocals, rhythm guitar"
+    },
+    {
+     "name": "Gene Simmons",
+     "role": "Bass, vocals"
+    },
+    {
+     "name": "Ace Frehley",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Peter Criss",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Kiss",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Hotter Than Hell",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Dressed to Kill",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Destroyer",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Rock and Roll Over",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Love Gun",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Dynasty",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Unmasked",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Music from \"The Elder\"",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Creatures of the Night",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Lick It Up",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Animalize",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Asylum",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Crazy Nights",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Hot in the Shade",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Revenge",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Carnival of Souls",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Psycho Circus",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Sonic Boom",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Monster",
+     "year": 2012,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Van Halen",
+   "genre": "Hard rock",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Pasadena",
+   "country": "USA",
+   "formed": 1974,
+   "members": [
+    {
+     "name": "Eddie Van Halen",
+     "role": "Guitar"
+    },
+    {
+     "name": "Alex Van Halen",
+     "role": "Drums"
+    },
+    {
+     "name": "David Lee Roth",
+     "role": "Vocals"
+    },
+    {
+     "name": "Sammy Hagar",
+     "role": "Vocals (1985-1996)"
+    },
+    {
+     "name": "Michael Anthony",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Van Halen",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Van Halen II",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Women and Children First",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Fair Warning",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Diver Down",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "1984",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "5150",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "OU812",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "For Unlawful Carnal Knowledge",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Balance",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Van Halen III",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "A Different Kind of Truth",
+     "year": 2012,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Aerosmith",
+   "genre": "Hard rock",
+   "subgenres": [
+    "Blues rock"
+   ],
+   "city": "Boston",
+   "country": "USA",
+   "formed": 1970,
+   "members": [
+    {
+     "name": "Steven Tyler",
+     "role": "Vocals"
+    },
+    {
+     "name": "Joe Perry",
+     "role": "Guitar"
+    },
+    {
+     "name": "Brad Whitford",
+     "role": "Guitar"
+    },
+    {
+     "name": "Tom Hamilton",
+     "role": "Bass"
+    },
+    {
+     "name": "Joey Kramer",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Aerosmith",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Get Your Wings",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Toys in the Attic",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Rocks",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Draw the Line",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Night in the Ruts",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Rock in a Hard Place",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Done with Mirrors",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Permanent Vacation",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Pump",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Get a Grip",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Nine Lives",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Just Push Play",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Honkin' on Bobo",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Music from Another Dimension!",
+     "year": 2012,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Deep Purple",
+   "genre": "Hard rock",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Hertford",
+   "country": "England",
+   "formed": 1968,
+   "members": [
+    {
+     "name": "Ian Gillan",
+     "role": "Vocals"
+    },
+    {
+     "name": "Ritchie Blackmore",
+     "role": "Guitar"
+    },
+    {
+     "name": "Roger Glover",
+     "role": "Bass"
+    },
+    {
+     "name": "Jon Lord",
+     "role": "Keyboards"
+    },
+    {
+     "name": "Ian Paice",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Shades of Deep Purple",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "The Book of Taliesyn",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "Deep Purple",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "In Rock",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Fireball",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Machine Head",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Who Do We Think We Are",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Burn",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Stormbringer",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Come Taste the Band",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Perfect Strangers",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "The House of Blue Light",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Slaves and Masters",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "The Battle Rages On",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Purpendicular",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Abandon",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Bananas",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Rapture of the Deep",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Now What?!",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Infinite",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Whoosh!",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Turning to Crime",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "=1",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Rush",
+   "genre": "Progressive rock",
+   "subgenres": [
+    "Hard rock"
+   ],
+   "city": "Toronto",
+   "country": "Canada",
+   "formed": 1968,
+   "members": [
+    {
+     "name": "Geddy Lee",
+     "role": "Vocals, bass, keys"
+    },
+    {
+     "name": "Alex Lifeson",
+     "role": "Guitar"
+    },
+    {
+     "name": "Neil Peart",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Rush",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Fly by Night",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Caress of Steel",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "2112",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "A Farewell to Kings",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Hemispheres",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Permanent Waves",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Moving Pictures",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Signals",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Grace Under Pressure",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Power Windows",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Hold Your Fire",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Presto",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Roll the Bones",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Counterparts",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Test for Echo",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Vapor Trails",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Snakes & Arrows",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Clockwork Angels",
+     "year": 2012,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Genesis",
+   "genre": "Progressive rock",
+   "subgenres": [
+    "Art rock",
+    "Pop rock"
+   ],
+   "city": "Godalming",
+   "country": "England",
+   "formed": 1967,
+   "members": [
+    {
+     "name": "Peter Gabriel",
+     "role": "Vocals (until 1975)"
+    },
+    {
+     "name": "Phil Collins",
+     "role": "Drums, vocals"
+    },
+    {
+     "name": "Tony Banks",
+     "role": "Keyboards"
+    },
+    {
+     "name": "Mike Rutherford",
+     "role": "Bass, guitar"
+    },
+    {
+     "name": "Steve Hackett",
+     "role": "Guitar"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "From Genesis to Revelation",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Trespass",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Nursery Cryme",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Foxtrot",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Selling England by the Pound",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "The Lamb Lies Down on Broadway",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "A Trick of the Tail",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Wind & Wuthering",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "...And Then There Were Three...",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Duke",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Abacab",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Genesis",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Invisible Touch",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "We Can't Dance",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Calling All Stations",
+     "year": 1997,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Yes",
+   "genre": "Progressive rock",
+   "subgenres": [
+    "Art rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1968,
+   "members": [
+    {
+     "name": "Jon Anderson",
+     "role": "Vocals"
+    },
+    {
+     "name": "Steve Howe",
+     "role": "Guitar"
+    },
+    {
+     "name": "Chris Squire",
+     "role": "Bass"
+    },
+    {
+     "name": "Rick Wakeman",
+     "role": "Keyboards"
+    },
+    {
+     "name": "Bill Bruford",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Yes",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Time and a Word",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "The Yes Album",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Fragile",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Close to the Edge",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Tales from Topographic Oceans",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Relayer",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Going for the One",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Tormato",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Drama",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "90125",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Big Generator",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Union",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Talk",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "The Ladder",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Magnification",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Fly from Here",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Heaven & Earth",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "The Quest",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Mirror to the Sky",
+     "year": 2023,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "King Crimson",
+   "genre": "Progressive rock",
+   "subgenres": [
+    "Art rock"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1968,
+   "members": [
+    {
+     "name": "Robert Fripp",
+     "role": "Guitar"
+    },
+    {
+     "name": "Greg Lake",
+     "role": "Vocals, bass (first album)"
+    },
+    {
+     "name": "Ian McDonald",
+     "role": "Reeds, keys"
+    },
+    {
+     "name": "Michael Giles",
+     "role": "Drums"
+    },
+    {
+     "name": "Adrian Belew",
+     "role": "Vocals, guitar (from 1981)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "In the Court of the Crimson King",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "In the Wake of Poseidon",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Lizard",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Islands",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "Larks' Tongues in Aspic",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Starless and Bible Black",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Red",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Discipline",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Beat",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Three of a Perfect Pair",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Thrak",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "The ConstruKction of Light",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "The Power to Believe",
+     "year": 2003,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Dream Theater",
+   "genre": "Progressive metal",
+   "subgenres": [
+    "Progressive rock"
+   ],
+   "city": "Boston",
+   "country": "USA",
+   "formed": 1985,
+   "members": [
+    {
+     "name": "James LaBrie",
+     "role": "Vocals"
+    },
+    {
+     "name": "John Petrucci",
+     "role": "Guitar"
+    },
+    {
+     "name": "John Myung",
+     "role": "Bass"
+    },
+    {
+     "name": "Mike Portnoy",
+     "role": "Drums"
+    },
+    {
+     "name": "Jordan Rudess",
+     "role": "Keyboards"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "When Dream and Day Unite",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Images and Words",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Awake",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Falling into Infinity",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Metropolis Pt. 2: Scenes from a Memory",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Six Degrees of Inner Turbulence",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Train of Thought",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Octavarium",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Systematic Chaos",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Black Clouds & Silver Linings",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "A Dramatic Turn of Events",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Dream Theater",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "The Astonishing",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Distance over Time",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "A View from the Top of the World",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Parasomnia",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Iron Maiden",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "NWOBHM"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1975,
+   "members": [
+    {
+     "name": "Bruce Dickinson",
+     "role": "Vocals"
+    },
+    {
+     "name": "Steve Harris",
+     "role": "Bass"
+    },
+    {
+     "name": "Dave Murray",
+     "role": "Guitar"
+    },
+    {
+     "name": "Adrian Smith",
+     "role": "Guitar"
+    },
+    {
+     "name": "Janick Gers",
+     "role": "Guitar"
+    },
+    {
+     "name": "Nicko McBrain",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Iron Maiden",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Killers",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "The Number of the Beast",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Piece of Mind",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Powerslave",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Somewhere in Time",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Seventh Son of a Seventh Son",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "No Prayer for the Dying",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Fear of the Dark",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "The X Factor",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Virtual XI",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Brave New World",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Dance of Death",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "A Matter of Life and Death",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "The Final Frontier",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "The Book of Souls",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Senjutsu",
+     "year": 2021,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Motörhead",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "Hard rock",
+    "Speed metal"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1975,
+   "members": [
+    {
+     "name": "Lemmy Kilmister",
+     "role": "Vocals, bass"
+    },
+    {
+     "name": "Eddie Clarke",
+     "role": "Guitar"
+    },
+    {
+     "name": "Phil Taylor",
+     "role": "Drums"
+    },
+    {
+     "name": "Phil Campbell",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mikkey Dee",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Motörhead",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Overkill",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Bomber",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Ace of Spades",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Iron Fist",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Another Perfect Day",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Orgasmatron",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Rock 'n' Roll",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "1916",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "March ör Die",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Bastards",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Sacrifice",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Overnight Sensation",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Snake Bite Love",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "We Are Motörhead",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Hammered",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Inferno",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Kiss of Death",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Motörizer",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "The Wörld Is Yours",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Aftershock",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Bad Magic",
+     "year": 2015,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Dio",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "Hard rock"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1982,
+   "members": [
+    {
+     "name": "Ronnie James Dio",
+     "role": "Vocals"
+    },
+    {
+     "name": "Vivian Campbell",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jimmy Bain",
+     "role": "Bass"
+    },
+    {
+     "name": "Vinny Appice",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Holy Diver",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "The Last in Line",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Sacred Heart",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Dream Evil",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Lock Up the Wolves",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Strange Highways",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Angry Machines",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Magica",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Killing the Dragon",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Master of the Moon",
+     "year": 2004,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Ozzy Osbourne",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "Hard rock"
+   ],
+   "city": "Birmingham",
+   "country": "England",
+   "formed": 1948,
+   "members": [
+    {
+     "name": "Ozzy Osbourne",
+     "role": "Vocals"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Blizzard of Ozz",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Diary of a Madman",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Bark at the Moon",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "The Ultimate Sin",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "No Rest for the Wicked",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "No More Tears",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Ozzmosis",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Down to Earth",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Under Cover",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Black Rain",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Scream",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Ordinary Man",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Patient Number 9",
+     "year": 2022,
+     "heard": false
+    }
+   ],
+   "solo": true
+  },
+  {
+   "name": "Slayer",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Huntington Park",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "Tom Araya",
+     "role": "Vocals, bass"
+    },
+    {
+     "name": "Kerry King",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jeff Hanneman",
+     "role": "Guitar"
+    },
+    {
+     "name": "Dave Lombardo",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Show No Mercy",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Hell Awaits",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Reign in Blood",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "South of Heaven",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Seasons in the Abyss",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Divine Intervention",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Undisputed Attitude",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Diabolus in Musica",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "God Hates Us All",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Christ Illusion",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "World Painted Blood",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Repentless",
+     "year": 2015,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Anthrax",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "New York",
+   "country": "USA",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "Joey Belladonna",
+     "role": "Vocals"
+    },
+    {
+     "name": "Scott Ian",
+     "role": "Rhythm guitar"
+    },
+    {
+     "name": "Dan Spitz",
+     "role": "Lead guitar"
+    },
+    {
+     "name": "Frank Bello",
+     "role": "Bass"
+    },
+    {
+     "name": "Charlie Benante",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Fistful of Metal",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Spreading the Disease",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Among the Living",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "State of Euphoria",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Persistence of Time",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Sound of White Noise",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Stomp 442",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Volume 8: The Threat Is Real",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "We've Come for You All",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Worship Music",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "For All Kings",
+     "year": 2016,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Testament",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Berkeley",
+   "country": "USA",
+   "formed": 1983,
+   "members": [
+    {
+     "name": "Chuck Billy",
+     "role": "Vocals"
+    },
+    {
+     "name": "Eric Peterson",
+     "role": "Guitar"
+    },
+    {
+     "name": "Alex Skolnick",
+     "role": "Guitar"
+    },
+    {
+     "name": "Greg Christian",
+     "role": "Bass"
+    },
+    {
+     "name": "Louie Clemente",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Legacy",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "The New Order",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Practice What You Preach",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Souls of Black",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "The Ritual",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Low",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Demonic",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "The Gathering",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "The Formation of Damnation",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Dark Roots of Earth",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Brotherhood of the Snake",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Titans of Creation",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Para Bellum",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Death",
+   "genre": "Death metal",
+   "subgenres": [
+    "Progressive metal"
+   ],
+   "city": "Altamonte Springs",
+   "country": "USA",
+   "formed": 1984,
+   "members": [
+    {
+     "name": "Chuck Schuldiner",
+     "role": "Vocals, guitar"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Scream Bloody Gore",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Leprosy",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Spiritual Healing",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Human",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Individual Thought Patterns",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Symbolic",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "The Sound of Perseverance",
+     "year": 1998,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Sepultura",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Groove metal",
+    "Death metal"
+   ],
+   "city": "Belo Horizonte",
+   "country": "Brazil",
+   "formed": 1984,
+   "members": [
+    {
+     "name": "Max Cavalera",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Andreas Kisser",
+     "role": "Guitar"
+    },
+    {
+     "name": "Paulo Jr.",
+     "role": "Bass"
+    },
+    {
+     "name": "Igor Cavalera",
+     "role": "Drums"
+    },
+    {
+     "name": "Derrick Green",
+     "role": "Vocals (from 1998)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Morbid Visions",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Schizophrenia",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Beneath the Remains",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Arise",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Chaos A.D.",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Roots",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Against",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Nation",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Roorback",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Dante XXI",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "A-Lex",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Kairos",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "The Mediator Between Head and Hands Must Be the Heart",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Machine Messiah",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Quadra",
+     "year": 2020,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Gojira",
+   "genre": "Death metal",
+   "subgenres": [
+    "Progressive metal",
+    "Groove metal"
+   ],
+   "city": "Ondres",
+   "country": "France",
+   "formed": 1996,
+   "members": [
+    {
+     "name": "Joe Duplantier",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Christian Andreu",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jean-Michel Labadie",
+     "role": "Bass"
+    },
+    {
+     "name": "Mario Duplantier",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Terra Incognita",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "The Link",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "From Mars to Sirius",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "The Way of All Flesh",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "L'Enfant Sauvage",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Magma",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Fortitude",
+     "year": 2021,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Korn",
+   "genre": "Nu metal",
+   "subgenres": [
+    "Alternative metal"
+   ],
+   "city": "Bakersfield",
+   "country": "USA",
+   "formed": 1993,
+   "members": [
+    {
+     "name": "Jonathan Davis",
+     "role": "Vocals"
+    },
+    {
+     "name": "James Shaffer",
+     "role": "Guitar"
+    },
+    {
+     "name": "Brian Welch",
+     "role": "Guitar"
+    },
+    {
+     "name": "Reginald Arvizu",
+     "role": "Bass"
+    },
+    {
+     "name": "David Silveria",
+     "role": "Drums"
+    },
+    {
+     "name": "Ray Luzier",
+     "role": "Drums (from 2007)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Korn",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Life Is Peachy",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Follow the Leader",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Issues",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Untouchables",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Take a Look in the Mirror",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "See You on the Other Side",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Untitled",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Korn III: Remember Who You Are",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "The Path of Totality",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "The Paradigm Shift",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "The Serenity of Suffering",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "The Nothing",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Requiem",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Slipknot",
+   "genre": "Nu metal",
+   "subgenres": [
+    "Alternative metal",
+    "Groove metal"
+   ],
+   "city": "Des Moines",
+   "country": "USA",
+   "formed": 1995,
+   "members": [
+    {
+     "name": "Corey Taylor",
+     "role": "Vocals"
+    },
+    {
+     "name": "Mick Thomson",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jim Root",
+     "role": "Guitar"
+    },
+    {
+     "name": "Shawn Crahan",
+     "role": "Percussion"
+    },
+    {
+     "name": "Sid Wilson",
+     "role": "DJ"
+    },
+    {
+     "name": "Joey Jordison",
+     "role": "Drums"
+    },
+    {
+     "name": "Paul Gray",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Slipknot",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Iowa",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Vol. 3: (The Subliminal Verses)",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "All Hope Is Gone",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": ".5: The Gray Chapter",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "We Are Not Your Kind",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "The End, So Far",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Disturbed",
+   "genre": "Nu metal",
+   "subgenres": [
+    "Alternative metal"
+   ],
+   "city": "Chicago",
+   "country": "USA",
+   "formed": 1994,
+   "members": [
+    {
+     "name": "David Draiman",
+     "role": "Vocals"
+    },
+    {
+     "name": "Dan Donegan",
+     "role": "Guitar"
+    },
+    {
+     "name": "John Moyer",
+     "role": "Bass"
+    },
+    {
+     "name": "Mike Wengren",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Sickness",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Believe",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Ten Thousand Fists",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Indestructible",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Asylum",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Immortalized",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Evolution",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "Divisive",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Papa Roach",
+   "genre": "Nu metal",
+   "subgenres": [
+    "Alternative rock"
+   ],
+   "city": "Vacaville",
+   "country": "USA",
+   "formed": 1993,
+   "members": [
+    {
+     "name": "Jacoby Shaddix",
+     "role": "Vocals"
+    },
+    {
+     "name": "Jerry Horton",
+     "role": "Guitar"
+    },
+    {
+     "name": "Tobin Esperance",
+     "role": "Bass"
+    },
+    {
+     "name": "Tony Palermo",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Infest",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Lovehatetragedy",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Getting Away with Murder",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "The Paramour Sessions",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Metamorphosis",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Time for Annihilation",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "The Connection",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "F.E.A.R.",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Crooked Teeth",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Who Do You Trust?",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Ego Trip",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Staind",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Post-grunge"
+   ],
+   "city": "Springfield",
+   "country": "USA",
+   "formed": 1995,
+   "members": [
+    {
+     "name": "Aaron Lewis",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Mike Mushok",
+     "role": "Guitar"
+    },
+    {
+     "name": "Johnny April",
+     "role": "Bass"
+    },
+    {
+     "name": "Jon Wysocki",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Tormented",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Dysfunction",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Break the Cycle",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "14 Shades of Grey",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Chapter V",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "The Illusion of Progress",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Staind",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Confessions of the Fallen",
+     "year": 2023,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Flyleaf",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Post-grunge"
+   ],
+   "city": "Belton",
+   "country": "USA",
+   "formed": 2002,
+   "members": [
+    {
+     "name": "Lacey Sturm",
+     "role": "Vocals"
+    },
+    {
+     "name": "Sameer Bhattacharya",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jared Hartmann",
+     "role": "Guitar"
+    },
+    {
+     "name": "Pat Seals",
+     "role": "Bass"
+    },
+    {
+     "name": "James Culpepper",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Flyleaf",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Memento Mori",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "New Horizons",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Between the Stars",
+     "year": 2014,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Breaking Benjamin",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Post-grunge"
+   ],
+   "city": "Wilkes-Barre",
+   "country": "USA",
+   "formed": 1999,
+   "members": [
+    {
+     "name": "Benjamin Burnley",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Aaron Fink",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mark Klepaski",
+     "role": "Bass"
+    },
+    {
+     "name": "Chad Szeliga",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Saturate",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "We Are Not Alone",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Phobia",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Dear Agony",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Dark Before Dawn",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Ember",
+     "year": 2018,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Three Days Grace",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Post-grunge"
+   ],
+   "city": "Norwood",
+   "country": "Canada",
+   "formed": 1997,
+   "members": [
+    {
+     "name": "Adam Gontier",
+     "role": "Vocals"
+    },
+    {
+     "name": "Barry Stock",
+     "role": "Guitar"
+    },
+    {
+     "name": "Brad Walst",
+     "role": "Bass"
+    },
+    {
+     "name": "Neil Sanderson",
+     "role": "Drums"
+    },
+    {
+     "name": "Matt Walst",
+     "role": "Vocals (from 2013)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Three Days Grace",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "One-X",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Life Starts Now",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Transit of Venus",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Human",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Outsider",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "Explosions",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "Alienation",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Foo Fighters",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Post-grunge"
+   ],
+   "city": "Seattle",
+   "country": "USA",
+   "formed": 1994,
+   "members": [
+    {
+     "name": "Dave Grohl",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Pat Smear",
+     "role": "Guitar"
+    },
+    {
+     "name": "Nate Mendel",
+     "role": "Bass"
+    },
+    {
+     "name": "Taylor Hawkins",
+     "role": "Drums"
+    },
+    {
+     "name": "Chris Shiflett",
+     "role": "Guitar"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Foo Fighters",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "The Colour and the Shape",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "There Is Nothing Left to Lose",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "One by One",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "In Your Honor",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Echoes, Silence, Patience & Grace",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Wasting Light",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Sonic Highways",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Concrete and Gold",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Medicine at Midnight",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "But Here We Are",
+     "year": 2023,
+     "heard": false
+    },
+    {
+     "title": "Your Favorite Toy",
+     "year": 2026,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "The Smashing Pumpkins",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Grunge",
+    "Dream pop"
+   ],
+   "city": "Chicago",
+   "country": "USA",
+   "formed": 1988,
+   "members": [
+    {
+     "name": "Billy Corgan",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "James Iha",
+     "role": "Guitar"
+    },
+    {
+     "name": "D'arcy Wretzky",
+     "role": "Bass"
+    },
+    {
+     "name": "Jimmy Chamberlin",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Gish",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Siamese Dream",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Mellon Collie and the Infinite Sadness",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Adore",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Machina/The Machines of God",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Zeitgeist",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Oceania",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Monuments to an Elegy",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Shiny and Oh So Bright, Vol. 1",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "Cyr",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Atum",
+     "year": 2023,
+     "heard": false
+    },
+    {
+     "title": "Aghori Mhori Mei",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Pixies",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Indie rock"
+   ],
+   "city": "Boston",
+   "country": "USA",
+   "formed": 1986,
+   "members": [
+    {
+     "name": "Black Francis",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Joey Santiago",
+     "role": "Guitar"
+    },
+    {
+     "name": "Kim Deal",
+     "role": "Bass, vocals"
+    },
+    {
+     "name": "David Lovering",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Surfer Rosa",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Doolittle",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Bossanova",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Trompe le Monde",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Indie Cindy",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Head Carrier",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Beneath the Eyrie",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Doggerel",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "The Night the Zombies Came",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "R.E.M.",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Jangle pop"
+   ],
+   "city": "Athens",
+   "country": "USA",
+   "formed": 1980,
+   "members": [
+    {
+     "name": "Michael Stipe",
+     "role": "Vocals"
+    },
+    {
+     "name": "Peter Buck",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mike Mills",
+     "role": "Bass"
+    },
+    {
+     "name": "Bill Berry",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Murmur",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Reckoning",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Fables of the Reconstruction",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Lifes Rich Pageant",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Document",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Green",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Out of Time",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Automatic for the People",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Monster",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "New Adventures in Hi-Fi",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Up",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Reveal",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Around the Sun",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Accelerate",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Collapse into Now",
+     "year": 2011,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Weezer",
+   "genre": "Alternative rock",
+   "subgenres": [
+    "Power pop"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1992,
+   "members": [
+    {
+     "name": "Rivers Cuomo",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Brian Bell",
+     "role": "Guitar"
+    },
+    {
+     "name": "Scott Shriner",
+     "role": "Bass"
+    },
+    {
+     "name": "Patrick Wilson",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Weezer (Blue Album)",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Pinkerton",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Weezer (Green Album)",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Maladroit",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Make Believe",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Weezer (Red Album)",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Raditude",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Hurley",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Everything Will Be Alright in the End",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Weezer (White Album)",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Pacific Daydream",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Weezer (Black Album)",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "OK Human",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Van Weezer",
+     "year": 2021,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Ramones",
+   "genre": "Punk rock",
+   "subgenres": [
+    "Pop punk"
+   ],
+   "city": "New York",
+   "country": "USA",
+   "formed": 1974,
+   "members": [
+    {
+     "name": "Joey Ramone",
+     "role": "Vocals"
+    },
+    {
+     "name": "Johnny Ramone",
+     "role": "Guitar"
+    },
+    {
+     "name": "Dee Dee Ramone",
+     "role": "Bass"
+    },
+    {
+     "name": "Tommy Ramone",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Ramones",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Leave Home",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Rocket to Russia",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Road to Ruin",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "End of the Century",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Pleasant Dreams",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Subterranean Jungle",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Too Tough to Die",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Animal Boy",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Halfway to Sanity",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Brain Drain",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Mondo Bizarro",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Acid Eaters",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "¡Adios Amigos!",
+     "year": 1995,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "The Clash",
+   "genre": "Punk rock",
+   "subgenres": [
+    "Post-punk"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1976,
+   "members": [
+    {
+     "name": "Joe Strummer",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Mick Jones",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Paul Simonon",
+     "role": "Bass"
+    },
+    {
+     "name": "Topper Headon",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Clash",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Give 'Em Enough Rope",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "London Calling",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Sandinista!",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Combat Rock",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Cut the Crap",
+     "year": 1985,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Sex Pistols",
+   "genre": "Punk rock",
+   "subgenres": [
+    "Proto punk"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1975,
+   "members": [
+    {
+     "name": "Johnny Rotten",
+     "role": "Vocals"
+    },
+    {
+     "name": "Steve Jones",
+     "role": "Guitar"
+    },
+    {
+     "name": "Glen Matlock",
+     "role": "Bass"
+    },
+    {
+     "name": "Sid Vicious",
+     "role": "Bass"
+    },
+    {
+     "name": "Paul Cook",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Never Mind the Bollocks, Here's the Sex Pistols",
+     "year": 1977,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "The Offspring",
+   "genre": "Punk rock",
+   "subgenres": [
+    "Pop punk"
+   ],
+   "city": "Garden Grove",
+   "country": "USA",
+   "formed": 1984,
+   "members": [
+    {
+     "name": "Dexter Holland",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Noodles",
+     "role": "Guitar"
+    },
+    {
+     "name": "Greg K.",
+     "role": "Bass"
+    },
+    {
+     "name": "Ron Welty",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Offspring",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Ignition",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Smash",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Ixnay on the Hombre",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Americana",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Conspiracy of One",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Splinter",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Rise and Fall, Rage and Grace",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Days Go By",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Let the Bad Times Roll",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Supercharged",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Bad Religion",
+   "genre": "Punk rock",
+   "subgenres": [
+    "Melodic hardcore"
+   ],
+   "city": "Los Angeles",
+   "country": "USA",
+   "formed": 1980,
+   "members": [
+    {
+     "name": "Greg Graffin",
+     "role": "Vocals"
+    },
+    {
+     "name": "Brett Gurewitz",
+     "role": "Guitar"
+    },
+    {
+     "name": "Brian Baker",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jay Bentley",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "How Could Hell Be Any Worse?",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Into the Unknown",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Suffer",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "No Control",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Against the Grain",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Generator",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Recipe for Hate",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Stranger Than Fiction",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "The Gray Race",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "No Substance",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "The New America",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "The Process of Belief",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "The Empire Strikes First",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "New Maps of Hell",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "The Dissent of Man",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "True North",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Age of Unreason",
+     "year": 2019,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Sleeping with Sirens",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo",
+    "Pop punk"
+   ],
+   "city": "Orlando",
+   "country": "USA",
+   "formed": 2009,
+   "members": [
+    {
+     "name": "Kellin Quinn",
+     "role": "Vocals"
+    },
+    {
+     "name": "Jack Fowler",
+     "role": "Guitar"
+    },
+    {
+     "name": "Nick Martin",
+     "role": "Guitar"
+    },
+    {
+     "name": "Justin Hills",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "With Ears to See and Eyes to Hear",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Let's Cheers to This",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Feel",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Madness",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Gossip",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "How It Feels to Be Lost",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Complete Collapse",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "An Ending in Itself",
+     "year": 2026,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Bring Me the Horizon",
+   "genre": "Metalcore",
+   "subgenres": [
+    "Post-hardcore",
+    "Alternative metal"
+   ],
+   "city": "Sheffield",
+   "country": "England",
+   "formed": 2004,
+   "members": [
+    {
+     "name": "Oli Sykes",
+     "role": "Vocals"
+    },
+    {
+     "name": "Lee Malia",
+     "role": "Guitar"
+    },
+    {
+     "name": "Matt Kean",
+     "role": "Bass"
+    },
+    {
+     "name": "Matt Nicholls",
+     "role": "Drums"
+    },
+    {
+     "name": "Jordan Fish",
+     "role": "Keyboards (2012-2023)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Count Your Blessings",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Suicide Season",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Sempiternal",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "That's the Spirit",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "amo",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Post Human: NeX GEn",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "At the Drive-In",
+   "genre": "Post-hardcore",
+   "subgenres": [
+    "Emo"
+   ],
+   "city": "El Paso",
+   "country": "USA",
+   "formed": 1994,
+   "members": [
+    {
+     "name": "Cedric Bixler-Zavala",
+     "role": "Vocals"
+    },
+    {
+     "name": "Omar Rodríguez-López",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jim Ward",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Paul Hinojos",
+     "role": "Bass"
+    },
+    {
+     "name": "Tony Hajjar",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Acrobatic Tenement",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "In/Casino/Out",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Relationship of Command",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "in·ter a·li·a",
+     "year": 2017,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Taking Back Sunday",
+   "genre": "Emo",
+   "subgenres": [
+    "Post-hardcore",
+    "Pop punk"
+   ],
+   "city": "Amityville",
+   "country": "USA",
+   "formed": 1999,
+   "members": [
+    {
+     "name": "Adam Lazzara",
+     "role": "Vocals"
+    },
+    {
+     "name": "John Nolan",
+     "role": "Guitar"
+    },
+    {
+     "name": "Shaun Cooper",
+     "role": "Bass"
+    },
+    {
+     "name": "Mark O'Connell",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Tell All Your Friends",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Where You Want to Be",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Louder Now",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "New Again",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Taking Back Sunday",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Happiness Is",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Tidal Wave",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "152",
+     "year": 2023,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Fall Out Boy",
+   "genre": "Pop punk",
+   "subgenres": [
+    "Emo",
+    "Pop rock"
+   ],
+   "city": "Wilmette",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Patrick Stump",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Pete Wentz",
+     "role": "Bass"
+    },
+    {
+     "name": "Joe Trohman",
+     "role": "Guitar"
+    },
+    {
+     "name": "Andy Hurley",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Take This to Your Grave",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "From Under the Cork Tree",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Infinity on High",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Folie à Deux",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Save Rock and Roll",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "American Beauty/American Psycho",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Mania",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "So Much (for) Stardust",
+     "year": 2023,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Joy Division",
+   "genre": "Post-punk",
+   "subgenres": [
+    "Gothic rock"
+   ],
+   "city": "Salford",
+   "country": "England",
+   "formed": 1976,
+   "members": [
+    {
+     "name": "Ian Curtis",
+     "role": "Vocals"
+    },
+    {
+     "name": "Bernard Sumner",
+     "role": "Guitar"
+    },
+    {
+     "name": "Peter Hook",
+     "role": "Bass"
+    },
+    {
+     "name": "Stephen Morris",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Unknown Pleasures",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Closer",
+     "year": 1980,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "New Order",
+   "genre": "New wave",
+   "subgenres": [
+    "Synth-pop"
+   ],
+   "city": "Salford",
+   "country": "England",
+   "formed": 1980,
+   "members": [
+    {
+     "name": "Bernard Sumner",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Peter Hook",
+     "role": "Bass"
+    },
+    {
+     "name": "Stephen Morris",
+     "role": "Drums"
+    },
+    {
+     "name": "Gillian Gilbert",
+     "role": "Keyboards"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Movement",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Power, Corruption & Lies",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Low-Life",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Brotherhood",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Technique",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Republic",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Get Ready",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Waiting for the Sirens' Call",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Music Complete",
+     "year": 2015,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Siouxsie and the Banshees",
+   "genre": "Post-punk",
+   "subgenres": [
+    "Gothic rock",
+    "New wave"
+   ],
+   "city": "London",
+   "country": "England",
+   "formed": 1976,
+   "members": [
+    {
+     "name": "Siouxsie Sioux",
+     "role": "Vocals"
+    },
+    {
+     "name": "Steven Severin",
+     "role": "Bass"
+    },
+    {
+     "name": "Budgie",
+     "role": "Drums"
+    },
+    {
+     "name": "John McGeoch",
+     "role": "Guitar"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Scream",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Join Hands",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Kaleidoscope",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Juju",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "A Kiss in the Dreamhouse",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Hyæna",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Tinderbox",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Through the Looking Glass",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Peepshow",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Superstition",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "The Rapture",
+     "year": 1995,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "My Bloody Valentine",
+   "genre": "Shoegaze",
+   "subgenres": [
+    "Dream pop",
+    "Noise rock"
+   ],
+   "city": "Dublin",
+   "country": "Ireland",
+   "formed": 1983,
+   "members": [
+    {
+     "name": "Kevin Shields",
+     "role": "Guitar, vocals"
+    },
+    {
+     "name": "Bilinda Butcher",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Debbie Googe",
+     "role": "Bass"
+    },
+    {
+     "name": "Colm Ó Cíosóig",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Isn't Anything",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Loveless",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "m b v",
+     "year": 2013,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Slowdive",
+   "genre": "Shoegaze",
+   "subgenres": [
+    "Dream pop"
+   ],
+   "city": "Reading",
+   "country": "England",
+   "formed": 1989,
+   "members": [
+    {
+     "name": "Neil Halstead",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Rachel Goswell",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Christian Savill",
+     "role": "Guitar"
+    },
+    {
+     "name": "Nick Chaplin",
+     "role": "Bass"
+    },
+    {
+     "name": "Simon Scott",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Just for a Day",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Souvlaki",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Pygmalion",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Slowdive",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Everything Is Alive",
+     "year": 2023,
+     "heard": false
+    }
+   ]
   }
  ]
 }

@@ -58,7 +58,7 @@ def original_cover(artist, title):
     """Front cover of the original release, for albums Deezer only has as a special edition."""
     query = urllib.parse.quote(f'releasegroup:"{title}" AND artist:"{artist}"')
     req = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "record-shop/1.0 (github.com/nekoblocktech/Vinyl)"}), timeout=30)
-    for attempt in range(5):
+    for attempt in range(3):
         try:
             time.sleep(1.5 + 4 * attempt)     # MusicBrainz answers 503 when busy
             with req(f"https://musicbrainz.org/ws/2/release-group?fmt=json&limit=5&query={query}") as r:
