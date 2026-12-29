@@ -3,12 +3,12 @@ const $ = (s, el = document) => el.querySelector(s);
 const app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const slug = s => s.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = s => s.replace(/ı/g, 'i').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const DAY = 864e5;
 
 /* ---------- saved state (stays in this browser) ---------- */
 const KEY = 'recordshop.v1';
-let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {} };
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {} };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -17,11 +17,13 @@ const heard = a => S.heard[a.id] ?? a.heard;
 const genreOf = a => S.genres[a.id] || a.band.genre;
 const myAlbums = () => ALBUMS.filter(heard);
 const myBands = () => BANDS.filter(b => b.albums.some(heard));
+const inPlay = () => myAlbums().filter(a => !S.skip[a.band.name]);
+const bandsInPlay = () => myBands().filter(b => !S.skip[b.name]);
 const boxOf = (id, skill) => S.srs[id + ':' + skill]?.box || 0;
 const mastery = a => (Math.min(boxOf(a.id, 'band'), 3) + Math.min(boxOf(a.id, 'title'), 3)) / 6;
 
 /* ---------- answer checking ---------- */
-const norm = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+const norm = s => String(s).replace(/ı/g, 'i').replace(/Æ/g, 'Ae').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '').replace(/ /g, '');
 const plain = t => t.replace(/\s*[\(\[].*?[\)\]]/g, '').replace(/\s+-\s+.*(remaster|version|mix|edit).*$/i, '') || t;
 function dist(a, b) {
@@ -36,11 +38,12 @@ function dist(a, b) {
 }
 function matches(input, answers) {
   const x = norm(input);
-  return !!x && answers.some(ans => { const y = norm(ans); return x === y || (y.length > 3 && !/^\d+$/.test(y) && dist(x, y) <= (y.length > 9 ? 2 : 1)); });
+  const num = s => String(s).toLowerCase().match(/(\d+|\b[ivx]+)\W*$/)?.[1] || '';
+  return !!x && answers.some(ans => { const y = norm(ans); return x === y || (num(input) === num(ans) && y.length > 3 && !/^\d+$/.test(y) && dist(x, y) <= (y.length > 9 ? 2 : 1)); });
 }
 const titleAnswers = a => {
   const t = a.title, short = t.split(':')[0];
-  return [t, short, plain(t)].concat(t === 'Hardwired... to Self-Destruct' ? ['Hardwired'] : [], t.startsWith('I Brought') ? ['Bullets'] : []);
+  return [t, short, plain(t), ...(a.alt || [])].concat(t === 'Hardwired... to Self-Destruct' ? ['Hardwired'] : [], t.startsWith('I Brought') ? ['Bullets'] : []);
 };
 const bandAnswers = b => [b.name, ...b.aliases];
 
@@ -115,23 +118,28 @@ function wall() {
   });
 }
 
-const filters = { q: '', genre: '', only: 'all' };
+const filters = { q: '', genre: '', only: 'all', sort: 'genre' };
+const sortName = b => b.name.replace(/^(The|A) /, '');
 function library() {
-  const genres = [...new Set(ALBUMS.map(genreOf))];
-  app.innerHTML = `<h1>Library</h1><p class="lead">Grey sleeves are ones you haven't heard. Hover (or tap) for details, and press + once you've listened.</p>
+  const genres = [...new Set(ALBUMS.map(genreOf))].sort();
+  app.innerHTML = `<h1>Library</h1><p class="lead">Grey sleeves are ones you haven't heard. Hover (or tap) for details. The + there marks an album as listened.</p>
   <div class="row"><input type="search" id="q" placeholder="Search band or album" value="${esc(filters.q)}">
   <select id="g"><option value="">All genres</option>${genres.map(g => `<option ${g === filters.genre ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
-  <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+  <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select>
+  <select id="s" aria-label="Sort"><option value="genre">By genre</option><option value="az" ${filters.sort === 'az' ? 'selected' : ''}>Artist A–Z</option></select></div>
   <div id="shelves"></div>`;
   const draw = () => {
     const list = ALBUMS.filter(a => (!filters.genre || genreOf(a) === filters.genre)
       && (filters.only === 'all' || (filters.only === 'heard') === heard(a))
       && norm(a.title + a.band.name + a.band.aliases.join()).includes(norm(filters.q)));
-    $('#shelves').innerHTML = genres.filter(g => list.some(a => genreOf(a) === g)).map(g => `<h2>${esc(g)}</h2><div class="crate grid">${list.filter(a => genreOf(a) === g).map(a => `
+    const az = filters.sort === 'az';
+    const shelf = a => az ? sortName(a.band)[0].toUpperCase() : genreOf(a);
+    const sorted = [...list].sort((x, y) => sortName(x.band).localeCompare(sortName(y.band)) || x.year - y.year);
+    const shelves = az ? [...new Set(sorted.map(shelf))] : genres.filter(g => list.some(a => genreOf(a) === g));
+    $('#shelves').innerHTML = shelves.map(g => `<h2>${esc(g)}</h2><div class="crate grid">${sorted.filter(a => shelf(a) === g).map(a => `
       <div class="sleeve ${heard(a) ? '' : 'unheard'}" tabindex="0" data-id="${a.id}">${art(a)}
-        ${a.band.suggested && !heard(a) ? '<span class="tag">STAFF PICK</span>' : ''}
-        <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(a.band.subgenres.join(', '))}</span></div>
-        <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button>
+        <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(a.band.subgenres.join(', '))}</span>
+        <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button></div>
       </div>`).join('')}</div>`).join('') || '<p class="lead">Nothing on these shelves.</p>';
     $('#shelves').querySelectorAll('.sleeve').forEach(el => {
       const a = ALBUMS.find(x => x.id === el.dataset.id);
@@ -148,6 +156,7 @@ function library() {
   $('#q').oninput = e => { filters.q = e.target.value; draw(); };
   $('#g').onchange = e => { filters.genre = e.target.value; draw(); };
   $('#o').onchange = e => { filters.only = e.target.value; draw(); };
+  $('#s').onchange = e => { filters.sort = e.target.value; draw(); };
   draw();
 }
 
@@ -184,9 +193,9 @@ function bands() {
 function band(s) {
   const b = BANDS.find(x => slug(x.name) === s); if (!b) return bands();
   app.innerHTML = `<div class="album"><div>${photo(b)}</div><div><h1>${esc(b.name)}</h1>
-    <p class="lead">${esc([b.genre, ...b.subgenres].join(' / '))}<br>Formed ${b.formed} in ${esc(b.city)}, ${esc(b.country)}</p>
+    <p class="lead">${esc([b.genre, ...b.subgenres].join(' / '))}<br>${b.solo ? 'Born' : 'Formed'} ${b.formed} in ${esc(b.city)}, ${esc(b.country)}</p>
     <div class="paper"><ul class="tracks">${b.members.map(m => `<li><span>${esc(m.name)}</span>${esc(m.role)}</li>`).join('')}</ul></div>
-    <p class="lead">${esc(b.note)}</p></div></div>
+    <p class="lead">${esc(b.note)}${b.solo ? '' : ' Members shown are the best-known line-up.'}</p></div></div>
     <h2>Discography</h2><div class="grid">${b.albums.map(a => `<a class="sleeve ${heard(a) ? '' : 'unheard'}" href="#album-${a.id}">${art(a)}
     <div class="info"><b>${esc(a.title)}</b><span>${a.year}</span></div></a>`).join('')}</div>`;
 }
@@ -217,24 +226,24 @@ const Q = {
   facts: b => {
     const id = slug(b.name), m = b.members[Math.random() * b.members.length | 0];
     const same = b.members.filter(x => x.role === m.role);
-    const kind = shuffle(['member', 'member', 'origin', 'formed'])[0];
+    const kind = shuffle(b.solo ? ['origin', 'formed'] : ['member', 'member', 'origin', 'formed'])[0];
     const head = () => `<div class="frame">${photo(b)}</div><h2 style="margin:8px 0">${esc(b.name)}</h2>`;
     const f = kind === 'member' ? one(`${id}:m:${m.name}`, `Who? Role: ${m.role}`, same.flatMap(x => [x.name, x.name.split(' ').pop()]), same.map(x => x.name).join(' or '))
       : kind === 'origin' ? one(id + ':origin', 'From which city or country?', [b.city, b.country].concat(b.country === 'USA' ? ['United States', 'US', 'America'] : ['UK', 'United Kingdom']), `${b.city}, ${b.country}`)
-      : { ...one(id + ':formed', 'Formed in which year? (within 2 is fine)', [String(b.formed)]), ok: 2, numeric: true };
+      : { ...one(id + ':formed', (b.solo ? 'Born' : 'Formed') + ' in which year? (within 2 is fine)', [String(b.formed)]), ok: 2, numeric: true };
     return { key: f.key, band: b, html: head, fields: [f] };
   },
 };
 const playable = a => a.tracks.length > 0;
 const pool = {
-  band: () => myAlbums().filter(a => a.cover).map(Q.band),
-  title: () => myAlbums().filter(a => a.cover).map(Q.title),
-  year: () => myAlbums().map(Q.year),
-  genre: () => myAlbums().map(Q.genre),
-  tracklist: () => myAlbums().filter(playable).map(Q.tracklist),
-  clip: () => myAlbums().filter(playable).flatMap(a => favourites(a).map(t => Q.clip(a, t))),
-  photo: () => myBands().filter(b => b.photo).map(Q.photo),
-  facts: () => myBands().flatMap(b => [Q.facts(b), Q.facts(b)]),
+  band: () => inPlay().filter(a => a.cover).map(Q.band),
+  title: () => inPlay().filter(a => a.cover).map(Q.title),
+  year: () => inPlay().map(Q.year),
+  genre: () => inPlay().map(Q.genre),
+  tracklist: () => inPlay().filter(playable).map(Q.tracklist),
+  clip: () => inPlay().filter(playable).flatMap(a => favourites(a).map(t => Q.clip(a, t))),
+  photo: () => bandsInPlay().filter(b => b.photo).map(Q.photo),
+  facts: () => bandsInPlay().flatMap(b => [Q.facts(b), Q.facts(b)]),
   daily: () => ['band', 'title', 'year', 'genre', 'tracklist', 'clip', 'photo', 'facts'].flatMap(k => schedule(pool[k](), 3)),
 };
 const MODES = [
@@ -253,8 +262,14 @@ const MODES = [
 function practice() {
   app.innerHTML = `<h1>Practice</h1><p class="lead">Small spelling slips are forgiven. Only albums you've heard are quizzed.</p>
   <label class="row lead"><input type="checkbox" id="hard" style="width:auto" ${hard ? 'checked' : ''}> Hard mode: covers start zoomed right in</label>
+  <details class="pick"><summary>Choose bands (${bandsInPlay().length} of ${myBands().length})</summary>
+  <div class="row"><button class="ghost" id="all">All</button><button class="ghost" id="none">None</button></div>
+  <div class="checks">${myBands().sort((a, b) => sortName(a).localeCompare(sortName(b))).map(b => `<label><input type="checkbox" data-band="${esc(b.name)}" ${S.skip[b.name] ? '' : 'checked'}> ${esc(b.name)}</label>`).join('')}</div></details>
   <div class="modes">${MODES.map(([k, t, d]) => `<button class="mode" data-m="${k}"><b>${t}</b><span>${d}</span></button>`).join('')}</div>`;
   $('#hard').onchange = e => hard = e.target.checked;
+  const count = () => $('summary').textContent = `Choose bands (${bandsInPlay().length} of ${myBands().length})`;
+  app.querySelectorAll('[data-band]').forEach(c => c.onchange = () => { if (c.checked) delete S.skip[c.dataset.band]; else S.skip[c.dataset.band] = true; save(); count(); });
+  for (const [id, on] of [['all', true], ['none', false]]) $('#' + id).onclick = () => { app.querySelectorAll('[data-band]').forEach(c => { c.checked = on; c.onchange(); }); };
   app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => startQuiz(b.dataset.m));
 }
 function startQuiz(mode) {
@@ -266,7 +281,7 @@ function startQuiz(mode) {
 function run(queue, mode) {
   let i = 0, right = 0;
   const total = queue.length, retried = new Set();
-  if (!total) { app.innerHTML = '<p class="lead">Nothing to quiz here yet. The music data may still be loading onto GitHub.</p>'; return; }
+  if (!total) { app.innerHTML = '<p class="lead">Nothing to quiz here yet. Check that some bands are selected under Practice.</p>'; return; }
   const next = () => {
     stop();
     if (i >= queue.length) {
@@ -316,7 +331,7 @@ function run(queue, mode) {
   next();
 }
 function recallPicker() {
-  const list = myAlbums().filter(playable);
+  const list = inPlay().filter(playable);
   app.innerHTML = `<h1>Tracklist from memory</h1><p class="lead">Pick an album.</p><div class="grid">${list.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}<div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span></div></div>`).join('')}</div>`;
   app.querySelectorAll('[data-id]').forEach(el => el.onclick = () => recall(list.find(a => a.id === el.dataset.id)));
 }
@@ -340,7 +355,7 @@ function recall(a) {
 }
 function timeline() {
   const years = new Set();
-  const four = shuffle(myAlbums()).filter(a => !years.has(a.year) && years.add(a.year)).slice(0, 4);
+  const four = shuffle(inPlay()).filter(a => !years.has(a.year) && years.add(a.year)).slice(0, 4);
   if (four.length < 4) { app.innerHTML = '<p class="lead">You need four albums from different years.</p>'; return; }
   let picked = [];
   app.innerHTML = `<h1>Timeline</h1><p class="lead">Click the sleeves from oldest to newest.</p><div class="time">${four.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}</div>`).join('')}</div><div id="result"></div>`;

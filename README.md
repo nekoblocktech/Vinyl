@@ -1,4 +1,4 @@
-# Dylan's Record Shop
+# Record Shop
 
 A recall trainer for albums, bands, songs and genres.
 
