@@ -957,6 +957,7 @@
      "title": "Mother's Milk",
      "year": 1989,
      "heard": true,
+     "standard": 13,
      "cover": "https://cdn-images.dzcdn.net/images/cover/5b5cc843a93a3c4b4f15e0044df25a3a/500x500-000000-80-0-0.jpg",
      "source": "Mother's Milk",
      "tracks": [
@@ -1025,8 +1026,7 @@
        "title": "Johnny, Kick a Hole in the Sky (Remastered 2003)",
        "rank": 6915
       }
-     ],
-     "standard": 13
+     ]
     },
     {
      "title": "Blood Sugar Sex Magik",
@@ -1373,6 +1373,7 @@
      "title": "Stadium Arcadium",
      "year": 2006,
      "heard": true,
+     "standard": 28,
      "cover": "https://cdn-images.dzcdn.net/images/cover/a3a4028b1192c50d82a579439cbfc4af/500x500-000000-80-0-0.jpg",
      "source": "Stadium Arcadium",
      "tracks": [
@@ -1516,8 +1517,7 @@
        "title": "Death of a Martian",
        "rank": 370544
       }
-     ],
-     "standard": 28
+     ]
     },
     {
      "title": "I'm with You",
@@ -1963,6 +1963,7 @@
      "title": "Vs.",
      "year": 1993,
      "heard": true,
+     "standard": 12,
      "cover": "https://cdn-images.dzcdn.net/images/cover/918446de170e0fc78d6e2780d52278f2/500x500-000000-80-0-0.jpg",
      "source": "Vs.",
      "tracks": [
@@ -2026,13 +2027,13 @@
        "title": "Indifference (Remastered)",
        "rank": 457533
       }
-     ],
-     "standard": 12
+     ]
     },
     {
      "title": "Vitalogy",
      "year": 1994,
      "heard": false,
+     "standard": 14,
      "cover": "https://cdn-images.dzcdn.net/images/cover/fe6bb4fba9c1a3892e0dcacf5df5465e/500x500-000000-80-0-0.jpg",
      "source": "Vitalogy",
      "tracks": [
@@ -2106,8 +2107,7 @@
        "title": "Stupidmop",
        "rank": 243891
       }
-     ],
-     "standard": 14
+     ]
     },
     {
      "title": "No Code",
@@ -2799,6 +2799,7 @@
      "title": "Ultramega OK",
      "year": 1988,
      "heard": false,
+     "standard": 13,
      "cover": "https://cdn-images.dzcdn.net/images/cover/ac68c22ec110280b7b20d1c3f4757130/500x500-000000-80-0-0.jpg",
      "source": "Ultramega OK (Expanded Reissue)",
      "tracks": [
@@ -2867,8 +2868,7 @@
        "title": "One Minute of Silence",
        "rank": 36717
       }
-     ],
-     "standard": 13
+     ]
     },
     {
      "title": "Louder Than Love",
@@ -2943,6 +2943,7 @@
      "title": "Badmotorfinger",
      "year": 1991,
      "heard": false,
+     "standard": 12,
      "cover": "https://cdn-images.dzcdn.net/images/cover/1c0800946a8940dd727c1dd1b04e3881/500x500-000000-80-0-0.jpg",
      "source": "Badmotorfinger (Super Deluxe Edition)",
      "tracks": [
@@ -3006,13 +3007,13 @@
        "title": "New Damage (Remastered 2016)",
        "rank": 46111
       }
-     ],
-     "standard": 12
+     ]
     },
     {
      "title": "Superunknown",
      "year": 1994,
      "heard": true,
+     "standard": 15,
      "cover": "https://cdn-images.dzcdn.net/images/cover/94248b664be0890be31cabf62a068293/500x500-000000-80-0-0.jpg",
      "source": "Superunknown (Super Deluxe)",
      "tracks": [
@@ -3091,8 +3092,7 @@
        "title": "Like Suicide (Album Version)",
        "rank": 119925
       }
-     ],
-     "standard": 15
+     ]
     },
     {
      "title": "Down on the Upside",
@@ -3292,6 +3292,7 @@
      "title": "Bleach",
      "year": 1989,
      "heard": false,
+     "standard": 13,
      "cover": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/500x500-000000-80-0-0.jpg",
      "source": "Bleach (Deluxe Edition)",
      "tracks": [
@@ -3360,8 +3361,7 @@
        "title": "Downer",
        "rank": 314042
       }
-     ],
-     "standard": 13
+     ]
     },
     {
      "title": "Nevermind",
