@@ -89,6 +89,21 @@ def from_itunes(names, title):
     hit["cover_big"] = hit["artworkUrl100"].replace("100x100bb", "600x600bb")
     return hit, tracks
 
+def audiodb(band):
+    """Logo and group photo from TheAudioDB (public key, 30 calls a minute)."""
+    names = {norm(n) for n in [band["name"], *band.get("aliases", [])]}
+    for attempt in range(3):
+        time.sleep(2.2 + 20 * attempt)
+        try:
+            url = "https://www.theaudiodb.com/api/v1/json/123/search.php?s=" + urllib.parse.quote(band["name"])
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "record-shop/1.0"}), timeout=30) as r:
+                found = json.load(r).get("artists") or []
+            a = next((a for a in found if norm(a["strArtist"]) in names), {})
+            return {"logo": a.get("strArtistLogo") or "", "group": a.get("strArtistThumb") or a.get("strArtistWideThumb") or ""}
+        except Exception as e:
+            print("  audiodb", band["name"], e)
+    return {}
+
 def main():
     lib = json.loads((ROOT / "data/catalog.json").read_text())
     out = ROOT / "data/library.json"
@@ -104,6 +119,9 @@ def main():
         if not prev.get("photo") or not all(done(a["title"]) for a in band["albums"]):
             artist, releases = find_artist(band)
         band["photo"] = prev.get("photo") or (artist or {}).get("picture_xl")
+        art = {k: prev[k] for k in ("logo", "group") if k in prev} or audiodb(band)
+        band.update(art)
+        band["photo"] = art.get("group") or band["photo"]
         for al in band["albums"]:
             p = prevalbums.get(al["title"], {}) if done(al["title"]) else {}
             hit, tracks = None, []
@@ -124,6 +142,8 @@ def main():
             al["source"] = (hit or {}).get("title") or p.get("source")
             al["cover"] = (hit or {}).get("cover_big") or p.get("cover")
             al["tracks"] = (tracks or p.get("tracks", []))[:al.get("standard")]   # drop bonus tracks
+            if not al["cover"]:     # not on either service: get at least the sleeve
+                al["cover"] = prevalbums.get(al["title"], {}).get("cover") or original_cover(al.get("artist", name), al["title"])
             if al["cover"] and EDITION.search((al["source"] or "").lower().replace(al["title"].lower(), "")) and "coverartarchive" not in al["cover"]:
                 al["cover"] = original_cover(al.get("artist", name), al["title"]) or al["cover"]
             if not al["cover"] or not al["tracks"]:

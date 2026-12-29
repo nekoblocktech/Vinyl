@@ -198,19 +198,21 @@ function album(id) {
 }
 
 const photo = b => b.photo ? `<img class="photo" src="${esc(b.photo)}" alt="" loading="lazy">` : `<div class="photo blank">${esc(b.name)}</div>`;
+const logo = b => b.logo ? `<img class="logo" src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy">` : `<span class="logo">${esc(b.name)}</span>`;
+const credit = '<p class="lead credit">Logos and group photos: TheAudioDB.</p>';
 function bands() {
   app.innerHTML = `<h1>Bands</h1><p class="lead">Who's who behind the sleeves.</p><div class="grid">${BANDS.map(b => `
-    <a class="sleeve ${b.albums.some(heard) ? '' : 'unheard'}" href="#band-${slug(b.name)}">${photo(b).replace('class="photo', 'class="art photo')}
-    <div class="info"><b>${esc(b.name)}</b><span>${esc(b.genre)}</span><span>${esc(b.city)}, ${b.formed}</span></div></a>`).join('')}</div>`;
+    <a class="sleeve ${b.albums.some(heard) ? '' : 'unheard'}" href="#band-${slug(b.name)}">${photo(b).replace('class="photo', 'class="art photo')}${logo(b)}
+    <div class="info"><b>${esc(b.name)}</b><span>${esc(b.genre)}</span><span>${esc(b.city)}, ${b.formed}</span></div></a>`).join('')}</div>${credit}`;
 }
 function band(s) {
   const b = BANDS.find(x => slug(x.name) === s); if (!b) return bands();
-  app.innerHTML = `<div class="album"><div>${photo(b)}</div><div><h1>${esc(b.name)}</h1>
+  app.innerHTML = `<div class="album"><div>${photo(b)}</div><div><h1 class="mark">${logo(b)}</h1>
     <p class="lead">${esc([b.genre, ...b.subgenres].join(' / '))}<br>${b.solo ? 'Born' : 'Formed'} ${b.formed} in ${esc(b.city)}, ${esc(b.country)}</p>
     <div class="paper"><ul class="tracks">${b.members.map(m => `<li><span>${esc(m.name)}</span>${esc(m.role)}</li>`).join('')}</ul></div>
     <p class="lead">${esc(b.note)}${b.solo ? '' : ' Members shown are the best-known line-up.'}</p></div></div>
     <h2>Discography</h2><div class="grid">${b.albums.map(a => `<a class="sleeve ${heard(a) ? '' : 'unheard'}" href="#album-${a.id}">${art(a)}
-    <div class="info"><b>${esc(a.title)}</b><span>${a.year}</span></div></a>`).join('')}</div>`;
+    <div class="info"><b>${esc(a.title)}</b><span>${a.year}</span></div></a>`).join('')}</div>${credit}`;
 }
 
 /* ---------- questions ---------- */
