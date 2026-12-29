@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- saved state (stays in this browser) ---------- */
 const KEY = 'recordshop.v1';
-let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {}, cols: 0 };
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {}, cols: 0, ratings: {} };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -119,6 +119,9 @@ function wall() {
   });
 }
 
+const badge = a => S.ratings[a.id] ? `<span class="score">${S.ratings[a.id]}/10</span>` : '';
+const starRow = a => `<div class="rate"><div class="stars" style="--v:${S.ratings[a.id] || 0}">★★★★★<i>★★★★★</i>${[1,2,3,4,5,6,7,8,9,10].map(n =>
+  `<button data-v="${n}" style="left:${(n - 1) * 10}%" title="${n}/10" aria-label="Rate ${n} out of 10"></button>`).join('')}</div></div>`;
 const filters = { q: '', genre: '', only: 'all', sort: 'genre' };
 const sortName = b => b.name.replace(/^(The|A) /, '');
 function library() {
@@ -139,14 +142,24 @@ function library() {
     const sorted = [...list].sort((x, y) => sortName(x.band).localeCompare(sortName(y.band)) || x.year - y.year);
     const shelves = az ? [...new Set(sorted.map(shelf))] : genres.filter(g => list.some(a => genreOf(a) === g));
     $('#shelves').innerHTML = shelves.map(g => `<h2>${esc(g)}</h2><div class="crate grid">${sorted.filter(a => shelf(a) === g).map(a => `
-      <div class="sleeve ${heard(a) ? '' : 'unheard'}" tabindex="0" data-id="${a.id}">${art(a)}
+      <div class="sleeve ${heard(a) ? '' : 'unheard'}" tabindex="0" data-id="${a.id}">${art(a)}${badge(a)}
         <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(a.band.subgenres.join(', '))}</span>
         <button class="fav ${S.favs[a.id] ? 'on' : ''}" title="${S.favs[a.id] ? 'Remove from favourites' : 'Add to favourites'}" aria-label="Toggle favourite">${S.favs[a.id] ? '★' : '☆'}</button>
-        <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button></div>
+        <button class="tick ${heard(a) ? 'done' : ''}" title="${heard(a) ? 'Heard (click to undo)' : 'Mark as listened'}" aria-label="Toggle listened">${heard(a) ? '✓' : '+'}</button>${starRow(a)}</div>
       </div>`).join('')}</div>`).join('') || '<p class="lead">Nothing on these shelves.</p>';
     $('#shelves').querySelectorAll('.sleeve').forEach(el => {
       const a = ALBUMS.find(x => x.id === el.dataset.id);
+      const stars = el.querySelector('.stars');
+      stars.querySelectorAll('button').forEach(b => b.onmouseenter = () => stars.style.setProperty('--v', b.dataset.v));
+      stars.onmouseleave = () => stars.style.setProperty('--v', S.ratings[a.id] || 0);
       el.onclick = e => {
+        if (e.target.closest('.rate')) {
+          const v = +e.target.dataset.v; if (!v) return;
+          if (S.ratings[a.id] === v) delete S.ratings[a.id]; else S.ratings[a.id] = v;   // click the same score to clear
+          save(); stars.style.setProperty('--v', S.ratings[a.id] || 0);
+          el.querySelector('.score')?.remove(); el.querySelector('.art').insertAdjacentHTML('afterend', badge(a));
+          return;
+        }
         if (e.target.closest('.fav')) { if (S.favs[a.id]) delete S.favs[a.id]; else S.favs[a.id] = true; save(); draw(); return; }
         if (e.target.closest('.tick')) { S.heard[a.id] = !heard(a); save(); draw(); return; }
         if (matchMedia('(hover: none)').matches && !el.classList.contains('show')) {
