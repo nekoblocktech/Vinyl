@@ -225,10 +225,22 @@ function album(id) {
 const photo = b => b.photo ? `<img class="photo" src="${esc(b.photo)}" alt="" loading="lazy">` : `<div class="photo blank">${esc(b.name)}</div>`;
 const logo = b => b.logo ? `<img class="logo" src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy">` : `<span class="logo">${esc(b.name)}</span>`;
 const credit = '<p class="lead credit">Logos and group photos: TheAudioDB.</p>';
+let bandQuery = '';
 function bands() {
-  app.innerHTML = `<h1>Bands</h1><p class="lead">Who's who behind the sleeves.</p><div class="grid">${BANDS.map(b => `
-    <a class="sleeve ${b.albums.some(heard) ? '' : 'unheard'}" href="#band-${slug(b.name)}">${photo(b).replace('class="photo', 'class="art photo')}${logo(b)}
-    <div class="info"><b>${esc(b.name)}</b><span>${esc(b.genre)}</span><span>${esc(b.city)}, ${b.formed}</span></div></a>`).join('')}</div>${credit}`;
+  const list = [...BANDS].sort((x, y) => sortName(x).localeCompare(sortName(y)));
+  app.innerHTML = `<h1>Bands</h1><p class="lead">Who's who behind the sleeves, A to Z.</p>
+    <div class="row"><input type="search" id="bq" placeholder="Search bands" aria-label="Search bands" value="${esc(bandQuery)}"></div>
+    <div class="grid bandgrid">${list.map(b => `
+    <a class="sleeve ${b.albums.some(heard) ? '' : 'unheard'}" href="#band-${slug(b.name)}" data-find="${esc([b.name, ...b.aliases].map(norm).join(' '))}">${photo(b).replace('class="photo', 'class="art photo')}${logo(b)}
+    <div class="info"><b>${esc(b.name)}</b><span>${esc(b.genre)}</span><span>${esc(b.city)}, ${b.formed}</span></div></a>`).join('')}</div>
+    <p class="lead" id="nobands" hidden>No band by that name.</p>${credit}`;
+  const find = () => {
+    const q = norm(bandQuery), cards = [...app.querySelectorAll('.bandgrid > a')];
+    cards.forEach(c => c.hidden = !c.dataset.find.includes(q));
+    $('#nobands').hidden = cards.some(c => !c.hidden);
+  };
+  $('#bq').oninput = e => { bandQuery = e.target.value; find(); };
+  find();
 }
 function band(s) {
   const b = BANDS.find(x => slug(x.name) === s); if (!b) return bands();

@@ -113,3 +113,4 @@ input,textarea,select{font:16px 'Courier Prime',monospace;background:var(--paper
 .zoom #flat[hidden]{display:none}
 #shelves>.crate:first-child{margin-top:18px}
 .bycolour .sleeve.unheard .art{filter:brightness(.6)}
+.bandgrid{margin-top:18px}.sleeve[hidden]{display:none}
