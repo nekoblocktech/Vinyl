@@ -88,3 +88,8 @@ input,textarea,select{font:16px 'Courier Prime',monospace;background:var(--paper
 .stars button{position:absolute;top:0;width:10%;height:100%;padding:0;background:transparent;box-shadow:none;border-radius:0}
 @container (max-width:200px){.stars{font-size:16px}.sleeve>.info{padding-bottom:26px}.rate{bottom:3px}}
 @container (max-width:130px){.stars{font-size:13px}.score{font-size:8px;right:2px;top:2px}}
+/* timeline size picker */
+.count{display:flex;justify-content:flex-end;align-items:center;gap:6px;font:12px 'Courier Prime',monospace;color:var(--dim);margin-bottom:10px}
+.count select{width:auto;font-size:12px;padding:2px 4px;background:transparent;color:var(--dim);border:1px solid #bba98a66}
+.count option{color:var(--ink)}
+.verdict button{font-size:11px;padding:2px 8px;vertical-align:middle}

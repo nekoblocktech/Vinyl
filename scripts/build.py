@@ -1,8 +1,9 @@
 """Adds covers, tracklists and band photos from Deezer to data/catalog.json -> data/library.json."""
-import json, re, time, unicodedata, urllib.parse, urllib.request, pathlib
+import json, os, re, time, unicodedata, urllib.parse, urllib.request, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.deezer.com"
+RETRY = os.environ.get("RETRY") == "1"   # also retry albums that came up empty before
 
 def get(path):
     url = path if path.startswith("http") else API + path
@@ -114,7 +115,8 @@ def main():
         name = band["name"]; print(name, flush=True)
         prev = oldb.get(name, {})
         prevalbums = {a["title"]: a for a in prev.get("albums", [])}
-        done = lambda t: prevalbums.get(t, {}).get("cover") and len(prevalbums.get(t, {}).get("tracks", [])) >= 4   # fewer means a single
+        done = lambda t: t in prevalbums and (not RETRY or (bool(prevalbums[t].get("cover"))
+                                             and len(prevalbums[t].get("tracks", [])) >= 4))   # fewer means a single
         artist, releases = None, []
         if not prev.get("photo") or not all(done(a["title"]) for a in band["albums"]):
             artist, releases = find_artist(band)
@@ -124,6 +126,7 @@ def main():
         band["photo"] = art.get("group") or band["photo"]
         for al in band["albums"]:
             p = prevalbums.get(al["title"], {}) if done(al["title"]) else {}
+            fresh = not done(al["title"])
             hit, tracks = None, []
             if not done(al["title"]):
                 hit = pick([r for r in releases if r.get("record_type") == "album"], al["title"]) or pick(releases, al["title"])
@@ -142,10 +145,12 @@ def main():
             al["source"] = (hit or {}).get("title") or p.get("source")
             al["cover"] = (hit or {}).get("cover_big") or p.get("cover")
             al["tracks"] = (tracks or p.get("tracks", []))[:al.get("standard")]   # drop bonus tracks
-            if not al["cover"]:     # not on either service: get at least the sleeve
+            if not al["cover"] and fresh:     # not on either service: get at least the sleeve
                 al["cover"] = prevalbums.get(al["title"], {}).get("cover") or original_cover(al.get("artist", name), al["title"])
-            if al["cover"] and EDITION.search((al["source"] or "").lower().replace(al["title"].lower(), "")) and "coverartarchive" not in al["cover"]:
+            if (fresh or RETRY) and al["cover"] and EDITION.search((al["source"] or "").lower().replace(al["title"].lower(), "")) and "coverartarchive" not in al["cover"]:
                 al["cover"] = original_cover(al.get("artist", name), al["title"]) or al["cover"]
+            if not al["cover"]:
+                al["cover"] = prevalbums.get(al["title"], {}).get("cover")
             if not al["cover"] or not al["tracks"]:
                 missing.append(f"{name} - {al['title']}")
     lib["missing"] = missing

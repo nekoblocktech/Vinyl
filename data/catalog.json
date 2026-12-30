@@ -10614,6 +10614,1507 @@
      "heard": false
     }
    ]
+  },
+  {
+   "name": "Bon Jovi",
+   "genre": "Hard rock",
+   "subgenres": [
+    "Glam metal",
+    "Pop rock"
+   ],
+   "city": "Sayreville",
+   "country": "USA",
+   "formed": 1983,
+   "members": [
+    {
+     "name": "Jon Bon Jovi",
+     "role": "Vocals"
+    },
+    {
+     "name": "Richie Sambora",
+     "role": "Guitar"
+    },
+    {
+     "name": "David Bryan",
+     "role": "Keyboards"
+    },
+    {
+     "name": "Tico Torres",
+     "role": "Drums"
+    },
+    {
+     "name": "Alec John Such",
+     "role": "Bass"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Bon Jovi",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "7800° Fahrenheit",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Slippery When Wet",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "New Jersey",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Keep the Faith",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "These Days",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Crush",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Bounce",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Have a Nice Day",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Lost Highway",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "The Circle",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "What About Now",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Burning Bridges",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "This House Is Not for Sale",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "2020",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Forever",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Accept",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "Speed metal"
+   ],
+   "city": "Solingen",
+   "country": "Germany",
+   "formed": 1976,
+   "members": [
+    {
+     "name": "Udo Dirkschneider",
+     "role": "Vocals"
+    },
+    {
+     "name": "Wolf Hoffmann",
+     "role": "Guitar"
+    },
+    {
+     "name": "Peter Baltes",
+     "role": "Bass"
+    },
+    {
+     "name": "Stefan Kaufmann",
+     "role": "Drums"
+    },
+    {
+     "name": "Mark Tornillo",
+     "role": "Vocals (from 2009)"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Accept",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "I'm a Rebel",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Breaker",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Restless and Wild",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Balls to the Wall",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Metal Heart",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Russian Roulette",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Eat the Heat",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Objection Overruled",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Death Row",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Predator",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "Blood of the Nations",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Stalingrad",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Blind Rage",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "The Rise of Chaos",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Too Mean to Die",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Humanoid",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Saxon",
+   "genre": "Heavy metal",
+   "subgenres": [
+    "NWOBHM"
+   ],
+   "city": "Barnsley",
+   "country": "England",
+   "formed": 1976,
+   "members": [
+    {
+     "name": "Biff Byford",
+     "role": "Vocals"
+    },
+    {
+     "name": "Paul Quinn",
+     "role": "Guitar"
+    },
+    {
+     "name": "Graham Oliver",
+     "role": "Guitar"
+    },
+    {
+     "name": "Steve Dawson",
+     "role": "Bass"
+    },
+    {
+     "name": "Nigel Glockler",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Saxon",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Wheels of Steel",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Strong Arm of the Law",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Denim and Leather",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Power & the Glory",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Crusader",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "Innocence Is No Excuse",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Rock the Nations",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Destiny",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Solid Ball of Rock",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Forever Free",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Dogs of War",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "Unleash the Beast",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Metalhead",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Killing Ground",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Lionheart",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "The Inner Sanctum",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Into the Labyrinth",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Call to Arms",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Sacrifice",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Battering Ram",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Thunderbolt",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "Carpe Diem",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "Hell, Fire and Damnation",
+     "year": 2024,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Exodus",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Richmond",
+   "country": "USA",
+   "formed": 1979,
+   "members": [
+    {
+     "name": "Steve Souza",
+     "role": "Vocals"
+    },
+    {
+     "name": "Gary Holt",
+     "role": "Guitar"
+    },
+    {
+     "name": "Lee Altus",
+     "role": "Guitar"
+    },
+    {
+     "name": "Jack Gibson",
+     "role": "Bass"
+    },
+    {
+     "name": "Tom Hunting",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Bonded by Blood",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Pleasures of the Flesh",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Fabulous Disaster",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Impact Is Imminent",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Force of Habit",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Tempo of the Damned",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Shovel Headed Kill Machine",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "The Atrocity Exhibition... Exhibit A",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Exhibit B: The Human Condition",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Blood In, Blood Out",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Persona Non Grata",
+     "year": 2021,
+     "heard": false
+    },
+    {
+     "title": "Goliath",
+     "year": 2026,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Sodom",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Gelsenkirchen",
+   "country": "Germany",
+   "formed": 1981,
+   "members": [
+    {
+     "name": "Tom Angelripper",
+     "role": "Vocals, bass"
+    },
+    {
+     "name": "Frank Blackfire",
+     "role": "Guitar"
+    },
+    {
+     "name": "Chris Witchhunter",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Obsessed by Cruelty",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Persecution Mania",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Agent Orange",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Better Off Dead",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Tapping the Vein",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Get What You Deserve",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Masquerade in Blood",
+     "year": 1995,
+     "heard": false
+    },
+    {
+     "title": "'Til Death Do Us Unite",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Code Red",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "M-16",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Sodom",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "In War and Pieces",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "Epitome of Torture",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "Decision Day",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Genesis XIX",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "The Arsonist",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Destruction",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "Weil am Rhein",
+   "country": "Germany",
+   "formed": 1982,
+   "members": [
+    {
+     "name": "Schmier",
+     "role": "Vocals, bass"
+    },
+    {
+     "name": "Mike Sifringer",
+     "role": "Guitar"
+    },
+    {
+     "name": "Tommy Sandmann",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Infernal Overkill",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Eternal Devastation",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Release from Agony",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Cracked Brain",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "All Hell Breaks Loose",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "The Antichrist",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Metal Discharge",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Inventor of Evil",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "D.E.V.O.L.U.T.I.O.N.",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Day of Reckoning",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Spiritual Genocide",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Under Attack",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Born to Perish",
+     "year": 2019,
+     "heard": false
+    },
+    {
+     "title": "Diabolical",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "Birth of Malice",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Death Angel",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Heavy metal"
+   ],
+   "city": "San Francisco",
+   "country": "USA",
+   "formed": 1982,
+   "members": [
+    {
+     "name": "Mark Osegueda",
+     "role": "Vocals"
+    },
+    {
+     "name": "Rob Cavestany",
+     "role": "Guitar"
+    },
+    {
+     "name": "Gus Pepa",
+     "role": "Guitar"
+    },
+    {
+     "name": "Dennis Pepa",
+     "role": "Bass"
+    },
+    {
+     "name": "Andy Galeon",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "The Ultra-Violence",
+     "year": 1987,
+     "heard": false
+    },
+    {
+     "title": "Frolic Through the Park",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Act III",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "The Art of Dying",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Killing Season",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Relentless Retribution",
+     "year": 2010,
+     "heard": false
+    },
+    {
+     "title": "The Dream Calls for Blood",
+     "year": 2013,
+     "heard": false
+    },
+    {
+     "title": "The Evil Divide",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Humanicide",
+     "year": 2019,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Municipal Waste",
+   "genre": "Thrash metal",
+   "subgenres": [
+    "Crossover thrash",
+    "Punk rock"
+   ],
+   "city": "Richmond",
+   "country": "USA",
+   "formed": 2001,
+   "members": [
+    {
+     "name": "Tony Foresta",
+     "role": "Vocals"
+    },
+    {
+     "name": "Ryan Waste",
+     "role": "Guitar"
+    },
+    {
+     "name": "Land Phil",
+     "role": "Bass"
+    },
+    {
+     "name": "Dave Witte",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Waste 'Em All",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "Hazardous Mutation",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "The Art of Partying",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Massive Aggressive",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "The Fatal Feast",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Slime and Punishment",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Electrified Brain",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Machine Head",
+   "genre": "Groove metal",
+   "subgenres": [
+    "Thrash metal",
+    "Nu metal"
+   ],
+   "city": "Oakland",
+   "country": "USA",
+   "formed": 1991,
+   "members": [
+    {
+     "name": "Robb Flynn",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Logan Mader",
+     "role": "Guitar"
+    },
+    {
+     "name": "Adam Duce",
+     "role": "Bass"
+    },
+    {
+     "name": "Chris Kontos",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Burn My Eyes",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "The More Things Change...",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "The Burning Red",
+     "year": 1999,
+     "heard": false
+    },
+    {
+     "title": "Supercharger",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Through the Ashes of Empires",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "The Blackening",
+     "year": 2007,
+     "heard": false
+    },
+    {
+     "title": "Unto the Locust",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "Bloodstone & Diamonds",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Catharsis",
+     "year": 2018,
+     "heard": false
+    },
+    {
+     "title": "Of Kingdom and Crown",
+     "year": 2022,
+     "heard": false
+    },
+    {
+     "title": "Unatøned",
+     "year": 2025,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Nickelback",
+   "genre": "Alternative metal",
+   "subgenres": [
+    "Post-grunge",
+    "Hard rock"
+   ],
+   "city": "Hanna",
+   "country": "Canada",
+   "formed": 1995,
+   "members": [
+    {
+     "name": "Chad Kroeger",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Ryan Peake",
+     "role": "Guitar"
+    },
+    {
+     "name": "Mike Kroeger",
+     "role": "Bass"
+    },
+    {
+     "name": "Daniel Adair",
+     "role": "Drums"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Curb",
+     "year": 1996,
+     "heard": false
+    },
+    {
+     "title": "The State",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Silver Side Up",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "The Long Road",
+     "year": 2003,
+     "heard": false
+    },
+    {
+     "title": "All the Right Reasons",
+     "year": 2005,
+     "heard": false
+    },
+    {
+     "title": "Dark Horse",
+     "year": 2008,
+     "heard": false
+    },
+    {
+     "title": "Here and Now",
+     "year": 2011,
+     "heard": false
+    },
+    {
+     "title": "No Fixed Address",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "Feed the Machine",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Get Rollin'",
+     "year": 2022,
+     "heard": false
+    }
+   ]
+  },
+  {
+   "name": "Bob Dylan",
+   "genre": "Folk rock",
+   "subgenres": [
+    "Folk",
+    "Singer-songwriter"
+   ],
+   "city": "Duluth",
+   "country": "USA",
+   "formed": 1941,
+   "members": [
+    {
+     "name": "Bob Dylan",
+     "role": "Vocals, guitar, harmonica"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Bob Dylan",
+     "year": 1962,
+     "heard": false
+    },
+    {
+     "title": "The Freewheelin' Bob Dylan",
+     "year": 1963,
+     "heard": false
+    },
+    {
+     "title": "The Times They Are a-Changin'",
+     "year": 1964,
+     "heard": false
+    },
+    {
+     "title": "Another Side of Bob Dylan",
+     "year": 1964,
+     "heard": false
+    },
+    {
+     "title": "Bringing It All Back Home",
+     "year": 1965,
+     "heard": false
+    },
+    {
+     "title": "Highway 61 Revisited",
+     "year": 1965,
+     "heard": false
+    },
+    {
+     "title": "Blonde on Blonde",
+     "year": 1966,
+     "heard": false
+    },
+    {
+     "title": "John Wesley Harding",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Nashville Skyline",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Self Portrait",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "New Morning",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Pat Garrett & Billy the Kid",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Dylan",
+     "year": 1973,
+     "heard": false
+    },
+    {
+     "title": "Planet Waves",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Blood on the Tracks",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Desire",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Street-Legal",
+     "year": 1978,
+     "heard": false
+    },
+    {
+     "title": "Slow Train Coming",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Saved",
+     "year": 1980,
+     "heard": false
+    },
+    {
+     "title": "Shot of Love",
+     "year": 1981,
+     "heard": false
+    },
+    {
+     "title": "Infidels",
+     "year": 1983,
+     "heard": false
+    },
+    {
+     "title": "Empire Burlesque",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Knocked Out Loaded",
+     "year": 1986,
+     "heard": false
+    },
+    {
+     "title": "Down in the Groove",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Oh Mercy",
+     "year": 1989,
+     "heard": false
+    },
+    {
+     "title": "Under the Red Sky",
+     "year": 1990,
+     "heard": false
+    },
+    {
+     "title": "Good as I Been to You",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "World Gone Wrong",
+     "year": 1993,
+     "heard": false
+    },
+    {
+     "title": "Time Out of Mind",
+     "year": 1997,
+     "heard": false
+    },
+    {
+     "title": "Love and Theft",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Modern Times",
+     "year": 2006,
+     "heard": false
+    },
+    {
+     "title": "Together Through Life",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Christmas in the Heart",
+     "year": 2009,
+     "heard": false
+    },
+    {
+     "title": "Tempest",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Shadows in the Night",
+     "year": 2015,
+     "heard": false
+    },
+    {
+     "title": "Fallen Angels",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Triplicate",
+     "year": 2017,
+     "heard": false
+    },
+    {
+     "title": "Rough and Rowdy Ways",
+     "year": 2020,
+     "heard": false
+    },
+    {
+     "title": "Shadow Kingdom",
+     "year": 2023,
+     "heard": false
+    }
+   ],
+   "solo": true
+  },
+  {
+   "name": "Joni Mitchell",
+   "genre": "Folk rock",
+   "subgenres": [
+    "Folk",
+    "Singer-songwriter"
+   ],
+   "city": "Fort Macleod",
+   "country": "Canada",
+   "formed": 1943,
+   "members": [
+    {
+     "name": "Joni Mitchell",
+     "role": "Vocals, guitar, piano"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Song to a Seagull",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "Clouds",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Ladies of the Canyon",
+     "year": 1970,
+     "heard": false
+    },
+    {
+     "title": "Blue",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "For the Roses",
+     "year": 1972,
+     "heard": false
+    },
+    {
+     "title": "Court and Spark",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "The Hissing of Summer Lawns",
+     "year": 1975,
+     "heard": false
+    },
+    {
+     "title": "Hejira",
+     "year": 1976,
+     "heard": false
+    },
+    {
+     "title": "Don Juan's Reckless Daughter",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Mingus",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Wild Things Run Fast",
+     "year": 1982,
+     "heard": false
+    },
+    {
+     "title": "Dog Eat Dog",
+     "year": 1985,
+     "heard": false
+    },
+    {
+     "title": "Chalk Mark in a Rain Storm",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "Night Ride Home",
+     "year": 1991,
+     "heard": false
+    },
+    {
+     "title": "Turbulent Indigo",
+     "year": 1994,
+     "heard": false
+    },
+    {
+     "title": "Taming the Tiger",
+     "year": 1998,
+     "heard": false
+    },
+    {
+     "title": "Both Sides Now",
+     "year": 2000,
+     "heard": false
+    },
+    {
+     "title": "Travelogue",
+     "year": 2002,
+     "heard": false
+    },
+    {
+     "title": "Shine",
+     "year": 2007,
+     "heard": false
+    }
+   ],
+   "solo": true
+  },
+  {
+   "name": "Leonard Cohen",
+   "genre": "Folk rock",
+   "subgenres": [
+    "Folk",
+    "Singer-songwriter"
+   ],
+   "city": "Montreal",
+   "country": "Canada",
+   "formed": 1934,
+   "members": [
+    {
+     "name": "Leonard Cohen",
+     "role": "Vocals, guitar"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Songs of Leonard Cohen",
+     "year": 1967,
+     "heard": false
+    },
+    {
+     "title": "Songs from a Room",
+     "year": 1969,
+     "heard": false
+    },
+    {
+     "title": "Songs of Love and Hate",
+     "year": 1971,
+     "heard": false
+    },
+    {
+     "title": "New Skin for the Old Ceremony",
+     "year": 1974,
+     "heard": false
+    },
+    {
+     "title": "Death of a Ladies' Man",
+     "year": 1977,
+     "heard": false
+    },
+    {
+     "title": "Recent Songs",
+     "year": 1979,
+     "heard": false
+    },
+    {
+     "title": "Various Positions",
+     "year": 1984,
+     "heard": false
+    },
+    {
+     "title": "I'm Your Man",
+     "year": 1988,
+     "heard": false
+    },
+    {
+     "title": "The Future",
+     "year": 1992,
+     "heard": false
+    },
+    {
+     "title": "Ten New Songs",
+     "year": 2001,
+     "heard": false
+    },
+    {
+     "title": "Dear Heather",
+     "year": 2004,
+     "heard": false
+    },
+    {
+     "title": "Old Ideas",
+     "year": 2012,
+     "heard": false
+    },
+    {
+     "title": "Popular Problems",
+     "year": 2014,
+     "heard": false
+    },
+    {
+     "title": "You Want It Darker",
+     "year": 2016,
+     "heard": false
+    },
+    {
+     "title": "Thanks for the Dance",
+     "year": 2019,
+     "heard": false
+    }
+   ],
+   "solo": true
+  },
+  {
+   "name": "Simon & Garfunkel",
+   "genre": "Folk rock",
+   "subgenres": [
+    "Folk"
+   ],
+   "city": "New York",
+   "country": "USA",
+   "formed": 1956,
+   "members": [
+    {
+     "name": "Paul Simon",
+     "role": "Vocals, guitar"
+    },
+    {
+     "name": "Art Garfunkel",
+     "role": "Vocals"
+    }
+   ],
+   "aliases": [],
+   "note": "",
+   "albums": [
+    {
+     "title": "Wednesday Morning, 3 A.M.",
+     "year": 1964,
+     "heard": false
+    },
+    {
+     "title": "Sounds of Silence",
+     "year": 1966,
+     "heard": false
+    },
+    {
+     "title": "Parsley, Sage, Rosemary and Thyme",
+     "year": 1966,
+     "heard": false
+    },
+    {
+     "title": "Bookends",
+     "year": 1968,
+     "heard": false
+    },
+    {
+     "title": "Bridge over Troubled Water",
+     "year": 1970,
+     "heard": false
+    }
+   ]
   }
  ]
 }

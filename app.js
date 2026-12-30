@@ -65,34 +65,52 @@ function schedule(items, n) {
 
 /* ---------- audio: preview links are fetched fresh because they expire ---------- */
 const audio = new Audio();
-const PREVIEWS = {};   // only tracks from the backup source carry their own link
+const PREVIEWS = {}, TRACKS = {};
 let nowPlaying = null, jsonp = 0, wanted = 0;
-function preview(id) {
+const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+function fetchJsonp(url) {
   return new Promise((ok, no) => {
-    const cb = 'dz' + (++jsonp), s = document.createElement('script');
-    const done = () => { delete window[cb]; s.remove(); clearTimeout(t); };
-    const t = setTimeout(() => { done(); no(); }, 8000);
-    window[cb] = d => { done(); d.preview ? ok(d.preview) : no(); };
-    s.onerror = () => { done(); no(); };
-    s.src = `https://api.deezer.com/track/${id}?output=jsonp&callback=${cb}`;
+    const cb = 'cb' + (++jsonp), s = document.createElement('script');
+    const done = () => { window[cb] = () => {}; s.remove(); clearTimeout(t); };
+    const t = setTimeout(() => { done(); no(new Error('timeout')); }, 8000);
+    window[cb] = d => { done(); ok(d); };
+    s.onerror = () => { done(); no(new Error('blocked')); };
+    s.src = url + (url.includes('?') ? '&' : '?') + 'callback=' + cb;
     document.body.append(s);
   });
+}
+async function preview(id) {
+  if (PREVIEWS[id]) return PREVIEWS[id];
+  try {
+    const d = await fetchJsonp(`https://api.deezer.com/track/${id}?output=jsonp`);
+    if (d.preview) return d.preview;            // these links expire, so they are never cached
+  } catch (e) {}
+  const t = TRACKS[id];
+  const term = encodeURIComponent(t.band + ' ' + plain(t.title));
+  const d = await fetchJsonp(`https://itunes.apple.com/search?media=music&entity=song&limit=10&country=se&term=${term}`);
+  const hit = d.results.find(r => r.previewUrl && norm(r.artistName) === norm(t.band) && norm(plain(r.trackName)) === norm(plain(t.title)));
+  if (!hit) throw new Error('none');
+  return PREVIEWS[id] = hit.previewUrl;
 }
 function stop() { wanted++; audio.pause(); nowPlaying = null; paintPlayer(); }
 async function play(id) {
   if (nowPlaying === id) return stop();
   stop(); const mine = wanted;
+  audio.src = SILENCE; audio.play().catch(() => {});   // Safari only lets sound start directly from a click
   try {
-    const url = PREVIEWS[id] || await preview(id);
+    const url = await preview(id);
     if (mine !== wanted) return;
     audio.src = url; await audio.play(); nowPlaying = id; paintPlayer();
-  } catch (e) { if (mine === wanted) alert('No clip available for this track right now.'); }
+  } catch (e) {
+    if (mine !== wanted) return;
+    alert(e.name === 'NotAllowedError' ? 'Your browser blocked the sound. Press play again.' : 'No clip found for this track.');
+  }
 }
 function paintPlayer() {
   document.querySelectorAll('[data-deck]').forEach(d => d.classList.toggle('playing', !!nowPlaying));
   document.querySelectorAll('[data-play]').forEach(b => b.textContent = +b.dataset.play === nowPlaying ? (b.dataset.on || '■') : (b.dataset.off || '▶'));
 }
-audio.onended = () => { nowPlaying = null; paintPlayer(); };
+audio.onended = () => { if (!nowPlaying) return; nowPlaying = null; paintPlayer(); };
 
 /* ---------- shared pieces ---------- */
 const art = a => a.cover ? `<img class="art" src="${esc(a.cover)}" alt="" loading="lazy">` : `<div class="art blank">${esc(a.title)}</div>`;
@@ -115,7 +133,7 @@ function wall() {
   app.querySelectorAll('.wall').forEach(el => el.onclick = () => {
     const a = ALBUMS.find(x => x.id === el.dataset.id);
     if (mastery(a) === 1) location.hash = 'album-' + a.id;
-    else run([Q.band(a), Q.title(a)], 'wall');
+    else run([Q.cover(a)], 'wall');
   });
 }
 
@@ -237,12 +255,11 @@ const sleeve = a => {
 };
 const one = (key, label, answers, shown) => ({ label, answers, shown: shown || answers[0], key });
 const Q = {
-  band: a => ({ key: a.id + ':band', html: () => sleeve(a), fields: [one(a.id + ':band', 'Which band?', bandAnswers(a.band))], reveal: a }),
-  title: a => ({ key: a.id + ':title', html: () => sleeve(a), fields: [one(a.id + ':title', 'Album title?', titleAnswers(a), a.title)], reveal: a }),
-  year: a => ({ key: a.id + ':year', html: () => sleeve({ ...a }) + `<p><b>${esc(a.title)}</b> · ${esc(a.band.name)}</p>`,
-    fields: [{ ...one(a.id + ':year', 'Release year?', [String(a.year)]), near: 1, numeric: true }], reveal: a }),
-  genre: a => ({ key: a.id + ':genre', html: () => sleeve(a) + `<p><b>${esc(a.title)}</b> · ${esc(a.band.name)}</p>`,
-    fields: [one(a.id + ':genre', 'Genre?', [genreOf(a), ...a.band.subgenres], [genreOf(a), ...a.band.subgenres].join(' / '))], reveal: a }),
+  cover: a => ({ key: a.id + ':title', html: () => sleeve(a), reveal: a, fields: [
+    one(a.id + ':title', 'Album title', titleAnswers(a), a.title),
+    one(a.id + ':band', 'Band', bandAnswers(a.band)),
+    { ...one(a.id + ':year', 'Release year', [String(a.year)]), near: 1, numeric: true },
+    one(a.id + ':genre', 'Genre', [genreOf(a), ...a.band.subgenres], [genreOf(a), ...a.band.subgenres].join(' / '))] }),
   tracklist: a => ({ key: a.id + ':tracklist', reveal: a,
     html: () => `<div class="paper"><ol class="tracks">${a.tracks.map((t, i) => `<li><span class="n">${i + 1}</span><span>${esc(norm(plain(t.title)) === norm(a.title) ? '— title track —' : t.title)}</span></li>`).join('')}</ol></div>`,
     fields: [one(a.id + ':tracklist', 'Which album is this?', titleAnswers(a), a.title)] }),
@@ -264,22 +281,16 @@ const Q = {
 };
 const playable = a => a.tracks.length > 0;
 const pool = {
-  band: () => inPlay().filter(a => a.cover).map(Q.band),
-  title: () => inPlay().filter(a => a.cover).map(Q.title),
-  year: () => inPlay().map(Q.year),
-  genre: () => inPlay().map(Q.genre),
+  cover: () => inPlay().filter(a => a.cover).map(Q.cover),
   tracklist: () => inPlay().filter(playable).map(Q.tracklist),
   clip: () => inPlay().filter(playable).flatMap(a => favourites(a).map(t => Q.clip(a, t))),
   photo: () => bandsInPlay().filter(b => b.photo).map(Q.photo),
   facts: () => bandsInPlay().flatMap(b => [Q.facts(b), Q.facts(b)]),
-  daily: () => ['band', 'title', 'year', 'genre', 'tracklist', 'clip', 'photo', 'facts'].flatMap(k => schedule(pool[k](), 3)),
+  daily: () => ['cover', 'tracklist', 'clip', 'photo', 'facts'].flatMap(k => schedule(pool[k](), k === 'cover' ? 6 : 3)),
 };
 const MODES = [
   ['daily', "Today's session", 'A mix of whatever is due or new.'],
-  ['band', 'Cover → band', 'See the sleeve, name who made it.'],
-  ['title', 'Cover → title', 'Name the album.'],
-  ['year', 'Release year', 'When did it drop?'],
-  ['genre', 'Genre', 'File it in the right crate.'],
+  ['cover', 'Cover', 'See the sleeve: album, band, year and genre.'],
   ['tracklist', 'Tracklist → album', 'The whole back cover, no title.'],
   ['recall', 'Tracklist from memory', 'Type every song on one album.'],
   ['clip', 'Needle drop', 'Hear a clip, name song and band.'],
@@ -325,6 +336,9 @@ function run(queue, mode) {
       <div id="result"></div><div class="row"><button id="submit">Check</button><button type="button" class="ghost" id="quit">Quit</button></div></form>`;
     const form = $('form');
     form.querySelector('input')?.focus();
+    form.querySelectorAll('input').forEach((el, n, all) => el.onkeydown = e => {
+      if (e.key === 'Enter' && !el.readOnly && n < all.length - 1) { e.preventDefault(); all[n + 1].focus(); }
+    });
     form.querySelectorAll('[data-play]').forEach(b => b.onclick = () => play(+b.dataset.play));
     form.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => {
       const s = +b.dataset.zoom - 1.3; b.dataset.zoom = s; $('.frame img', form).style.transform = `scale(${Math.max(1, s)})`;
@@ -349,10 +363,13 @@ function run(queue, mode) {
       });
       const img = $('.frame img', form); if (img) img.style.transform = '';
       const a = q.reveal;
-      $('#result').innerHTML = q.fields.map((f, n) => `<p class="verdict ${results[n]}">${{ good: 'Correct', close: 'So close', bad: 'Not quite' }[results[n]]}: ${esc(f.shown)}</p>`).join('')
+      $('#result').innerHTML = q.fields.map((f, n) => `<p class="verdict ${results[n]}">${{ good: 'Correct', close: 'So close', bad: 'Not quite' }[results[n]]}: ${esc(f.shown)}${results[n] === 'good' ? '' : ` <button type="button" class="ghost" data-right="${n}">I was right</button>`}</p>`).join('')
         + (a ? `<p class="lead">${esc(a.title)} · ${esc(a.band.name)} · ${a.year}${S.notes[a.id] ? '<br>Your note: ' + esc(S.notes[a.id]) : ''}</p>` : '')
-        + (results.includes('bad') ? '<button type="button" class="ghost" id="override">I was right</button>' : '');
-      $('#override')?.addEventListener('click', () => { results = results.map(() => 'good'); commit(); });
+;
+      form.querySelectorAll('[data-right]').forEach(b => b.onclick = () => {
+        results[+b.dataset.right] = 'good'; b.parentElement.className = 'verdict good';
+        b.parentElement.firstChild.textContent = 'Counted: ' + q.fields[+b.dataset.right].shown; b.remove();
+      });
       $('#submit').textContent = 'Next'; $('#submit').focus();
     };
   };
@@ -370,7 +387,9 @@ function recall(a) {
     <div class="paper"><ol class="tracks" id="list"></ol></div><button class="ghost" id="end">Give up</button></div>`;
   const draw = () => {
     $('#count').textContent = `${got.size} of ${a.tracks.length}`;
-    $('#list').innerHTML = a.tracks.map((t, n) => `<li><span class="n">${n + 1}</span><span>${got.has(t.id) ? esc(t.title) : over ? `<i style="color:var(--rust)">${esc(t.title)}</i>` : '……'}</span></li>`).join('');
+    $('#list').innerHTML = a.tracks.map((t, n) => `<li><span class="n">${n + 1}</span><span>${got.has(t.id) ? esc(t.title) : over ? `<i style="color:var(--rust)">${esc(t.title)}</i>` : '……'}</span>${over ? `<button type="button" data-play="${t.id}" aria-label="Play clip">▶</button>` : ''}</li>`).join('');
+    $('#list').querySelectorAll('[data-play]').forEach(b => b.onclick = () => play(+b.dataset.play));
+    paintPlayer();
   };
   const end = () => { if (over) return; over = true; grade(a.id + ':recall', got.size === a.tracks.length ? 'good' : got.size >= a.tracks.length * .6 ? 'close' : 'bad'); $('#end').textContent = 'Pick another'; $('#end').onclick = recallPicker; draw(); };
   $('form').onsubmit = e => {
@@ -382,18 +401,22 @@ function recall(a) {
   $('#end').onclick = end; draw(); $('#g').focus();
 }
 function timeline() {
-  const years = new Set();
-  const four = shuffle(inPlay()).filter(a => !years.has(a.year) && years.add(a.year)).slice(0, 4);
-  if (four.length < 4) { app.innerHTML = '<p class="lead">You need four albums from different years.</p>'; return; }
+  stop();
+  const size = S.timeline || 4, years = new Set();
+  const set = shuffle(inPlay()).filter(a => !years.has(a.year) && years.add(a.year)).slice(0, size);
+  if (set.length < 2) { app.innerHTML = '<p class="lead">You need albums from at least two different years.</p>'; return; }
   let picked = [];
-  app.innerHTML = `<h1>Timeline</h1><p class="lead">Click the sleeves from oldest to newest.</p><div class="time">${four.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}</div>`).join('')}</div><div id="result"></div>`;
+  app.innerHTML = `<h1>Timeline</h1><p class="lead">Click the sleeves from oldest to newest.</p>
+  <label class="count">Albums <select id="size">${[3, 4, 5, 6, 8, 10, 12].map(n => `<option ${n === size ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+  <div class="time">${set.map(a => `<div class="sleeve" tabindex="0" data-id="${a.id}">${art(a)}</div>`).join('')}</div><div id="result"></div>`;
+  $('#size').onchange = e => { S.timeline = +e.target.value; save(); timeline(); };
   app.querySelectorAll('[data-id]').forEach(el => el.onclick = () => {
-    if (picked.includes(el.dataset.id) || picked.length === 4) return;
+    if (picked.includes(el.dataset.id) || picked.length === set.length) return;
     picked.push(el.dataset.id); el.insertAdjacentHTML('beforeend', `<b>${picked.length}</b>`);
-    if (picked.length < 4) return;
-    const order = [...four].sort((x, y) => x.year - y.year);
+    if (picked.length < set.length) return;
+    const order = [...set].sort((x, y) => x.year - y.year);
     const ok = order.every((a, n) => a.id === picked[n]);
-    $('#result').innerHTML = `<br><p class="verdict ${ok ? 'good' : 'bad'}">${ok ? 'Perfect order' : 'Not quite'}</p><ol class="tracks">${order.map(a => `<li><span>${esc(a.title)} · ${esc(a.band.name)}</span>${a.year}</li>`).join('')}</ol><br><button id="again">Next four</button>`;
+    $('#result').innerHTML = `<br><p class="verdict ${ok ? 'good' : 'bad'}">${ok ? 'Perfect order' : 'Not quite'}</p><ol class="tracks">${order.map(a => `<li><span>${esc(a.title)} · ${esc(a.band.name)}</span>${a.year}</li>`).join('')}</ol><br><button id="again">Next round</button>`;
     $('#again').onclick = timeline;
   });
 }
@@ -428,6 +451,6 @@ function route() {
   const data = await load('data/library.json') || await load('data/catalog.json');
   if (!data) { app.innerHTML = '<p class="lead">Could not load the music data.</p>'; return; }
   BANDS = data.bands;
-  BANDS.forEach(b => b.albums.forEach(a => { a.band = b; a.id = slug(b.name + ' ' + a.title); a.tracks = a.tracks || []; a.tracks.forEach(t => t.preview && (PREVIEWS[t.id] = t.preview)); ALBUMS.push(a); }));
+  BANDS.forEach(b => b.albums.forEach(a => { a.band = b; a.id = slug(b.name + ' ' + a.title); a.tracks = a.tracks || []; a.tracks.forEach(t => { TRACKS[t.id] = { title: t.title, band: b.name }; if (t.preview) PREVIEWS[t.id] = t.preview; }); ALBUMS.push(a); }));
   addEventListener('hashchange', route); route();
 })();
