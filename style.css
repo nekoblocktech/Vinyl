@@ -93,3 +93,19 @@ input,textarea,select{font:16px 'Courier Prime',monospace;background:var(--paper
 .count select{width:auto;font-size:12px;padding:2px 4px;background:transparent;color:var(--dim);border:1px solid #bba98a66}
 .count option{color:var(--ink)}
 .verdict button{font-size:11px;padding:2px 8px;vertical-align:middle}
+/* revision board */
+.board{margin-top:20px}
+.board table{width:100%;border-collapse:collapse;font:14px 'Courier Prime',monospace}
+.board th,.board td{text-align:right;padding:6px 4px;border-bottom:1px dashed #6b4a2c}
+.board th:first-child,.board td:first-child{text-align:left}.board th{color:var(--dim)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;text-align:center;font:13px 'Courier Prime',monospace}
+.week i{display:block;background:var(--mustard);min-height:2px;margin:4px 0}
+.crates{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.crates div{background:var(--wood2);border-top:6px solid var(--mustard);padding:12px 8px;text-align:center;box-shadow:3px 4px 0 #0006}
+.crates b{display:block;font:28px 'Abril Fatface',serif}.crates small{font:12px 'Courier Prime',monospace;color:var(--dim)}
+/* gold frames for top-rated albums */
+.sleeve.gold9::after,.sleeve.gold10::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit}
+.sleeve.gold9::after{box-shadow:inset 0 0 0 2px #d4af37}
+.sleeve.gold10::after{box-shadow:inset 0 0 0 3px #d4af37,inset 0 0 14px #d4af3766;outline:1px solid #d4af37;outline-offset:-7px}
+.sleeve.gold10{box-shadow:0 0 12px #d4af3773}
+.board details{margin-top:20px}

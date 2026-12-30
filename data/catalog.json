@@ -52,7 +52,8 @@
     {
      "title": "The Jaws of Life",
      "year": 2023,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     }
    ]
   },
@@ -97,17 +98,20 @@
     {
      "title": "Three Cheers for Sweet Revenge",
      "year": 2004,
-     "heard": false
+     "heard": false,
+     "genre": "Emo"
     },
     {
      "title": "The Black Parade",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Danger Days: The True Lives of the Fabulous Killjoys",
      "year": 2010,
-     "heard": false
+     "heard": false,
+     "genre": "Pop punk"
     }
    ]
   },
@@ -164,7 +168,8 @@
      "title": "Mother's Milk",
      "year": 1989,
      "heard": true,
-     "standard": 13
+     "standard": 13,
+     "genre": "Funk metal"
     },
     {
      "title": "Blood Sugar Sex Magik",
@@ -174,43 +179,51 @@
     {
      "title": "One Hot Minute",
      "year": 1995,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Californication",
      "year": 1999,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "By the Way",
      "year": 2002,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Stadium Arcadium",
      "year": 2006,
      "heard": true,
-     "standard": 28
+     "standard": 28,
+     "genre": "Alternative rock"
     },
     {
      "title": "I'm with You",
      "year": 2011,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "The Getaway",
      "year": 2016,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Unlimited Love",
      "year": 2022,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Return of the Dream Canteen",
      "year": 2022,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     }
    ]
   },
@@ -265,42 +278,50 @@
     {
      "title": "No Code",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Yield",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Binaural",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Riot Act",
      "year": 2002,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Pearl Jam",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Backspacer",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Lightning Bolt",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Gigaton",
      "year": 2020,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Dark Matter",
@@ -349,13 +370,15 @@
     {
      "title": "Louder Than Love",
      "year": 1989,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Badmotorfinger",
      "year": 1991,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Alternative metal"
     },
     {
      "title": "Superunknown",
@@ -366,12 +389,14 @@
     {
      "title": "Down on the Upside",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "King Animal",
      "year": 2012,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     }
    ]
   },
@@ -406,7 +431,8 @@
      "title": "Bleach",
      "year": 1989,
      "heard": true,
-     "standard": 13
+     "standard": 13,
+     "genre": "Punk rock"
     },
     {
      "title": "Nevermind",
@@ -460,7 +486,8 @@
     {
      "title": "Facelift",
      "year": 1990,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative metal"
     },
     {
      "title": "Dirt",
@@ -470,7 +497,8 @@
     {
      "title": "Jar of Flies",
      "year": 1994,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Alice in Chains",
@@ -485,7 +513,8 @@
     {
      "title": "The Devil Put Dinosaurs Here",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Rainier Fog",
@@ -542,17 +571,20 @@
     {
      "title": "OK Computer",
      "year": 1997,
-     "heard": true
+     "heard": true,
+     "genre": "Art rock"
     },
     {
      "title": "Kid A",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Electronic"
     },
     {
      "title": "Amnesiac",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Electronic"
     },
     {
      "title": "Hail to the Thief",
@@ -562,17 +594,20 @@
     {
      "title": "In Rainbows",
      "year": 2007,
-     "heard": true
+     "heard": true,
+     "genre": "Art rock"
     },
     {
      "title": "The King of Limbs",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "genre": "Electronic"
     },
     {
      "title": "A Moon Shaped Pool",
      "year": 2016,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     }
    ]
   },
@@ -615,12 +650,14 @@
     {
      "title": "Out of Exile",
      "year": 2005,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Revelations",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     }
    ]
   },
@@ -660,7 +697,8 @@
     {
      "title": "System of a Down",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Nu metal"
     },
     {
      "title": "Toxicity",
@@ -718,12 +756,14 @@
     {
      "title": "Adrenaline",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "genre": "Nu metal"
     },
     {
      "title": "Around the Fur",
      "year": 1997,
-     "heard": true
+     "heard": true,
+     "genre": "Nu metal"
     },
     {
      "title": "White Pony",
@@ -738,7 +778,8 @@
     {
      "title": "Saturday Night Wrist",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Shoegaze"
     },
     {
      "title": "Diamond Eyes",
@@ -748,7 +789,8 @@
     {
      "title": "Koi No Yokan",
      "year": 2012,
-     "heard": false
+     "heard": false,
+     "genre": "Shoegaze"
     },
     {
      "title": "Gore",
@@ -801,7 +843,8 @@
     {
      "title": "Cowboys from Hell",
      "year": 1990,
-     "heard": true
+     "heard": true,
+     "genre": "Heavy metal"
     },
     {
      "title": "Vulgar Display of Power",
@@ -878,22 +921,26 @@
     {
      "title": "Metallica",
      "year": 1991,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Load",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Reload",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "St. Anger",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Death Magnetic",
@@ -946,17 +993,20 @@
     {
      "title": "The Doors",
      "year": 1967,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Strange Days",
      "year": 1967,
-     "heard": true
+     "heard": true,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Waiting for the Sun",
      "year": 1968,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "The Soft Parade",
@@ -966,12 +1016,14 @@
     {
      "title": "Morrison Hotel",
      "year": 1970,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "L.A. Woman",
      "year": 1971,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "Other Voices",
@@ -1030,12 +1082,14 @@
     {
      "title": "Sounding the Seventh Trumpet",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Metalcore"
     },
     {
      "title": "Waking the Fallen",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Metalcore"
     },
     {
      "title": "City of Evil",
@@ -1060,12 +1114,14 @@
     {
      "title": "The Stage",
      "year": 2016,
-     "heard": false
+     "heard": false,
+     "genre": "Progressive metal"
     },
     {
      "title": "Life Is but a Dream...",
      "year": 2023,
-     "heard": false
+     "heard": false,
+     "genre": "Progressive metal"
     }
    ]
   },
@@ -1108,12 +1164,14 @@
      "year": 2012,
      "heard": false,
      "search": "The Idler Wheel Is Wiser Than the Driver of the Screw and Whipping Cords Will Serve You More Than Ropes Will Ever Do",
-     "standard": 10
+     "standard": 10,
+     "genre": "Art pop"
     },
     {
      "title": "Fetch the Bolt Cutters",
      "year": 2020,
-     "heard": false
+     "heard": false,
+     "genre": "Art pop"
     }
    ],
    "solo": true
@@ -1358,17 +1416,20 @@
     {
      "title": "Minutes to Midnight",
      "year": 2007,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "A Thousand Suns",
      "year": 2010,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic rock"
     },
     {
      "title": "Living Things",
      "year": 2012,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic rock"
     },
     {
      "title": "The Hunting Party",
@@ -1378,7 +1439,8 @@
     {
      "title": "One More Light",
      "year": 2017,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "From Zero",
@@ -1413,7 +1475,8 @@
     {
      "title": "Under My Skin",
      "year": 2004,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "The Best Damn Thing",
@@ -1425,7 +1488,8 @@
      "title": "Goodbye Lullaby",
      "year": 2011,
      "heard": false,
-     "standard": 14
+     "standard": 14,
+     "genre": "Pop rock"
     },
     {
      "title": "Avril Lavigne",
@@ -1436,7 +1500,8 @@
     {
      "title": "Head Above Water",
      "year": 2019,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Love Sux",
@@ -1477,12 +1542,14 @@
      "year": 1990,
      "heard": false,
      "search": "1,039/Smoothed Out Slappy Hours",
-     "standard": 10
+     "standard": 10,
+     "genre": "Punk rock"
     },
     {
      "title": "Kerplunk",
      "year": 1991,
-     "heard": false
+     "heard": false,
+     "genre": "Punk rock"
     },
     {
      "title": "Dookie",
@@ -1507,12 +1574,14 @@
     {
      "title": "American Idiot",
      "year": 2004,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "21st Century Breakdown",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "¡Uno!",
@@ -1586,22 +1655,26 @@
     {
      "title": "Brand New Eyes",
      "year": 2009,
-     "heard": true
+     "heard": true,
+     "genre": "Alternative rock"
     },
     {
      "title": "Paramore",
      "year": 2013,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "After Laughter",
      "year": 2017,
-     "heard": true
+     "heard": true,
+     "genre": "New wave"
     },
     {
      "title": "This Is Why",
      "year": 2023,
-     "heard": true
+     "heard": true,
+     "genre": "Post-punk"
     }
    ]
   },
@@ -1697,7 +1770,8 @@
     {
      "title": "The Open Door",
      "year": 2006,
-     "heard": true
+     "heard": true,
+     "genre": "Gothic rock"
     },
     {
      "title": "Evanescence",
@@ -1786,7 +1860,8 @@
     {
      "title": "New American Gospel",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Metalcore"
     },
     {
      "title": "As the Palaces Burn",
@@ -1898,7 +1973,8 @@
     {
      "title": "Renewal",
      "year": 1992,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic metal"
     },
     {
      "title": "Cause for Conflict",
@@ -1909,12 +1985,14 @@
      "title": "Outcast",
      "year": 1997,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Gothic metal"
     },
     {
      "title": "Endorama",
      "year": 1999,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic metal"
     },
     {
      "title": "Violent Revolution",
@@ -1990,7 +2068,8 @@
     {
      "title": "Rocka Rolla",
      "year": 1974,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Sad Wings of Destiny",
@@ -2020,7 +2099,8 @@
     {
      "title": "Point of Entry",
      "year": 1981,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Screaming for Vengeance",
@@ -2037,7 +2117,8 @@
      "year": 1986,
      "heard": false,
      "search": "Turbo 30",
-     "standard": 9
+     "standard": 9,
+     "genre": "Glam metal"
     },
     {
      "title": "Ram It Down",
@@ -2131,7 +2212,8 @@
     {
      "title": "A Broken Frame",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Construction Time Again",
@@ -2161,7 +2243,8 @@
     {
      "title": "Songs of Faith and Devotion",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Ultra",
@@ -2297,12 +2380,14 @@
     {
      "title": "Rising",
      "year": 1976,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Long Live Rock 'n' Roll",
      "year": 1978,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Down to Earth",
@@ -2455,17 +2540,20 @@
     {
      "title": "Horrorscope",
      "year": 1991,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "I Hear Black",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "W.F.O.",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "The Killing Kind",
@@ -2475,12 +2563,14 @@
     {
      "title": "From the Underground and Below",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Necroshine",
      "year": 1999,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Bloodletting",
@@ -2640,7 +2730,8 @@
     {
      "title": "808s & Heartbreak",
      "year": 2008,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic"
     },
     {
      "title": "My Beautiful Dark Twisted Fantasy",
@@ -2656,7 +2747,8 @@
     {
      "title": "Yeezus",
      "year": 2013,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic"
     },
     {
      "title": "The Life of Pablo",
@@ -2671,7 +2763,8 @@
     {
      "title": "Jesus Is King",
      "year": 2019,
-     "heard": true
+     "heard": true,
+     "genre": "Gospel rap"
     },
     {
      "title": "Donda",
@@ -2793,12 +2886,14 @@
     {
      "title": "Fungus Amongus",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "genre": "Funk metal"
     },
     {
      "title": "S.C.I.E.N.C.E.",
      "year": 1997,
-     "heard": true
+     "heard": true,
+     "genre": "Funk metal"
     },
     {
      "title": "Make Yourself",
@@ -2808,27 +2903,32 @@
     {
      "title": "Morning View",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "A Crow Left of the Murder...",
      "year": 2004,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Light Grenades",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "If Not Now, When?",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "8",
      "year": 2017,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     }
    ]
   },
@@ -3091,17 +3191,20 @@
     {
      "title": "Seventeen Seconds",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic rock"
     },
     {
      "title": "Faith",
      "year": 1981,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic rock"
     },
     {
      "title": "Pornography",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic rock"
     },
     {
      "title": "The Top",
@@ -3111,7 +3214,8 @@
     {
      "title": "The Head on the Door",
      "year": 1985,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Kiss Me, Kiss Me, Kiss Me",
@@ -3122,17 +3226,20 @@
     {
      "title": "Disintegration",
      "year": 1989,
-     "heard": false
+     "heard": false,
+     "genre": "Gothic rock"
     },
     {
      "title": "Wish",
      "year": 1992,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Wild Mood Swings",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Bloodflowers",
@@ -3207,13 +3314,15 @@
     {
      "title": "Blink-182",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Neighborhoods",
      "year": 2011,
      "heard": false,
-     "standard": 10
+     "standard": 10,
+     "genre": "Alternative rock"
     },
     {
      "title": "California",
@@ -3286,17 +3395,20 @@
     {
      "title": "Agents of Fortune",
      "year": 1976,
-     "heard": false
+     "heard": false,
+     "genre": "Classic rock"
     },
     {
      "title": "Spectres",
      "year": 1977,
-     "heard": false
+     "heard": false,
+     "genre": "Classic rock"
     },
     {
      "title": "Mirrors",
      "year": 1979,
-     "heard": false
+     "heard": false,
+     "genre": "Classic rock"
     },
     {
      "title": "Cultösaurus Erectus",
@@ -3370,7 +3482,8 @@
     {
      "title": "Unfun",
      "year": 1990,
-     "heard": false
+     "heard": false,
+     "genre": "Punk rock"
     },
     {
      "title": "Bivouac",
@@ -3380,7 +3493,8 @@
     {
      "title": "24 Hour Revenge Therapy",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "genre": "Punk rock"
     },
     {
      "title": "Dear You",
@@ -3436,7 +3550,8 @@
     {
      "title": "Tiny Music... Songs from the Vatican Gift Shop",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "No. 4",
@@ -3446,7 +3561,8 @@
     {
      "title": "Shangri-La Dee Da",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Stone Temple Pilots",
@@ -3498,7 +3614,8 @@
     {
      "title": "Undertow",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Ænima",
@@ -3557,17 +3674,20 @@
      "title": "Confusion Is Sex",
      "year": 1983,
      "heard": false,
-     "standard": 9
+     "standard": 9,
+     "genre": "Noise rock"
     },
     {
      "title": "Bad Moon Rising",
      "year": 1985,
-     "heard": false
+     "heard": false,
+     "genre": "Noise rock"
     },
     {
      "title": "EVOL",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "Noise rock"
     },
     {
      "title": "Sister",
@@ -3692,19 +3812,22 @@
     {
      "title": "Youthanasia",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Cryptic Writings",
      "year": 1997,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Heavy metal"
     },
     {
      "title": "Risk",
      "year": 1999,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Hard rock"
     },
     {
      "title": "The World Needs a Hero",
@@ -3785,7 +3908,8 @@
     {
      "title": "Eski Köprünün Altında",
      "year": 1999,
-     "heard": true
+     "heard": true,
+     "genre": "Grunge"
     },
     {
      "title": "Belki Alışman Lazım",
@@ -3917,7 +4041,8 @@
     {
      "title": "Speakerboxxx / The Love Below",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Pop"
     },
     {
      "title": "Idlewild",
@@ -3963,22 +4088,26 @@
     {
      "title": "The Piper at the Gates of Dawn",
      "year": 1967,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "A Saucerful of Secrets",
      "year": 1968,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "More",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Ummagumma",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Atom Heart Mother",
@@ -4214,7 +4343,8 @@
     {
      "title": "Led Zeppelin",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "Led Zeppelin II",
@@ -5289,12 +5419,14 @@
     {
      "title": "The Resistance",
      "year": 2009,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic rock"
     },
     {
      "title": "The 2nd Law",
      "year": 2012,
-     "heard": true
+     "heard": true,
+     "genre": "Electronic rock"
     },
     {
      "title": "Drones",
@@ -5305,7 +5437,8 @@
      "title": "Simulation Theory",
      "year": 2018,
      "heard": true,
-     "standard": 11
+     "standard": 11,
+     "genre": "Electronic rock"
     },
     {
      "title": "Will of the People",
@@ -5353,38 +5486,45 @@
     {
      "title": "Please Please Me",
      "year": 1963,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "With the Beatles",
      "year": 1963,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "A Hard Day's Night",
      "year": 1964,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "Beatles for Sale",
      "year": 1964,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "Help!",
      "year": 1965,
-     "heard": true
+     "heard": true,
+     "genre": "Pop rock"
     },
     {
      "title": "Rubber Soul",
      "year": 1965,
-     "heard": true
+     "heard": true,
+     "genre": "Folk rock"
     },
     {
      "title": "Revolver",
      "year": 1966,
      "heard": true,
-     "standard": 14
+     "standard": 14,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Sgt. Pepper's Lonely Hearts Club Band",
@@ -5394,12 +5534,14 @@
       "Sgt Pepper",
       "Sergeant Pepper"
      ],
-     "standard": 13
+     "standard": 13,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Magical Mystery Tour",
      "year": 1967,
-     "heard": true
+     "heard": true,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "The Beatles",
@@ -5641,17 +5783,20 @@
      "title": "We Care a Lot",
      "year": 1985,
      "heard": false,
-     "standard": 10
+     "standard": 10,
+     "genre": "Funk metal"
     },
     {
      "title": "Introduce Yourself",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Funk metal"
     },
     {
      "title": "The Real Thing",
      "year": 1989,
-     "heard": true
+     "heard": true,
+     "genre": "Funk metal"
     },
     {
      "title": "Angel Dust",
@@ -5721,7 +5866,8 @@
     {
      "title": "Humbug",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Suck It and See",
@@ -5736,12 +5882,14 @@
     {
      "title": "Tranquility Base Hotel & Casino",
      "year": 2018,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "The Car",
      "year": 2022,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     }
    ]
   },
@@ -5846,12 +5994,14 @@
     {
      "title": "The Rolling Stones",
      "year": 1964,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "The Rolling Stones No. 2",
      "year": 1965,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "Out of Our Heads",
@@ -5871,7 +6021,8 @@
     {
      "title": "Their Satanic Majesties Request",
      "year": 1967,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Beggars Banquet",
@@ -5958,7 +6109,8 @@
     {
      "title": "Blue & Lonesome",
      "year": 2016,
-     "heard": false
+     "heard": false,
+     "genre": "Blues rock"
     },
     {
      "title": "Hackney Diamonds",
@@ -6006,13 +6158,15 @@
      "title": "My Generation",
      "year": 1965,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Pop rock"
     },
     {
      "title": "A Quick One",
      "year": 1966,
      "heard": false,
-     "standard": 10
+     "standard": 10,
+     "genre": "Pop rock"
     },
     {
      "title": "The Who Sell Out",
@@ -6029,7 +6183,8 @@
      "title": "Who's Next",
      "year": 1971,
      "heard": false,
-     "standard": 9
+     "standard": 9,
+     "genre": "Hard rock"
     },
     {
      "title": "Quadrophenia",
@@ -6105,17 +6260,20 @@
     {
      "title": "Queen",
      "year": 1973,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Queen II",
      "year": 1974,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Sheer Heart Attack",
      "year": 1974,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "A Night at the Opera",
@@ -6150,17 +6308,20 @@
     {
      "title": "Hot Space",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "The Works",
      "year": 1984,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "A Kind of Magic",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "The Miracle",
@@ -6211,7 +6372,8 @@
     {
      "title": "The Man Who Sold the World",
      "year": 1970,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Hunky Dory",
@@ -6221,12 +6383,14 @@
     {
      "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
      "year": 1972,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Aladdin Sane",
      "year": 1973,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Pin Ups",
@@ -6236,32 +6400,38 @@
     {
      "title": "Diamond Dogs",
      "year": 1974,
-     "heard": false
+     "heard": false,
+     "genre": "Glam rock"
     },
     {
      "title": "Young Americans",
      "year": 1975,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Station to Station",
      "year": 1976,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     },
     {
      "title": "Low",
      "year": 1977,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     },
     {
      "title": "Heroes",
      "year": 1977,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     },
     {
      "title": "Lodger",
      "year": 1979,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     },
     {
      "title": "Scary Monsters",
@@ -6271,17 +6441,20 @@
     {
      "title": "Let's Dance",
      "year": 1983,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Tonight",
      "year": 1984,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Never Let Me Down",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Black Tie White Noise",
@@ -6291,12 +6464,14 @@
     {
      "title": "Outside",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     },
     {
      "title": "Earthling",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "genre": "Electronic rock"
     },
     {
      "title": "Hours",
@@ -6321,7 +6496,8 @@
     {
      "title": "Blackstar",
      "year": 2016,
-     "heard": false
+     "heard": false,
+     "genre": "Art rock"
     }
    ],
    "solo": true
@@ -6481,17 +6657,20 @@
     {
      "title": "Animalize",
      "year": 1984,
-     "heard": false
+     "heard": false,
+     "genre": "Glam metal"
     },
     {
      "title": "Asylum",
      "year": 1985,
-     "heard": false
+     "heard": false,
+     "genre": "Glam metal"
     },
     {
      "title": "Crazy Nights",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Glam metal"
     },
     {
      "title": "Hot in the Shade",
@@ -6592,12 +6771,14 @@
     {
      "title": "5150",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "OU812",
      "year": 1988,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "For Unlawful Carnal Knowledge",
@@ -6698,12 +6879,14 @@
     {
      "title": "Permanent Vacation",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Glam metal"
     },
     {
      "title": "Pump",
      "year": 1989,
-     "heard": false
+     "heard": false,
+     "genre": "Glam metal"
     },
     {
      "title": "Get a Grip",
@@ -6769,17 +6952,20 @@
     {
      "title": "Shades of Deep Purple",
      "year": 1968,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "The Book of Taliesyn",
      "year": 1968,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "Deep Purple",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Psychedelic rock"
     },
     {
      "title": "In Rock",
@@ -6912,12 +7098,14 @@
     {
      "title": "Rush",
      "year": 1974,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Fly by Night",
      "year": 1975,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Caress of Steel",
@@ -6952,22 +7140,26 @@
     {
      "title": "Signals",
      "year": 1982,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Grace Under Pressure",
      "year": 1984,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Power Windows",
      "year": 1985,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Hold Your Fire",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Presto",
@@ -6982,7 +7174,8 @@
     {
      "title": "Counterparts",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Test for Echo",
@@ -7089,27 +7282,32 @@
     {
      "title": "Duke",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Abacab",
      "year": 1981,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Genesis",
      "year": 1983,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Invisible Touch",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "We Can't Dance",
      "year": 1991,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Calling All Stations",
@@ -7206,12 +7404,14 @@
     {
      "title": "90125",
      "year": 1983,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Big Generator",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Union",
@@ -7348,12 +7548,14 @@
     {
      "title": "The ConstruKction of Light",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Progressive metal"
     },
     {
      "title": "The Power to Believe",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Progressive metal"
     }
    ]
   },
@@ -7885,7 +8087,8 @@
     {
      "title": "Down to Earth",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Under Cover",
@@ -7905,7 +8108,8 @@
     {
      "title": "Ordinary Man",
      "year": 2020,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Patient Number 9",
@@ -8069,17 +8273,20 @@
     {
      "title": "Sound of White Noise",
      "year": 1993,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Stomp 442",
      "year": 1995,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Volume 8: The Threat Is Real",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "We've Come for You All",
@@ -8160,12 +8367,14 @@
     {
      "title": "Low",
      "year": 1994,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Demonic",
      "year": 1997,
-     "heard": false
+     "heard": false,
+     "genre": "Death metal"
     },
     {
      "title": "The Gathering",
@@ -8294,12 +8503,14 @@
     {
      "title": "Morbid Visions",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "Death metal"
     },
     {
      "title": "Schizophrenia",
      "year": 1987,
-     "heard": false
+     "heard": false,
+     "genre": "Death metal"
     },
     {
      "title": "Beneath the Remains",
@@ -8315,27 +8526,32 @@
      "title": "Chaos A.D.",
      "year": 1993,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "Groove metal"
     },
     {
      "title": "Roots",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Against",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Nation",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Roorback",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Groove metal"
     },
     {
      "title": "Dante XXI",
@@ -8498,7 +8714,8 @@
     {
      "title": "Untouchables",
      "year": 2002,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Take a Look in the Mirror",
@@ -8513,7 +8730,8 @@
     {
      "title": "Untitled",
      "year": 2007,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "Korn III: Remember Who You Are",
@@ -8523,7 +8741,8 @@
     {
      "title": "The Path of Totality",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "genre": "Electronic rock"
     },
     {
      "title": "The Paradigm Shift",
@@ -8603,12 +8822,14 @@
     {
      "title": "Vol. 3: (The Subliminal Verses)",
      "year": 2004,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "All Hope Is Gone",
      "year": 2008,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": ".5: The Gray Chapter",
@@ -8671,12 +8892,14 @@
     {
      "title": "Ten Thousand Fists",
      "year": 2005,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Indestructible",
      "year": 2008,
-     "heard": false
+     "heard": false,
+     "genre": "Heavy metal"
     },
     {
      "title": "Asylum",
@@ -8738,7 +8961,8 @@
     {
      "title": "Lovehatetragedy",
      "year": 2002,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Getting Away with Murder",
@@ -8748,12 +8972,14 @@
     {
      "title": "The Paramour Sessions",
      "year": 2006,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative rock"
     },
     {
      "title": "Metamorphosis",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Time for Annihilation",
@@ -8764,7 +8990,8 @@
     {
      "title": "The Connection",
      "year": 2012,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "F.E.A.R.",
@@ -9122,7 +9349,8 @@
     {
      "title": "Wasting Light",
      "year": 2011,
-     "heard": false
+     "heard": false,
+     "genre": "Hard rock"
     },
     {
      "title": "Sonic Highways",
@@ -9202,7 +9430,8 @@
      "title": "Adore",
      "year": 1998,
      "heard": false,
-     "standard": 16
+     "standard": 16,
+     "genre": "Dream pop"
     },
     {
      "title": "Machina/The Machines of God",
@@ -9496,12 +9725,14 @@
     {
      "title": "Raditude",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Hurley",
      "year": 2010,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Everything Will Be Alright in the End",
@@ -9516,12 +9747,14 @@
     {
      "title": "Pacific Daydream",
      "year": 2017,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Weezer (Black Album)",
      "year": 2019,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "OK Human",
@@ -9795,12 +10028,14 @@
     {
      "title": "Americana",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Pop punk"
     },
     {
      "title": "Conspiracy of One",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Pop punk"
     },
     {
      "title": "Splinter",
@@ -10002,7 +10237,8 @@
     {
      "title": "Gossip",
      "year": 2017,
-     "heard": false
+     "heard": false,
+     "genre": "Pop punk"
     },
     {
      "title": "How It Feels to Be Lost",
@@ -10074,17 +10310,20 @@
     {
      "title": "Sempiternal",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "That's the Spirit",
      "year": 2015,
-     "heard": false
+     "heard": false,
+     "genre": "Alternative metal"
     },
     {
      "title": "amo",
      "year": 2019,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Post Human: NeX GEn",
@@ -10271,22 +10510,26 @@
     {
      "title": "Folie à Deux",
      "year": 2008,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Save Rock and Roll",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "American Beauty/American Psycho",
      "year": 2015,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Mania",
      "year": 2018,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "So Much (for) Stardust",
@@ -10372,7 +10615,8 @@
     {
      "title": "Movement",
      "year": 1981,
-     "heard": false
+     "heard": false,
+     "genre": "Post-punk"
     },
     {
      "title": "Power, Corruption & Lies",
@@ -10461,7 +10705,8 @@
      "title": "Kaleidoscope",
      "year": 1980,
      "heard": false,
-     "standard": 12
+     "standard": 12,
+     "genre": "New wave"
     },
     {
      "title": "Juju",
@@ -10481,7 +10726,8 @@
     {
      "title": "Tinderbox",
      "year": 1986,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Through the Looking Glass",
@@ -10491,7 +10737,8 @@
     {
      "title": "Peepshow",
      "year": 1988,
-     "heard": false
+     "heard": false,
+     "genre": "New wave"
     },
     {
      "title": "Superstition",
@@ -10683,32 +10930,38 @@
     {
      "title": "Crush",
      "year": 2000,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Bounce",
      "year": 2002,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Have a Nice Day",
      "year": 2005,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Lost Highway",
      "year": 2007,
-     "heard": false
+     "heard": false,
+     "genre": "Country rock"
     },
     {
      "title": "The Circle",
      "year": 2009,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "What About Now",
      "year": 2013,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Burning Bridges",
@@ -10723,7 +10976,8 @@
     {
      "title": "2020",
      "year": 2020,
-     "heard": false
+     "heard": false,
+     "genre": "Pop rock"
     },
     {
      "title": "Forever",
@@ -11510,12 +11764,14 @@
     {
      "title": "The Burning Red",
      "year": 1999,
-     "heard": false
+     "heard": false,
+     "genre": "Nu metal"
     },
     {
      "title": "Supercharger",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Nu metal"
     },
     {
      "title": "Through the Ashes of Empires",
@@ -11588,22 +11844,26 @@
     {
      "title": "Curb",
      "year": 1996,
-     "heard": false
+     "heard": false,
+     "genre": "Post-grunge"
     },
     {
      "title": "The State",
      "year": 1998,
-     "heard": false
+     "heard": false,
+     "genre": "Post-grunge"
     },
     {
      "title": "Silver Side Up",
      "year": 2001,
-     "heard": false
+     "heard": false,
+     "genre": "Post-grunge"
     },
     {
      "title": "The Long Road",
      "year": 2003,
-     "heard": false
+     "heard": false,
+     "genre": "Post-grunge"
     },
     {
      "title": "All the Right Reasons",
@@ -11659,22 +11919,26 @@
     {
      "title": "Bob Dylan",
      "year": 1962,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "The Freewheelin' Bob Dylan",
      "year": 1963,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "The Times They Are a-Changin'",
      "year": 1964,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Another Side of Bob Dylan",
      "year": 1964,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Bringing It All Back Home",
@@ -11699,7 +11963,8 @@
     {
      "title": "Nashville Skyline",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Country rock"
     },
     {
      "title": "Self Portrait",
@@ -11744,17 +12009,20 @@
     {
      "title": "Slow Train Coming",
      "year": 1979,
-     "heard": false
+     "heard": false,
+     "genre": "Gospel"
     },
     {
      "title": "Saved",
      "year": 1980,
-     "heard": false
+     "heard": false,
+     "genre": "Gospel"
     },
     {
      "title": "Shot of Love",
      "year": 1981,
-     "heard": false
+     "heard": false,
+     "genre": "Gospel"
     },
     {
      "title": "Infidels",
@@ -11876,22 +12144,26 @@
     {
      "title": "Song to a Seagull",
      "year": 1968,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Clouds",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Ladies of the Canyon",
      "year": 1970,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Blue",
      "year": 1971,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "For the Roses",
@@ -11906,22 +12178,26 @@
     {
      "title": "The Hissing of Summer Lawns",
      "year": 1975,
-     "heard": false
+     "heard": false,
+     "genre": "Jazz"
     },
     {
      "title": "Hejira",
      "year": 1976,
-     "heard": false
+     "heard": false,
+     "genre": "Jazz"
     },
     {
      "title": "Don Juan's Reckless Daughter",
      "year": 1977,
-     "heard": false
+     "heard": false,
+     "genre": "Jazz"
     },
     {
      "title": "Mingus",
      "year": 1979,
-     "heard": false
+     "heard": false,
+     "genre": "Jazz"
     },
     {
      "title": "Wild Things Run Fast",
@@ -11993,17 +12269,20 @@
     {
      "title": "Songs of Leonard Cohen",
      "year": 1967,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Songs from a Room",
      "year": 1969,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "Songs of Love and Hate",
      "year": 1971,
-     "heard": false
+     "heard": false,
+     "genre": "Folk"
     },
     {
      "title": "New Skin for the Old Ceremony",
