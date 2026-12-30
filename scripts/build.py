@@ -1,5 +1,6 @@
 """Adds covers, tracklists and band photos from Deezer to data/catalog.json -> data/library.json."""
-import json, os, re, time, unicodedata, urllib.parse, urllib.request, pathlib
+import colorsys, io, json, math, os, re, time, unicodedata, urllib.parse, urllib.request, pathlib
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.deezer.com"
@@ -105,6 +106,31 @@ def audiodb(band):
             print("  audiodb", band["name"], e)
     return {}
 
+def colour_of(image):
+    """[hue 0-359, lightness 0-100] of a sleeve; hue is -1 for black, white and grey ones."""
+    pixels = [colorsys.rgb_to_hsv(*(c / 255 for c in p)) for p in image.convert("RGB").resize((24, 24)).getdata()]
+    vivid = [(h, s * v) for h, s, v in pixels if s > 0.25 and v > 0.2]
+    light = round(100 * sum(v for _, _, v in pixels) / len(pixels))
+    if len(vivid) < len(pixels) * 0.12: return [-1, light]
+    # the most common hue wins; averaging all hues would turn red + blue into purple
+    bins = [0] * 36
+    for h, w in vivid: bins[int(h * 36) % 36] += w
+    top = max(range(36), key=lambda i: bins[i - 1] + bins[i] + bins[(i + 1) % 36])
+    x = y = 0
+    for h, w in vivid:
+        if min((int(h * 36) - top) % 36, (top - int(h * 36)) % 36) <= 1:
+            x += w * math.cos(h * 2 * math.pi); y += w * math.sin(h * 2 * math.pi)
+    return [round(math.degrees(math.atan2(y, x))) % 360, light]
+
+def add_colour(al):
+    from PIL import Image
+    small = re.sub(r"1000x1000|600x600", "100x100", al["cover"]).replace("front-500", "front-250")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(small, headers={"User-Agent": "record-shop/1.0"}), timeout=30) as r:
+            al["color"] = colour_of(Image.open(io.BytesIO(r.read())))
+    except Exception as e:
+        print("  no colour for", al["title"], e)
+
 def main():
     lib = json.loads((ROOT / "data/catalog.json").read_text())
     out = ROOT / "data/library.json"
@@ -142,6 +168,7 @@ def main():
                               for t in get(f"/album/{hit['id']}/tracks?limit=100").get("data", [])]
                 if len(tracks) < 4:
                     hit, tracks = from_itunes([al.get("artist", name), name, *band.get("aliases", [])], al["title"])
+            before = prevalbums.get(al["title"], {})
             al["source"] = (hit or {}).get("title") or p.get("source")
             al["cover"] = (hit or {}).get("cover_big") or p.get("cover")
             al["tracks"] = (tracks or p.get("tracks", []))[:al.get("standard")]   # drop bonus tracks
@@ -151,8 +178,12 @@ def main():
                 al["cover"] = original_cover(al.get("artist", name), al["title"]) or al["cover"]
             if not al["cover"]:
                 al["cover"] = prevalbums.get(al["title"], {}).get("cover")
+            if al["cover"] == before.get("cover") and before.get("color"):
+                al["color"] = before["color"]
             if not al["cover"] or not al["tracks"]:
                 missing.append(f"{name} - {al['title']}")
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(add_colour, [a for b in lib["bands"] for a in b["albums"] if a["cover"] and not a.get("color")]))
     lib["missing"] = missing
     out.write_text(json.dumps(lib, separators=(",", ":"), ensure_ascii=False))
     print("Missing:", missing or "nothing")

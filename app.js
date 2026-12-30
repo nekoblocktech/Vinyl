@@ -8,7 +8,7 @@ const DAY = 864e5;
 
 /* ---------- saved state (stays in this browser) ---------- */
 const KEY = 'recordshop.v1';
-let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {}, cols: 0, ratings: {} };
+let S = { heard: {}, srs: {}, stars: {}, notes: {}, genres: {}, skip: {}, favs: {}, cols: 0, ratings: {}, flat: false };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
@@ -133,18 +133,25 @@ function library() {
   <div class="row"><input type="search" id="q" placeholder="Search band or album" value="${esc(filters.q)}">
   <select id="g"><option value="">All genres</option>${genres.map(g => `<option ${g === filters.genre ? 'selected' : ''}>${esc(g)}</option>`).join('')}</select>
   <select id="o">${[['all', 'Everything'], ['heard', 'Heard'], ['new', 'Not heard yet'], ['fav', '★ Favourites']].map(([v, l]) => `<option value="${v}" ${v === filters.only ? 'selected' : ''}>${l}</option>`).join('')}</select>
-  <select id="s" aria-label="Sort"><option value="genre">By genre</option><option value="az" ${filters.sort === 'az' ? 'selected' : ''}>Artist A–Z</option></select></div>
-  <div class="zoom"><button id="out" title="Zoom out" aria-label="Zoom out">−</button><button id="in" title="Zoom in" aria-label="Zoom in">+</button></div>
+  <select id="s" aria-label="Sort"><option value="genre">By genre</option><option value="az" ${filters.sort === 'az' ? 'selected' : ''}>Artist A–Z</option><option value="colour" ${filters.sort === 'colour' ? 'selected' : ''}>By colour</option></select></div>
+  <div class="zoom"><button id="flat" title="Show or hide the subheadings"></button><button id="out" title="Zoom out" aria-label="Zoom out">−</button><button id="in" title="Zoom in" aria-label="Zoom in">+</button></div>
   <div id="shelves"></div>`;
   const draw = () => {
     const list = ALBUMS.filter(a => (!filters.genre || genreOf(a) === filters.genre)
       && (filters.only === 'all' || (filters.only === 'fav' ? !!S.favs[a.id] : (filters.only === 'heard') === heard(a)))
       && norm(a.title + a.band.name + a.band.aliases.join()).includes(norm(filters.q)));
-    const az = filters.sort === 'az';
+    const colour = filters.sort === 'colour', az = filters.sort === 'az', flat = colour || S.flat;
     const shelf = a => az ? sortName(a.band)[0].toUpperCase() : genreOf(a);
-    const sorted = [...list].sort((x, y) => sortName(x.band).localeCompare(sortName(y.band)) || x.year - y.year);
-    const shelves = az ? [...new Set(sorted.map(shelf))] : genres.filter(g => list.some(a => genreOf(a) === g));
-    $('#shelves').innerHTML = shelves.map(g => `<h2>${esc(g)}</h2><div class="crate grid">${sorted.filter(a => shelf(a) === g).map(a => `
+    const byName = (x, y) => sortName(x.band).localeCompare(sortName(y.band)) || x.year - y.year;
+    // red round to pink, then black-and-white sleeves from light to dark
+    const hue = a => !a.color ? 2000 : a.color[0] < 0 ? 1100 - a.color[1] : (a.color[0] + 15) % 360;
+    const sorted = [...list].sort(colour ? (x, y) => hue(x) - hue(y) || byName(x, y)
+      : az ? byName : (x, y) => genreOf(x).localeCompare(genreOf(y)) || byName(x, y));
+    const shelves = !list.length ? [] : flat ? [''] : az ? [...new Set(sorted.map(shelf))] : genres.filter(g => list.some(a => genreOf(a) === g));
+    $('#flat').hidden = colour;
+    $('#flat').textContent = S.flat ? 'Show headings' : 'Hide headings';
+    $('#shelves').classList.toggle('bycolour', colour);
+    $('#shelves').innerHTML = shelves.map(g => `${g ? `<h2>${esc(g)}</h2>` : ''}<div class="crate grid">${sorted.filter(a => flat || shelf(a) === g).map(a => `
       <div class="sleeve ${heard(a) ? '' : 'unheard'} ${gold(a)}" tabindex="0" data-id="${a.id}">${art(a)}${badge(a)}
         <div class="info"><b>${esc(a.title)}</b><span>${esc(a.band.name)}</span><span>${a.year} · ${esc(genreOf(a))}</span><span>${esc(tagsOf(a).join(', '))}</span>
         <button class="fav ${S.favs[a.id] ? 'on' : ''}" title="${S.favs[a.id] ? 'Remove from favourites' : 'Add to favourites'}" aria-label="Toggle favourite">${S.favs[a.id] ? '★' : '☆'}</button>
@@ -182,6 +189,7 @@ function library() {
     if (S.cols) $('#shelves').style.setProperty('--cols', n);
     $('#in').disabled = n <= min; $('#out').disabled = n >= max;
   };
+  $('#flat').onclick = () => { S.flat = !S.flat; save(); draw(); };
   $('#in').onclick = () => zoom(-1); $('#out').onclick = () => zoom(1); zoom(0);
   $('#q').oninput = e => { filters.q = e.target.value; draw(); };
   $('#g').onchange = e => { filters.genre = e.target.value; draw(); };
